@@ -1,0 +1,23 @@
+service,controller,service_impl,repository,covered,identified,percent
+ts-admin-service,3/21,4/37,0/0,7,58,12.1
+ts-assurance-service,0/7,0/126,0/67,0,200,0.0
+ts-auth-service,0/6,0/7,0/4,0,17,0.0
+ts-cancel-service,1/3,5/147,0/72,6,222,2.7
+ts-config-service,0/13,0/16,0/13,0,42,0.0
+ts-consign-service,0/14,0/26,0/11,0,51,0.0
+ts-contacts-service,3/17,3/17,4/14,10,48,20.8
+ts-delivery-service,2/17,3/18,1/10,6,45,13.3
+ts-food-service,0/23,0/21,0/12,0,56,0.0
+ts-new-gateway,0/0,0/0,0/0,0,0,0.0
+ts-notification-service,0/11,0/16,0/7,0,34,0.0
+ts-order-related-service,0/13,0/25,0/18,0,56,0.0
+ts-order-service,1/14,2/40,0/0,3,54,5.6
+ts-preserve-service,4/32,4/125,2/14,10,171,5.8
+ts-price-service,2/6,2/18,1/14,5,38,13.2
+ts-rebook-service,0/41,0/79,0/8,0,128,0.0
+ts-route-service,0/30,0/48,0/30,0,108,0.0
+ts-security-service,0/17,0/24,0/17,0,58,0.0
+ts-station-service,0/17,0/55,0/16,0,88,0.0
+ts-travel-service,0/51,0/73,0/18,0,142,0.0
+ts-user-service,1/10,1/71,1/8,3,89,3.4
+SYSTEM (sum),,,,50,1705,2.9

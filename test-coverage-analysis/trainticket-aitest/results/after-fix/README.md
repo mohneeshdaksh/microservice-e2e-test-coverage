@@ -1,7 +1,5 @@
 # Test coverage of Krisha's Qwen API tests on train-ticket-aitest
 
-Written for: the research team (Krisha, Prof., Arfan). Numbers come from the files next to this README; commands to reproduce are at the end.
-
 ## What was measured
 
 - **System:** `cloudhubs/train-ticket-aitest` (master), 22 Spring Boot services (Java 17), run with the full telemetry stack (OpenTelemetry agent, collector, Jaeger) on the Azure VM.
@@ -13,17 +11,37 @@ Written for: the research team (Krisha, Prof., Arfan). Numbers come from the fil
 
 | Dimension | Result | Notes |
 |---|---|---|
-| Method (MC), all 21 services | **50 / 1705 = 2.9%** | controller 17/363 (4.7%), service 24/989 (2.4%), repository 9/353 (2.5%) |
+| Method (SMC, paper definition: all methods the tracing can observe) | **46 / 2,311 = 2.0%** | the static output lists 8,736 methods, but only 2,311 are in the tracing include lists, so only those can be observed |
+| Method, by layer, all 21 services (Prof.'s layer view) | **50 / 1705 = 2.9%** | controller 17/363 (4.7%), service 24/989 (2.4%), repository 9/353 (2.5%) |
 | Method, only the 8 services the tests touch | 50 / 725 = 6.9% | controller 17/120, service 24/473, repository 9/132 |
 | Method, reachable from any controller | 50 / 914 = 5.5% | 791 of the 1705 methods (46%) are unreachable from any endpoint in the static graph |
 | Method, behind the 17 controllers the tests reach | **50 / 69 = 72.5%** | controller 17/21, service 24/33, repository 9/15 |
-| Path (PC), call edges | **41 / 2112 = 1.9%** | cross-service edges 1/105 |
-| Path (PC), call chains | 19 / 1838 = 1.03% | 19 of 23 observed chains exist in the static set |
+| Path (SPC), statically identified call edges matched by traces | **41 / 2112 = 1.9%** | cross-service edges 1/105. The paper's path abstraction and termination rule are still placeholders in the manuscript (Appendix A.3), so this is our interpretation |
+| Path (SPC), statically identified call chains matched by traces | 19 / 1838 = 1.03% | 19 of 23 observed chains exist in the static set |
 | Entity (DEC) | **6 / 92 = 6.5%** | 6 / 32 = 18.8% inside the 8 touched services; denominator = entities that have a repository |
 | Data operations (DFC), behind the reached endpoints | retrieve 8/11 (73%), create/update 1/4 (25%), delete 1/6 (17%) | all repository calls in the static graph: 8/230, 1/80, 1/50 |
 | Endpoint coverage | about 17 / 363 controller methods = 4.7% | |
 
 Reading: the overall figure is low because 13 endpoints are a small slice of 363. Behind the endpoints the tests do reach, 72.5% of the methods run (breadth is low, depth is high).
+
+For context, the MSTC paper (Cerny et al., TOSEM 2026 manuscript) reports for its own TrainTicket run with the 11 Selenium tests: 1,067 of 2,143 methods (about 50%), system-level path coverage 7.98%, 63 of 92 data entities, and 66 of 103 data functionalities (64.07%). That is a different system version (40+ services), a different test suite (UI-driven) and a different static analysis, so it is a rough reference, not a like-for-like comparison. Our 92 entities with a repository equals the paper's 92 static entities.
+
+## Per service (method coverage by layer, `per_service.csv`)
+
+| Service | controller | service | repository | covered / identified | % |
+|---|---|---|---|---|---|
+| ts-contacts-service | 3/17 | 3/17 | 4/14 | 10 / 48 | 20.8% |
+| ts-delivery-service | 2/17 | 3/18 | 1/10 | 6 / 45 | 13.3% |
+| ts-price-service | 2/6 | 2/18 | 1/14 | 5 / 38 | 13.2% |
+| ts-admin-service | 3/21 | 4/37 | 0/0 | 7 / 58 | 12.1% |
+| ts-preserve-service | 4/32 | 4/125 | 2/14 | 10 / 171 | 5.8% |
+| ts-order-service | 1/14 | 2/40 | 0/0 | 3 / 54 | 5.6% |
+| ts-user-service | 1/10 | 1/71 | 1/8 | 3 / 89 | 3.4% |
+| ts-cancel-service | 1/3 | 5/147 | 0/72 | 6 / 222 | 2.7% |
+| 13 other services | 0 | 0 | 0 | 0 / 980 | 0% |
+| **System (sum over services)** | 17/363 | 24/989 | 9/353 | **50 / 1705** | **2.9%** |
+
+The 13 services at 0% are assurance, auth, config, consign, food, gateway, notification, order-related, rebook, route, security, station and travel.
 
 ## Per-scenario results (`per_scenario.csv`)
 
@@ -32,8 +50,9 @@ Reading: the overall figure is low because 13 endpoints are a small slice of 363
 - **Three scenarios reach no controller at all** (`adminbasic PUT /contacts`, `assurance`, `preserve`): the authorised roles are answered with 400/403 before a handler runs, so they add no coverage.
 - **Two scenarios run the handler but the admin still gets 403** (`adminbasic POST /prices`, `adminorder DELETE`): the 403 is produced inside the call chain, not at the gateway.
 - **State dependence:** the same POST /prices request is 200 on a fresh database and 403 afterwards; a delivery `save` runs only the first time.
+- **Entity side (database spans), create/read/update/delete:** 5 entities were read, 1 was updated (`PriceConfig`), none was created and none was deleted. On the first run, on a fresh database, one entity was also created (`InsidePaymentMoney`).
 - **Deletion:** no scenario deleted any data. Delete requests use dummy ids, so the method `deleteById` runs but no `Session.delete` reaches the database.
-- Anonymous gets 200 on `GET /adminbasic/prices`, and USER gets 200 on `DELETE /contacts/{id}`; both match the expectations in her file but are worth confirming.
+- Anonymous gets 200 on `GET /adminbasic/prices`, and USER gets 200 on `DELETE /contacts/{id}`; both match the expectations in her file.
 
 ## Methods behind the tested endpoints that did not run (`uncovered_reachable.txt`)
 
@@ -45,12 +64,12 @@ Reading: the overall figure is low because 13 endpoints are a small slice of 363
 2. **RAD does not work on this version of TrainTicket as shipped:** URLs are built with Java 9+ string concatenation (`invokedynamic`) and a runtime `ServiceResolver`, and RAD only understands `StringBuilder` and literal hosts. Patched (about 100 lines in 3 files, `patches/rad-*.patch`): 0 to 151 client calls found (of about 355 call sites), 138 flows, 226 links, 265 more static paths. Still missing roughly 60% of the call sites.
 3. **Static Analyzer, bug 2:** repository interfaces that redeclare `findById`, `deleteById` or `findAll` get compiler-generated bridge methods; the analyzer's names have no parameter types, so they became self-loops and every path ending there was dropped. Fixed: +588 paths.
 4. **Tracing configuration gaps:** 3 controller classes (`AdminBasicInfoController`, `AuthController`, `StationFoodController`) and 20 service methods were not in the include lists (49 methods). With them added, +6 methods are observed.
-5. **Constructors cannot be traced** through the agent's method include list (the parser rejects `<init>` and discards the whole list). Entity coverage therefore uses the database spans (Hibernate `Session.find/persist/merge/delete` and SQL), which also give the CRUD operation.
+5. **Constructors cannot be traced** through the agent's method include list (the parser rejects `<init>` and discards the whole list). Entity coverage therefore uses the database spans (Hibernate `Session.find`, `persist`, `merge`, `delete`, and SQL), which also give the CRUD operation.
 6. **Consolidated services contain copies** of entity classes and controllers: 197 `@Entity` classes but only 92 with a repository; one RAD link can point to several copies.
 
 ## Limits
 
-- Definitions of path, entity and data-operation coverage are my reading of the MSTC repo's notes. The four-dimension paper was not found publicly (only the endpoint-coverage papers, arXiv 2308.09257 and MDPI Electronics 2024), so they should be compared with it.
+- Definitions follow the paper's Appendix A (covered ÷ identifiable, system level = sum over services). Two points are our interpretation: the path abstraction (the manuscript's termination rule is a placeholder) and the entity and data-operation counting from repositories and database spans.
 - Static graph is incomplete (RAD ~40% of call sites, name-only vertices, interface and implementation merged, overloads collapsed). Reachability and path numbers are therefore lower bounds on what exists.
 - Test-trace selection is a heuristic (root operation `METHOD ts-...`, minus the runner's login).
 - CRUD type is classified from method names; `save` cannot be split into create and update.
@@ -59,6 +78,7 @@ Reading: the overall figure is low because 13 endpoints are a small slice of 363
 ## Files
 
 - `method_coverage.txt`, `reachability.txt`, `path_coverage.txt`, `crud_coverage.txt`, `uncovered_reachable.txt`: tool outputs.
+- `per_service.csv`: method coverage per service and layer, with the system-level sum.
 - `per_scenario.csv`: per scenario, endpoint, per-role status, controllers/services/repositories/entity operations executed.
 - `executed_methods_tests_only.txt`, `timeline.csv`: the numerator and the run timeline.
 - `../../patches/`: RAD and Static Analyzer patches. `../../tools/`: all scripts.
