@@ -1,0 +1,14 @@
+com.cloudhubs.trainticket.price.repository.InsidePaymentAddMoneyRepository.findAll
+com.cloudhubs.trainticket.price.repository.InsidePaymentAddMoneyRepository.findByUserId
+com.cloudhubs.trainticket.price.repository.InsidePaymentRepository.findAll
+com.cloudhubs.trainticket.price.repository.InsidePaymentRepository.findById
+com.cloudhubs.trainticket.price.repository.InsidePaymentRepository.findByOrderId
+com.cloudhubs.trainticket.price.repository.InsidePaymentRepository.findByUserId
+com.cloudhubs.trainticket.price.repository.PaymentRepository.findAll
+com.cloudhubs.trainticket.price.repository.PaymentRepository.findById
+com.cloudhubs.trainticket.price.repository.PaymentRepository.findByOrderId
+com.cloudhubs.trainticket.price.repository.PaymentRepository.findByUserId
+com.cloudhubs.trainticket.price.repository.PriceConfigRepository.findAll
+com.cloudhubs.trainticket.price.repository.PriceConfigRepository.findById
+com.cloudhubs.trainticket.price.repository.PriceConfigRepository.findByRouteIdAndTrainType
+com.cloudhubs.trainticket.price.repository.PriceConfigRepository.findByRouteIdsAndTrainTypes

@@ -1,0 +1,17 @@
+com.cloudhubs.trainticket.security.repository.ConfigRepository.deleteByName
+com.cloudhubs.trainticket.security.repository.ConfigRepository.findAll
+com.cloudhubs.trainticket.security.repository.ConfigRepository.findByName
+com.cloudhubs.trainticket.security.repository.ConsignPriceConfigRepository.findByIndex
+com.cloudhubs.trainticket.security.repository.SecurityRepository.deleteById
+com.cloudhubs.trainticket.security.repository.SecurityRepository.findAll
+com.cloudhubs.trainticket.security.repository.SecurityRepository.findById
+com.cloudhubs.trainticket.security.repository.SecurityRepository.findByName
+com.cloudhubs.trainticket.security.repository.TrainFoodRepository.deleteById
+com.cloudhubs.trainticket.security.repository.TrainFoodRepository.findAll
+com.cloudhubs.trainticket.security.repository.TrainFoodRepository.findById
+com.cloudhubs.trainticket.security.repository.TrainFoodRepository.findByTripId
+com.cloudhubs.trainticket.security.repository.TrainTypeRepository.deleteById
+com.cloudhubs.trainticket.security.repository.TrainTypeRepository.findAll
+com.cloudhubs.trainticket.security.repository.TrainTypeRepository.findById
+com.cloudhubs.trainticket.security.repository.TrainTypeRepository.findByName
+com.cloudhubs.trainticket.security.repository.TrainTypeRepository.findByNames

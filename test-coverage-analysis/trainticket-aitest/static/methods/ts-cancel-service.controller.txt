@@ -1,0 +1,3 @@
+com.cloudhubs.trainticket.cancel.controller.CancelController.calculate
+com.cloudhubs.trainticket.cancel.controller.CancelController.cancelTicket
+com.cloudhubs.trainticket.cancel.controller.CancelController.home

@@ -1,0 +1,14 @@
+com.cloudhubs.trainticket.consign.controller.ConsignController.findByAccountId
+com.cloudhubs.trainticket.consign.controller.ConsignController.findByConsignee
+com.cloudhubs.trainticket.consign.controller.ConsignController.findByOrderId
+com.cloudhubs.trainticket.consign.controller.ConsignController.home
+com.cloudhubs.trainticket.consign.controller.ConsignController.insertConsign
+com.cloudhubs.trainticket.consign.controller.ConsignController.updateConsign
+com.cloudhubs.trainticket.consign.controller.ConsignPriceController.getPriceByWeightAndRegion
+com.cloudhubs.trainticket.consign.controller.ConsignPriceController.getPriceConfig
+com.cloudhubs.trainticket.consign.controller.ConsignPriceController.getPriceInfo
+com.cloudhubs.trainticket.consign.controller.ConsignPriceController.home
+com.cloudhubs.trainticket.consign.controller.ConsignPriceController.modifyPriceConfig
+com.cloudhubs.trainticket.consign.controller.ExecuteControlller.collectTicket
+com.cloudhubs.trainticket.consign.controller.ExecuteControlller.executeTicket
+com.cloudhubs.trainticket.consign.controller.ExecuteControlller.home

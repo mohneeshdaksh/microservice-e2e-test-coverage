@@ -1,0 +1,17 @@
+com.cloudhubs.trainticket.delivery.controller.AdminUserController.addUser
+com.cloudhubs.trainticket.delivery.controller.AdminUserController.deleteUser
+com.cloudhubs.trainticket.delivery.controller.AdminUserController.getAllUsers
+com.cloudhubs.trainticket.delivery.controller.AdminUserController.home
+com.cloudhubs.trainticket.delivery.controller.AdminUserController.updateUser
+com.cloudhubs.trainticket.delivery.controller.InsidePaymentController.addMoney
+com.cloudhubs.trainticket.delivery.controller.InsidePaymentController.createAccount
+com.cloudhubs.trainticket.delivery.controller.InsidePaymentController.drawBack
+com.cloudhubs.trainticket.delivery.controller.InsidePaymentController.home
+com.cloudhubs.trainticket.delivery.controller.InsidePaymentController.pay
+com.cloudhubs.trainticket.delivery.controller.InsidePaymentController.payDifference
+com.cloudhubs.trainticket.delivery.controller.InsidePaymentController.queryAccount
+com.cloudhubs.trainticket.delivery.controller.InsidePaymentController.queryAddMoney
+com.cloudhubs.trainticket.delivery.controller.InsidePaymentController.queryPayment
+com.cloudhubs.trainticket.delivery.controller.TrainFoodController.getAllTrainFood
+com.cloudhubs.trainticket.delivery.controller.TrainFoodController.getTrainFoodOfTrip
+com.cloudhubs.trainticket.delivery.controller.TrainFoodController.home

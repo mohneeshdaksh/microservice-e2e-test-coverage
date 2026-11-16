@@ -1,0 +1,10 @@
+[2026-11-16T02:45:07.050Z] [INFO] Executing tests for: /api/v1/assuranceservice/assurances/12345/12345/DEFAULT
+[2026-11-16T02:45:07.050Z] [INFO] Base URL: http://localhost:8888
+  ✗ FAIL ROLE_ADMIN expected 200, got 403
+  ✗ FAIL ROLE_USER expected 200, got 400
+  ✓ PASS ANONYMOUS (403)
+  ✓ PASS INVALID_TOKEN (403)
+
+  Summary: 2/4 passed (50%)
+  2 test(s) failed
+[2026-11-16T02:45:07.317Z] [WARN] Some tests failed

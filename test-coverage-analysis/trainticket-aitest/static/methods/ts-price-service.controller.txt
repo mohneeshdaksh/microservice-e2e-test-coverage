@@ -1,0 +1,6 @@
+com.cloudhubs.trainticket.price.controller.PriceController.create
+com.cloudhubs.trainticket.price.controller.PriceController.delete
+com.cloudhubs.trainticket.price.controller.PriceController.home
+com.cloudhubs.trainticket.price.controller.PriceController.query
+com.cloudhubs.trainticket.price.controller.PriceController.queryAll
+com.cloudhubs.trainticket.price.controller.PriceController.update

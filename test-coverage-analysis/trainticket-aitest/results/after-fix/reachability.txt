@@ -1,0 +1,15 @@
+== ALL methods
+   controller      17 /  363 =   4.7%
+   service_impl    24 /  989 =   2.4%
+   repository       9 /  353 =   2.5%
+   ALL             50 / 1705 =   2.9%
+== reachable from ANY controller
+   controller      17 /  363 =   4.7%
+   service_impl    24 /  431 =   5.6%
+   repository       9 /  120 =   7.5%
+   ALL             50 /  914 =   5.5%
+== reachable from the 17 controllers the tests reached
+   controller      17 /   21 =  81.0%
+   service_impl    24 /   33 =  72.7%
+   repository       9 /   15 =  60.0%
+   ALL             50 /   69 =  72.5%

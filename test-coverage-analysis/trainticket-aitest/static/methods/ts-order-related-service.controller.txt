@@ -1,0 +1,13 @@
+com.cloudhubs.trainticket.orderrelated.controller.AssuranceController.createNewAssurance
+com.cloudhubs.trainticket.orderrelated.controller.AssuranceController.deleteAssurance
+com.cloudhubs.trainticket.orderrelated.controller.AssuranceController.deleteAssuranceByOrderId
+com.cloudhubs.trainticket.orderrelated.controller.AssuranceController.findAssuranceByOrderId
+com.cloudhubs.trainticket.orderrelated.controller.AssuranceController.getAllAssuranceType
+com.cloudhubs.trainticket.orderrelated.controller.AssuranceController.getAllAssurances
+com.cloudhubs.trainticket.orderrelated.controller.AssuranceController.getAssuranceById
+com.cloudhubs.trainticket.orderrelated.controller.AssuranceController.home
+com.cloudhubs.trainticket.orderrelated.controller.AssuranceController.modifyAssurance
+com.cloudhubs.trainticket.orderrelated.controller.PaymentController.addMoney
+com.cloudhubs.trainticket.orderrelated.controller.PaymentController.home
+com.cloudhubs.trainticket.orderrelated.controller.PaymentController.pay
+com.cloudhubs.trainticket.orderrelated.controller.PaymentController.query

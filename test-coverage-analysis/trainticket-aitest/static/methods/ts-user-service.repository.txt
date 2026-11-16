@@ -1,0 +1,8 @@
+com.cloudhubs.trainticket.user.repository.TripRepository.deleteByTripId
+com.cloudhubs.trainticket.user.repository.TripRepository.findAll
+com.cloudhubs.trainticket.user.repository.TripRepository.findByRouteId
+com.cloudhubs.trainticket.user.repository.TripRepository.findByTripId
+com.cloudhubs.trainticket.user.repository.UserRepository.deleteByUserId
+com.cloudhubs.trainticket.user.repository.UserRepository.findAll
+com.cloudhubs.trainticket.user.repository.UserRepository.findByUserId
+com.cloudhubs.trainticket.user.repository.UserRepository.findByUserName

@@ -1,0 +1,13 @@
+com.cloudhubs.trainticket.config.controller.PaymentController.addMoney
+com.cloudhubs.trainticket.config.controller.PaymentController.home
+com.cloudhubs.trainticket.config.controller.PaymentController.pay
+com.cloudhubs.trainticket.config.controller.PaymentController.query
+com.cloudhubs.trainticket.config.controller.UserController.deleteUserById
+com.cloudhubs.trainticket.config.controller.UserController.getAllUser
+com.cloudhubs.trainticket.config.controller.UserController.getUserByUserId
+com.cloudhubs.trainticket.config.controller.UserController.getUserByUserName
+com.cloudhubs.trainticket.config.controller.UserController.registerUser
+com.cloudhubs.trainticket.config.controller.UserController.testHello
+com.cloudhubs.trainticket.config.controller.UserController.updateUser
+com.cloudhubs.trainticket.config.controller.VerifyCodeController.imageCode
+com.cloudhubs.trainticket.config.controller.VerifyCodeController.verifyCode

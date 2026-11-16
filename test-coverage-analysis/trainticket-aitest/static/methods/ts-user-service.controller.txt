@@ -1,0 +1,10 @@
+com.cloudhubs.trainticket.user.controller.CancelController.calculate
+com.cloudhubs.trainticket.user.controller.CancelController.cancelTicket
+com.cloudhubs.trainticket.user.controller.CancelController.home
+com.cloudhubs.trainticket.user.controller.UserController.deleteUserById
+com.cloudhubs.trainticket.user.controller.UserController.getAllUser
+com.cloudhubs.trainticket.user.controller.UserController.getUserByUserId
+com.cloudhubs.trainticket.user.controller.UserController.getUserByUserName
+com.cloudhubs.trainticket.user.controller.UserController.registerUser
+com.cloudhubs.trainticket.user.controller.UserController.testHello
+com.cloudhubs.trainticket.user.controller.UserController.updateUser

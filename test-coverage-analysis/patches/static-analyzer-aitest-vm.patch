@@ -1,0 +1,68 @@
+diff --git a/Static Analyzer/src/main/java/edu/baylor/StaticAnalyzerApplication.java b/Static Analyzer/src/main/java/edu/baylor/StaticAnalyzerApplication.java
+index 3b3bbe9..0f007a7 100644
+--- a/Static Analyzer/src/main/java/edu/baylor/StaticAnalyzerApplication.java	
++++ b/Static Analyzer/src/main/java/edu/baylor/StaticAnalyzerApplication.java	
+@@ -52,18 +52,23 @@ public class StaticAnalyzerApplication implements CommandLineRunner {
+     @Override
+     public void run(String... args) throws Exception {
+ 
+-        //String directoryPath = "C:\\Users\\boyle\\Downloads\\Francis\\jars to run"; // Replace with your directory path
+-        String directoryPath = "C:\\Users\\boyle\\Downloads\\Francis\\jars"; // Replace with your directory path
+-        String outputPath = "C:\\Users\\boyle\\Downloads\\Francis\\cil-rad.gv";
++        // String directoryPath = "C:\\Users\\boyle\\Downloads\\Francis\\jars to run"; // Replace with your directory path
++        // String directoryPath = "C:\\Users\\boyle\\Downloads\\Francis\\jars"; // Replace with your directory path
++        String directoryPath = "/home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/trainticket-aitest/static/jars";
++
++        // String outputPath = "C:\\Users\\boyle\\Downloads\\Francis\\cil-rad.gv";
++        String outputPath = "/home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/trainticket-aitest/static/rad_flows.gv";
+ 
+         List<String> jarPaths = getJarFilesRecursively(directoryPath);
+ 
+ 
+-        String url = "http://localhost:8080"; // Replace with your API endpoint URL
++        // String url = "http://localhost:8080"; // Replace with your API endpoint URL
++        String url = "http://localhost:8081"; // 8080 is the TrainTicket UI on this VM
+ 
+         Map<String, String> jsonDataMap = new HashMap<>();
+         jsonDataMap.put("pathToCompiledMicroservices", directoryPath);
+-        jsonDataMap.put("organizationPath", "edu/fudanselab/trainticket");
++        //jsonDataMap.put("organizationPath", "edu/fudanselab/trainticket");
++        jsonDataMap.put("organizationPath", "com/cloudhubs/trainticket");
+         jsonDataMap.put("outputPath", outputPath);
+ 
+         Gson gson = new Gson();
+@@ -100,7 +105,8 @@ public class StaticAnalyzerApplication implements CommandLineRunner {
+         }
+ 
+         for (int i=0; i<jarPaths.size(); i++){
+-            analyze(jarPaths.get(i), "edu.fudanselab.trainticket");
++            // analyze(jarPaths.get(i), "edu.fudanselab.trainticket");
++            analyze(jarPaths.get(i), "com.cloudhubs.trainticket");
+         }
+ 
+         for(String s: allPossiblePathWithRestTemplate){
+@@ -129,7 +135,8 @@ public class StaticAnalyzerApplication implements CommandLineRunner {
+             //System.out.println(s);
+         }
+ 
+-        String fileName = "C:\\Users\\boyle\\Downloads\\Francis\\java-execution-path\\input.txt"; // Change this to your desired output file name
++        // String fileName = "C:\\Users\\boyle\\Downloads\\Francis\\java-execution-path\\input.txt"; // Change this to your desired output file name
++        String fileName = "/home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/trainticket-aitest/static/output/input.txt";
+ 
+         try {
+             // Create a FileOutputStream to write to the file
+@@ -302,9 +309,12 @@ public class StaticAnalyzerApplication implements CommandLineRunner {
+ 
+                     if (executingMethod.startsWith(prefix) || executingMethod.contains("RestTemplate")) {
+                         directedGraph.addVertex(executingMethod);
+-                        directedGraph.addEdge(currMethodName, executingMethod);
++                        if (!currMethodName.equals(executingMethod)) { // ignore self-loops (bridge methods in repositories)
++                            directedGraph.addEdge(currMethodName, executingMethod);
++                        }
+                     }
+-                } else if (flag == 1){
++                // } else if (flag == 1){
++                } else if (false /* was: flag == 1. An if instruction's operand is a jump offset, not a method reference */){
+ 
+                     int index = codeIterator.u16bitAt(position + 1);
+                     ConstPool constPool = codeAttribute.getConstPool();

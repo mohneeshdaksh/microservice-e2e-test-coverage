@@ -1,0 +1,17 @@
+com.cloudhubs.trainticket.security.controller.ConfigController.createConfig
+com.cloudhubs.trainticket.security.controller.ConfigController.deleteConfig
+com.cloudhubs.trainticket.security.controller.ConfigController.home
+com.cloudhubs.trainticket.security.controller.ConfigController.queryAll
+com.cloudhubs.trainticket.security.controller.ConfigController.retrieve
+com.cloudhubs.trainticket.security.controller.ConfigController.updateConfig
+com.cloudhubs.trainticket.security.controller.ConsignPriceController.getPriceByWeightAndRegion
+com.cloudhubs.trainticket.security.controller.ConsignPriceController.getPriceConfig
+com.cloudhubs.trainticket.security.controller.ConsignPriceController.getPriceInfo
+com.cloudhubs.trainticket.security.controller.ConsignPriceController.home
+com.cloudhubs.trainticket.security.controller.ConsignPriceController.modifyPriceConfig
+com.cloudhubs.trainticket.security.controller.SecurityController.check
+com.cloudhubs.trainticket.security.controller.SecurityController.create
+com.cloudhubs.trainticket.security.controller.SecurityController.delete
+com.cloudhubs.trainticket.security.controller.SecurityController.findAllSecurityConfig
+com.cloudhubs.trainticket.security.controller.SecurityController.home
+com.cloudhubs.trainticket.security.controller.SecurityController.update

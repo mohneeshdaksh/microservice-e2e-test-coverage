@@ -1,0 +1,13 @@
+com.cloudhubs.trainticket.config.repository.PaymentRepository.findAll
+com.cloudhubs.trainticket.config.repository.PaymentRepository.findById
+com.cloudhubs.trainticket.config.repository.PaymentRepository.findByOrderId
+com.cloudhubs.trainticket.config.repository.PaymentRepository.findByUserId
+com.cloudhubs.trainticket.config.repository.StationFoodRepository.deleteById
+com.cloudhubs.trainticket.config.repository.StationFoodRepository.findAll
+com.cloudhubs.trainticket.config.repository.StationFoodRepository.findById
+com.cloudhubs.trainticket.config.repository.StationFoodRepository.findByStationName
+com.cloudhubs.trainticket.config.repository.StationFoodRepository.findByStationNameIn
+com.cloudhubs.trainticket.config.repository.UserRepository.deleteByUserId
+com.cloudhubs.trainticket.config.repository.UserRepository.findAll
+com.cloudhubs.trainticket.config.repository.UserRepository.findByUserId
+com.cloudhubs.trainticket.config.repository.UserRepository.findByUserName

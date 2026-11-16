@@ -1,0 +1,27 @@
+== controller: reachable but not executed (4)
+    delivery.controller.InsidePaymentController.drawBack
+    station.controller.StationController.delete
+    travel.controller.OrderController.deleteOrder
+    user.controller.UserController.getUserByUserId
+== service: reachable but not executed (9)
+    cancel.service.CancelService.calculateRefund
+    cancel.service.CancelService.cancelFromOrder
+    cancel.service.CancelService.cancelFromOtherOrder
+    cancel.service.CancelService.drawbackMoney
+    cancel.service.CancelService.getAccount
+    delivery.service.InsidePaymentService.drawBack
+    station.service.StationService.delete
+    travel.service.OrderService.deleteOrder
+    user.service.UserService.findByUserId
+== repository: reachable but not executed (11)
+    contacts.repository.StationRepository.delete
+    delivery.repository.InsidePaymentAddMoneyRepository.save
+    preserve.repository.OrderOtherRepository.deleteById
+    preserve.repository.OrderRepository.save
+    price.repository.PriceConfigRepository.findById
+    station.repository.StationRepository.delete
+    station.repository.StationRepository.findById
+    travel.repository.OrderRepository.deleteById
+    travel.repository.OrderRepository.findById
+    user.repository.UserRepository.deleteByUserId
+    user.repository.UserRepository.save

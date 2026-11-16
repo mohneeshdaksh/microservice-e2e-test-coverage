@@ -1,0 +1,207 @@
+{
+  "scenarioId": "scn_orderservice:b846949a108b0a333793d69932570d74",
+  "serviceName": "ts-order-service",
+  "endpoint": "/api/v1/orderservice/order",
+  "method": "PUT",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/orderservice/order",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\"}",
+        "bodyJson": "{\"seatNumber\":\"G1234\",\"coachNumber\":42,\"accountId\":\"550e8400-e29b-41d4-a716-446655440000\",\"status\":1,\"documentType\":1,\"contactsName\":\"Sample Name\",\"id\":\"12345\",\"to\":\"example-value\",\"seatClass\":123,\"boughtDate\":\"2024-01-15T10:30:00Z\",\"contactsDocumentNumber\":\"example-value\",\"from\":\"example-value\",\"travelDate\":\"2024-01-15T10:30:00Z\",\"travelTime\":\"10:30:00\",\"trainNumber\":\"example-value\",\"price\":\"99.99\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}"
+        },
+        "body": {
+          "seatNumber": "G1234",
+          "coachNumber": 42,
+          "accountId": "550e8400-e29b-41d4-a716-446655440000",
+          "status": 1,
+          "documentType": 1,
+          "contactsName": "Sample Name",
+          "id": "12345",
+          "to": "example-value",
+          "seatClass": 123,
+          "boughtDate": "2024-01-15T10:30:00Z",
+          "contactsDocumentNumber": "example-value",
+          "from": "example-value",
+          "travelDate": "2024-01-15T10:30:00Z",
+          "travelTime": "10:30:00",
+          "trainNumber": "example-value",
+          "price": "99.99"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/orderservice/order",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\"}",
+        "bodyJson": "{\"seatNumber\":\"G1234\",\"coachNumber\":42,\"accountId\":\"550e8400-e29b-41d4-a716-446655440000\",\"status\":1,\"documentType\":1,\"contactsName\":\"Sample Name\",\"id\":\"12345\",\"to\":\"example-value\",\"seatClass\":123,\"boughtDate\":\"2024-01-15T10:30:00Z\",\"contactsDocumentNumber\":\"example-value\",\"from\":\"example-value\",\"travelDate\":\"2024-01-15T10:30:00Z\",\"travelTime\":\"10:30:00\",\"trainNumber\":\"example-value\",\"price\":\"99.99\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}"
+        },
+        "body": {
+          "seatNumber": "G1234",
+          "coachNumber": 42,
+          "accountId": "550e8400-e29b-41d4-a716-446655440000",
+          "status": 1,
+          "documentType": 1,
+          "contactsName": "Sample Name",
+          "id": "12345",
+          "to": "example-value",
+          "seatClass": 123,
+          "boughtDate": "2024-01-15T10:30:00Z",
+          "contactsDocumentNumber": "example-value",
+          "from": "example-value",
+          "travelDate": "2024-01-15T10:30:00Z",
+          "travelTime": "10:30:00",
+          "trainNumber": "example-value",
+          "price": "99.99"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/orderservice/order",
+        "headersJson": "{}",
+        "bodyJson": "{\"seatNumber\":\"G1234\",\"coachNumber\":42,\"accountId\":\"550e8400-e29b-41d4-a716-446655440000\",\"status\":1,\"documentType\":1,\"contactsName\":\"Sample Name\",\"id\":\"12345\",\"to\":\"example-value\",\"seatClass\":123,\"boughtDate\":\"2024-01-15T10:30:00Z\",\"contactsDocumentNumber\":\"example-value\",\"from\":\"example-value\",\"travelDate\":\"2024-01-15T10:30:00Z\",\"travelTime\":\"10:30:00\",\"trainNumber\":\"example-value\",\"price\":\"99.99\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {},
+        "body": {
+          "seatNumber": "G1234",
+          "coachNumber": 42,
+          "accountId": "550e8400-e29b-41d4-a716-446655440000",
+          "status": 1,
+          "documentType": 1,
+          "contactsName": "Sample Name",
+          "id": "12345",
+          "to": "example-value",
+          "seatClass": 123,
+          "boughtDate": "2024-01-15T10:30:00Z",
+          "contactsDocumentNumber": "example-value",
+          "from": "example-value",
+          "travelDate": "2024-01-15T10:30:00Z",
+          "travelTime": "10:30:00",
+          "trainNumber": "example-value",
+          "price": "99.99"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so ANONYMOUS requests are denied.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/orderservice/order",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_INVALID}}\"}",
+        "bodyJson": "{\"seatNumber\":\"G1234\",\"coachNumber\":42,\"accountId\":\"550e8400-e29b-41d4-a716-446655440000\",\"status\":1,\"documentType\":1,\"contactsName\":\"Sample Name\",\"id\":\"12345\",\"to\":\"example-value\",\"seatClass\":123,\"boughtDate\":\"2024-01-15T10:30:00Z\",\"contactsDocumentNumber\":\"example-value\",\"from\":\"example-value\",\"travelDate\":\"2024-01-15T10:30:00Z\",\"travelTime\":\"10:30:00\",\"trainNumber\":\"example-value\",\"price\":\"99.99\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_INVALID}}"
+        },
+        "body": {
+          "seatNumber": "G1234",
+          "coachNumber": 42,
+          "accountId": "550e8400-e29b-41d4-a716-446655440000",
+          "status": 1,
+          "documentType": 1,
+          "contactsName": "Sample Name",
+          "id": "12345",
+          "to": "example-value",
+          "seatClass": 123,
+          "boughtDate": "2024-01-15T10:30:00Z",
+          "contactsDocumentNumber": "example-value",
+          "from": "example-value",
+          "travelDate": "2024-01-15T10:30:00Z",
+          "travelTime": "10:30:00",
+          "trainNumber": "example-value",
+          "price": "99.99"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          400,
+          403,
+          500,
+          502,
+          503
+        ]
+      },
+      "rationale": "The token is invalid, so the request is rejected.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-05T06:01:45.259Z",
+  "llmModel": "qwen2.5-coder:7b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "order",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "SIMPLE"
+  }
+}

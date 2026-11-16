@@ -1,0 +1,7 @@
+com.cloudhubs.trainticket.assurance.controller.TrainController.create
+com.cloudhubs.trainticket.assurance.controller.TrainController.delete
+com.cloudhubs.trainticket.assurance.controller.TrainController.home
+com.cloudhubs.trainticket.assurance.controller.TrainController.query
+com.cloudhubs.trainticket.assurance.controller.TrainController.retrieve
+com.cloudhubs.trainticket.assurance.controller.TrainController.retrieveByName
+com.cloudhubs.trainticket.assurance.controller.TrainController.update

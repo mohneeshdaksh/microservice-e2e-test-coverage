@@ -1,0 +1,8 @@
+com.cloudhubs.trainticket.rebook.repository.TripRepository.deleteByTripId
+com.cloudhubs.trainticket.rebook.repository.TripRepository.findAll
+com.cloudhubs.trainticket.rebook.repository.TripRepository.findByRouteId
+com.cloudhubs.trainticket.rebook.repository.TripRepository.findByTripId
+com.cloudhubs.trainticket.rebook.repository.WaitListOrderRepository.deleteById
+com.cloudhubs.trainticket.rebook.repository.WaitListOrderRepository.findAll
+com.cloudhubs.trainticket.rebook.repository.WaitListOrderRepository.findByAccountId
+com.cloudhubs.trainticket.rebook.repository.WaitListOrderRepository.findById

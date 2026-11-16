@@ -1,0 +1,9 @@
+[2026-11-14T06:29:23.943Z] [INFO] Executing tests for: /api/v1/contactservice/contacts/{contactsId}
+[2026-11-14T06:29:23.944Z] [INFO] Base URL: http://localhost:8888
+  ✓ PASS ROLE_ADMIN (200)
+  ✓ PASS ROLE_USER (200)
+  ✓ PASS ANONYMOUS (403)
+  ✓ PASS INVALID_TOKEN (403)
+
+  Summary: 4/4 passed (100%)
+[2026-11-14T06:29:24.219Z] [SUCCESS] All tests passed!

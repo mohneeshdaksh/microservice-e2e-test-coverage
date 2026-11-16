@@ -1,0 +1,12 @@
+### method coverage, all services
+controller      17 /  363 =   4.7%  (executed but undeclared: 0)
+service_impl    24 /  989 =   2.4%  (executed but undeclared: 0)
+repository       9 /  353 =   2.5%  (executed but undeclared: 1)
+ALL             50 / 1705 =   2.9%
+
+### method coverage, only the services the tests touched
+services in scope: 8  (adminservice cancel contacts delivery order preserve price user)
+controller      17 /  120 =  14.2%
+service_impl    24 /  473 =   5.1%
+repository       9 /  132 =   6.8%
+ALL (scoped)    50 /  725 =   6.9%

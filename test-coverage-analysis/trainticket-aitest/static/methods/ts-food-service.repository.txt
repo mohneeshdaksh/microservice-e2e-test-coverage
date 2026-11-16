@@ -1,0 +1,12 @@
+com.cloudhubs.trainticket.food.repository.FoodDeliveryOrderRepository.findAll
+com.cloudhubs.trainticket.food.repository.FoodDeliveryOrderRepository.findByStationFoodStoreId
+com.cloudhubs.trainticket.food.repository.FoodOrderRepository.deleteById
+com.cloudhubs.trainticket.food.repository.FoodOrderRepository.deleteFoodOrderByOrderId
+com.cloudhubs.trainticket.food.repository.FoodOrderRepository.findAll
+com.cloudhubs.trainticket.food.repository.FoodOrderRepository.findById
+com.cloudhubs.trainticket.food.repository.FoodOrderRepository.findByOrderId
+com.cloudhubs.trainticket.food.repository.StationFoodRepository.deleteById
+com.cloudhubs.trainticket.food.repository.StationFoodRepository.findAll
+com.cloudhubs.trainticket.food.repository.StationFoodRepository.findById
+com.cloudhubs.trainticket.food.repository.StationFoodRepository.findByStationName
+com.cloudhubs.trainticket.food.repository.StationFoodRepository.findByStationNameIn

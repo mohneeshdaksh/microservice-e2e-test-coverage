@@ -1,0 +1,14 @@
+com.cloudhubs.trainticket.order.controller.AdminOrderController.addOrder
+com.cloudhubs.trainticket.order.controller.AdminOrderController.deleteOrder
+com.cloudhubs.trainticket.order.controller.AdminOrderController.getAllOrders
+com.cloudhubs.trainticket.order.controller.AdminOrderController.home
+com.cloudhubs.trainticket.order.controller.AdminOrderController.updateOrder
+com.cloudhubs.trainticket.order.controller.PreserveController.home
+com.cloudhubs.trainticket.order.controller.PreserveController.preserve
+com.cloudhubs.trainticket.order.controller.TravelPlanController.getByCheapest
+com.cloudhubs.trainticket.order.controller.TravelPlanController.getByMinStation
+com.cloudhubs.trainticket.order.controller.TravelPlanController.getByQuickest
+com.cloudhubs.trainticket.order.controller.TravelPlanController.getTransferResult
+com.cloudhubs.trainticket.order.controller.TravelPlanController.home
+com.cloudhubs.trainticket.order.controller.UserServiceController.getUserDetailsById
+com.cloudhubs.trainticket.order.controller.UserServiceController.getUsersByDeptId

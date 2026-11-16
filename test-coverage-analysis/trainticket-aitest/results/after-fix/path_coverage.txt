@@ -1,0 +1,11 @@
+test traces used: 52   observable methods: 2318
+static edges: 2112 (cross-service 105)   dynamic edges: 42 (cross-service 2)
+EDGE coverage: 41 / 2112 = 1.9%   cross-service: 1 / 105 = 1.0%
+static chains: 1838   dynamic chains: 23
+CHAIN coverage: 19 / 1838 = 1.03%
+dynamic edges NOT in static (first 8):
+    order.service.AdminOrderService.deleteOrder -> preserve.controller.OrderOtherController.deleteOrder
+dynamic chains NOT in static (first 3):
+    order.controller.AdminOrderController.deleteOrder > order.service.AdminOrderService.deleteOrder > preserve.controller.OrderOtherController.deleteOrder > preserve.service.OrderOtherService.deleteOrder
+    preserve.util.StringUtils.Date2String
+    price.controller.PriceController.queryAll > price.service.PriceService.findAllPriceConfig > price.repository.PriceConfigRepository.findAll

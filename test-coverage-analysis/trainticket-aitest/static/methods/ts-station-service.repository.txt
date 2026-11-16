@@ -1,0 +1,16 @@
+com.cloudhubs.trainticket.station.repository.ConfigRepository.deleteByName
+com.cloudhubs.trainticket.station.repository.ConfigRepository.findAll
+com.cloudhubs.trainticket.station.repository.ConfigRepository.findByName
+com.cloudhubs.trainticket.station.repository.ContactsRepository.deleteById
+com.cloudhubs.trainticket.station.repository.ContactsRepository.findAll
+com.cloudhubs.trainticket.station.repository.ContactsRepository.findByAccountId
+com.cloudhubs.trainticket.station.repository.ContactsRepository.findByAccountIdAndDocumentTypeAndDocumentType
+com.cloudhubs.trainticket.station.repository.ContactsRepository.findById
+com.cloudhubs.trainticket.station.repository.StationRepository.findAll
+com.cloudhubs.trainticket.station.repository.StationRepository.findById
+com.cloudhubs.trainticket.station.repository.StationRepository.findByName
+com.cloudhubs.trainticket.station.repository.StationRepository.findByNames
+com.cloudhubs.trainticket.station.repository.WaitListOrderRepository.deleteById
+com.cloudhubs.trainticket.station.repository.WaitListOrderRepository.findAll
+com.cloudhubs.trainticket.station.repository.WaitListOrderRepository.findByAccountId
+com.cloudhubs.trainticket.station.repository.WaitListOrderRepository.findById

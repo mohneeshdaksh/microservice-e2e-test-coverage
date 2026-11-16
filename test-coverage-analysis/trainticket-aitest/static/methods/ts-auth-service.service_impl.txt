@@ -1,0 +1,7 @@
+com.cloudhubs.trainticket.auth.service.impl.AuthUserServiceImpl.checkUserCreateInfo
+com.cloudhubs.trainticket.auth.service.impl.AuthUserServiceImpl.createDefaultAuthUser
+com.cloudhubs.trainticket.auth.service.impl.AuthUserServiceImpl.deleteByUserId
+com.cloudhubs.trainticket.auth.service.impl.AuthUserServiceImpl.getAllUser
+com.cloudhubs.trainticket.auth.service.impl.AuthUserServiceImpl.saveUser
+com.cloudhubs.trainticket.auth.service.impl.ServiceResolverImpl.getServiceUrl
+com.cloudhubs.trainticket.auth.service.impl.TokenServiceImpl.getToken

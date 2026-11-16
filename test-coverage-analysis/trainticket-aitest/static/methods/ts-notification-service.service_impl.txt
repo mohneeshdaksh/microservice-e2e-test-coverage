@@ -1,0 +1,16 @@
+com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.checkStationExists
+com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.checkStationsExists
+com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.getRouteByRouteId
+com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.getRoutesByRouteIds
+com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForStationId
+com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravel
+com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravels
+com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryPriceConfigByRouteIdAndTrainType
+com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryPriceConfigByRouteIdsAndTrainTypes
+com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryTrainTypeByName
+com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryTrainTypeByNames
+com.cloudhubs.trainticket.notification.service.impl.NotificationServiceImpl.orderCancelSuccess
+com.cloudhubs.trainticket.notification.service.impl.NotificationServiceImpl.orderChangedSuccess
+com.cloudhubs.trainticket.notification.service.impl.NotificationServiceImpl.orderCreateSuccess
+com.cloudhubs.trainticket.notification.service.impl.NotificationServiceImpl.preserveSuccess
+com.cloudhubs.trainticket.notification.service.impl.ServiceResolverImpl.getServiceUrl

@@ -1,0 +1,151 @@
+diff --git a/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/analyzer/SpringClientAnalyzer.java b/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/analyzer/SpringClientAnalyzer.java
+index d15aef9..85380c2 100644
+--- a/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/analyzer/SpringClientAnalyzer.java
++++ b/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/analyzer/SpringClientAnalyzer.java
+@@ -84,6 +84,20 @@ public class SpringClientAnalyzer {
+                 log.info(ctMethod.getLongName() + " exchange type " + foundMethod.httpMethod.toString());
+             }
+ 
++            // url built with Java 9+ string concatenation (invokedynamic): read the path from its recipe
++            String concatUrl = LocalVariableScanner.findConcatUrl(instructions, index);
++            if (concatUrl != null) {
++                RestEntity concatEntity = new RestEntity();
++                concatEntity.setClient(true);
++                concatEntity.setHttpMethod(foundMethod.httpMethod);
++                concatEntity.setUrl(concatUrl);
++                concatEntity.setClassName(ctClass.getName());
++                concatEntity.setMethodName(ctMethod.getName());
++                concatEntity.setReturnType(Helper.getReturnType(ctMethod));
++                restEntities.add(concatEntity);
++                continue;
++            }
++
+             // find url
+             try {
+                 List<StringStackElement> stringStackElements = LocalVariableScanner.peekParamForMethodCall(
+diff --git a/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/dataflow/LocalVariableScanner.java b/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/dataflow/LocalVariableScanner.java
+index 9b2b286..a34b864 100644
+--- a/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/dataflow/LocalVariableScanner.java
++++ b/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/dataflow/LocalVariableScanner.java
+@@ -35,6 +35,50 @@ public class LocalVariableScanner {
+         throw new DataFlowException("method not found");
+     }
+ 
++    /**
++     * Finds the url path of a RestTemplate call whose url is built with Java 9+ string concatenation,
++     * e.g. serviceResolver.getServiceUrl("ts-user-service") + "/api/v1/userservice/users/" + id.
++     * It walks back from the call to the nearest concatenation recipe that contains a '/' and stops at
++     * the previous RestTemplate call. The leading argument (the base url) is dropped and every other
++     * argument becomes {var}. Returns null when no such recipe is found.
++     */
++    public static String findConcatUrl(List<InstructionInfo> instructions, int index) {
++        for (int i = index - 1; i >= 0 && i >= index - 80; i--) {
++            InstructionInfo instruction = instructions.get(i);
++            if (instruction.getInstruction() instanceof IndexWrapper) {
++                IndexWrapper wrapper = (IndexWrapper) instruction.getInstruction();
++
++                if (wrapper.getType().equals("Method") && wrapper.getValue() instanceof String
++                        && ((String) wrapper.getValue()).contains("org.springframework.web.client.RestTemplate.")) {
++                    return null; // reached the previous RestTemplate call
++                }
++
++                if (wrapper.getType().equals("Concat") && wrapper.getValue() instanceof String) {
++                    String recipe = (String) wrapper.getValue();
++                    if (recipe.contains("/")) {
++                        return recipeToPath(recipe);
++                    }
++                }
++            }
++        }
++        return null;
++    }
++
++    private static String recipeToPath(String recipe) {
++        StringBuilder path = new StringBuilder();
++        for (int i = 0; i < recipe.length(); i++) {
++            char c = recipe.charAt(i);
++            if (c == '\u0001') {
++                if (i != 0) {
++                    path.append("{var}"); // runtime argument inside the path
++                } // else: leading argument is the base url, drop it
++            } else if (c != '\u0002') { // \u0002 marks a bootstrap constant, not needed here
++                path.append(c);
++            }
++        }
++        return path.toString();
++    }
++
+     public static List<StringStackElement> peekParamForMethodCall(List<InstructionInfo> instructions, int index, int numberOfParams) throws DataFlowException {
+         // skip through
+         for (index = index - 1; index >= 0 && index < instructions.size(); index--) {
+diff --git a/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/instruction/InstructionScanner.java b/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/instruction/InstructionScanner.java
+index 3b0f154..e22d63f 100644
+--- a/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/instruction/InstructionScanner.java
++++ b/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/instruction/InstructionScanner.java
+@@ -27,9 +27,18 @@ public class InstructionScanner implements Opcode {
+         MethodInfo info = method.getMethodInfo2();
+         ConstPool pool = info.getConstPool();
+         CodeAttribute code = info.getCodeAttribute();
++
++        // bootstrap methods are needed to read the recipe of invokedynamic string concatenation (Java 9+)
++        BootstrapMethodsAttribute bootstrap = null;
++        try {
++            bootstrap = (BootstrapMethodsAttribute) method.getDeclaringClass().getClassFile2()
++                    .getAttribute(BootstrapMethodsAttribute.tag);
++        } catch (Exception ignore) {
++        }
++
+         if (code != null) {
+             int pos;
+-            for (CodeIterator iterator = code.iterator(); iterator.hasNext(); instructionInfos.add(getInstructionInfo(iterator, pos, pool))) {
++            for (CodeIterator iterator = code.iterator(); iterator.hasNext(); instructionInfos.add(getInstructionInfo(iterator, pos, pool, bootstrap))) {
+                 try {
+                     pos = iterator.next();
+                 } catch (BadBytecode var8) {
+@@ -43,6 +52,10 @@ public class InstructionScanner implements Opcode {
+     }
+ 
+     public static InstructionInfo getInstructionInfo(CodeIterator iter, int pos, ConstPool pool) {
++        return getInstructionInfo(iter, pos, pool, null);
++    }
++
++    public static InstructionInfo getInstructionInfo(CodeIterator iter, int pos, ConstPool pool, BootstrapMethodsAttribute bootstrap) {
+         int opcode = iter.byteAt(pos);
+         if (opcode <= opcodes.length && opcode >= 0) {
+             String opstring = opcodes[opcode];
+@@ -241,7 +254,7 @@ public class InstructionScanner implements Opcode {
+                 case 185:
+                     return new InstructionInfo(pos, opstring, interfaceMethodInfo(pool, iter.u16bitAt(pos + 1)));
+                 case 186:
+-                    return new InstructionInfo(pos, opstring, iter.u16bitAt(pos + 1));
++                    return new InstructionInfo(pos, opstring, invokeDynamicInfo(pool, iter.u16bitAt(pos + 1), bootstrap));
+                 case 187:
+                     return new InstructionInfo(pos, opstring, classInfo(pool, iter.u16bitAt(pos + 1)));
+                 case 188:
+@@ -307,6 +320,26 @@ public class InstructionScanner implements Opcode {
+         }
+     }
+ 
++    /**
++     * For a Java 9+ string concatenation (invokedynamic makeConcatWithConstants) returns the recipe,
++     * e.g. "\u0001/api/v1/users/\u0001", where \u0001 marks a runtime argument.
++     * For any other invokedynamic the raw constant pool index is returned, as before.
++     */
++    private static Object invokeDynamicInfo(ConstPool pool, int index, BootstrapMethodsAttribute bootstrap) {
++        try {
++            int nameAndType = pool.getInvokeDynamicNameAndType(index);
++            String name = pool.getUtf8Info(pool.getNameAndTypeName(nameAndType));
++            if ("makeConcatWithConstants".equals(name) && bootstrap != null) {
++                BootstrapMethodsAttribute.BootstrapMethod bm = bootstrap.getMethods()[pool.getInvokeDynamicBootstrap(index)];
++                if (bm.arguments.length > 0 && pool.getTag(bm.arguments[0]) == ConstPool.CONST_String) {
++                    return new IndexWrapper(index, "Concat", pool.getStringInfo(bm.arguments[0]));
++                }
++            }
++        } catch (Exception ignore) {
++        }
++        return index;
++    }
++
+     private static IndexWrapper classInfo(ConstPool pool, int index) {
+         return new IndexWrapper(index, "Class", pool.getClassInfo(index));
+     }

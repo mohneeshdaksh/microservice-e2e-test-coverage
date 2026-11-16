@@ -1,0 +1,14 @@
+com.cloudhubs.trainticket.preserve.repository.OrderOtherRepository.deleteById
+com.cloudhubs.trainticket.preserve.repository.OrderOtherRepository.findAll
+com.cloudhubs.trainticket.preserve.repository.OrderOtherRepository.findByAccountId
+com.cloudhubs.trainticket.preserve.repository.OrderOtherRepository.findById
+com.cloudhubs.trainticket.preserve.repository.OrderOtherRepository.findByTravelDateAndTrainNumber
+com.cloudhubs.trainticket.preserve.repository.OrderRepository.deleteById
+com.cloudhubs.trainticket.preserve.repository.OrderRepository.findAll
+com.cloudhubs.trainticket.preserve.repository.OrderRepository.findByAccountId
+com.cloudhubs.trainticket.preserve.repository.OrderRepository.findById
+com.cloudhubs.trainticket.preserve.repository.OrderRepository.findByTravelDateAndTrainNumber
+com.cloudhubs.trainticket.preserve.repository.TripRepository.deleteByTripId
+com.cloudhubs.trainticket.preserve.repository.TripRepository.findAll
+com.cloudhubs.trainticket.preserve.repository.TripRepository.findByRouteId
+com.cloudhubs.trainticket.preserve.repository.TripRepository.findByTripId

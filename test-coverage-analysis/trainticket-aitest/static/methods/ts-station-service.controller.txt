@@ -1,0 +1,17 @@
+com.cloudhubs.trainticket.station.controller.ContactsController.createNewContacts
+com.cloudhubs.trainticket.station.controller.ContactsController.createNewContactsAdmin
+com.cloudhubs.trainticket.station.controller.ContactsController.deleteContacts
+com.cloudhubs.trainticket.station.controller.ContactsController.findContactsByAccountId
+com.cloudhubs.trainticket.station.controller.ContactsController.getAllContacts
+com.cloudhubs.trainticket.station.controller.ContactsController.getContactsByContactsId
+com.cloudhubs.trainticket.station.controller.ContactsController.home
+com.cloudhubs.trainticket.station.controller.ContactsController.modifyContacts
+com.cloudhubs.trainticket.station.controller.StationController.create
+com.cloudhubs.trainticket.station.controller.StationController.delete
+com.cloudhubs.trainticket.station.controller.StationController.home
+com.cloudhubs.trainticket.station.controller.StationController.query
+com.cloudhubs.trainticket.station.controller.StationController.queryById
+com.cloudhubs.trainticket.station.controller.StationController.queryForIdBatch
+com.cloudhubs.trainticket.station.controller.StationController.queryForNameBatch
+com.cloudhubs.trainticket.station.controller.StationController.queryForStationId
+com.cloudhubs.trainticket.station.controller.StationController.update

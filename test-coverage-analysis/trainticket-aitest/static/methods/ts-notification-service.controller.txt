@@ -1,0 +1,11 @@
+com.cloudhubs.trainticket.notification.controller.BasicController.home
+com.cloudhubs.trainticket.notification.controller.BasicController.queryForStationId
+com.cloudhubs.trainticket.notification.controller.BasicController.queryForTravel
+com.cloudhubs.trainticket.notification.controller.BasicController.queryForTravels
+com.cloudhubs.trainticket.notification.controller.NotificationController.home
+com.cloudhubs.trainticket.notification.controller.NotificationController.order_cancel_success
+com.cloudhubs.trainticket.notification.controller.NotificationController.order_changed_success
+com.cloudhubs.trainticket.notification.controller.NotificationController.order_create_success
+com.cloudhubs.trainticket.notification.controller.NotificationController.preserve_success
+com.cloudhubs.trainticket.notification.controller.NotificationController.test_send
+com.cloudhubs.trainticket.notification.controller.NotificationController.test_send_mail

@@ -1,0 +1,6 @@
+com.cloudhubs.trainticket.auth.controller.AuthController.createDefaultUser
+com.cloudhubs.trainticket.auth.controller.AuthController.getHello
+com.cloudhubs.trainticket.auth.controller.AuthUserController.deleteUserById
+com.cloudhubs.trainticket.auth.controller.AuthUserController.getAllUser
+com.cloudhubs.trainticket.auth.controller.AuthUserController.getHello
+com.cloudhubs.trainticket.auth.controller.AuthUserController.getToken

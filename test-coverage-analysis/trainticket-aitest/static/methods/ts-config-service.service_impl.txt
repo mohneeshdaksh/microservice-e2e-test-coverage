@@ -1,0 +1,16 @@
+com.cloudhubs.trainticket.config.service.impl.PaymentServiceImpl.addMoney
+com.cloudhubs.trainticket.config.service.impl.PaymentServiceImpl.initPayment
+com.cloudhubs.trainticket.config.service.impl.PaymentServiceImpl.pay
+com.cloudhubs.trainticket.config.service.impl.PaymentServiceImpl.query
+com.cloudhubs.trainticket.config.service.impl.ServiceResolverImpl.getServiceUrl
+com.cloudhubs.trainticket.config.service.impl.UserServiceImpl.createDefaultAuthUser
+com.cloudhubs.trainticket.config.service.impl.UserServiceImpl.deleteUser
+com.cloudhubs.trainticket.config.service.impl.UserServiceImpl.deleteUserAuth
+com.cloudhubs.trainticket.config.service.impl.UserServiceImpl.findByUserId
+com.cloudhubs.trainticket.config.service.impl.UserServiceImpl.findByUserName
+com.cloudhubs.trainticket.config.service.impl.UserServiceImpl.getAllUsers
+com.cloudhubs.trainticket.config.service.impl.UserServiceImpl.saveUser
+com.cloudhubs.trainticket.config.service.impl.UserServiceImpl.updateUser
+com.cloudhubs.trainticket.config.service.impl.VerifyCodeServiceImpl.getImageCode
+com.cloudhubs.trainticket.config.service.impl.VerifyCodeServiceImpl.getRandColor
+com.cloudhubs.trainticket.config.service.impl.VerifyCodeServiceImpl.verifyCode

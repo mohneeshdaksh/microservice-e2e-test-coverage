@@ -1,0 +1,30 @@
+diff --git a/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/analyzer/Helper.java b/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/analyzer/Helper.java
+index ed7e669..37fd8ea 100644
+--- a/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/analyzer/Helper.java
++++ b/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/analyzer/Helper.java
+@@ -58,6 +58,10 @@ public class Helper {
+ 
+     public static boolean matchUrl(String clientUrl, String serverUrl) {
+         if (clientUrl == null || serverUrl == null) return false;
++        // a client url that is only a path (host resolved at runtime) is compared with the path of the server url
++        if (clientUrl.startsWith("/")) {
++            serverUrl = serverUrl.replaceFirst("^[a-zA-Z][a-zA-Z0-9+.-]*://[^/]*", "");
++        }
+         return removeAmbiguity(clientUrl).equals(removeAmbiguity(serverUrl));
+     }
+ 
+diff --git a/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/dataflow/LocalVariableScanner.java b/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/dataflow/LocalVariableScanner.java
+index a34b864..1c9598b 100644
+--- a/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/dataflow/LocalVariableScanner.java
++++ b/library/src/main/java/edu/baylor/ecs/cloudhubs/rad/dataflow/LocalVariableScanner.java
+@@ -76,7 +76,9 @@ public class LocalVariableScanner {
+                 path.append(c);
+             }
+         }
+-        return path.toString();
++        String result = path.toString();
++        int query = result.indexOf('?');
++        return query >= 0 ? result.substring(0, query) : result; // servers are listed without query strings
+     }
+ 
+     public static List<StringStackElement> peekParamForMethodCall(List<InstructionInfo> instructions, int index, int numberOfParams) throws DataFlowException {

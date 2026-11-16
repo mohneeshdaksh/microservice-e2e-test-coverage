@@ -1,0 +1,4 @@
+com.cloudhubs.trainticket.auth.repository.AuthUserRepository.deleteByUserId
+com.cloudhubs.trainticket.auth.repository.AuthUserRepository.findByUsername
+com.cloudhubs.trainticket.auth.repository.UserRepository.deleteByUserId
+com.cloudhubs.trainticket.auth.repository.UserRepository.findByUsername
