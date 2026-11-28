@@ -474,3 +474,4 @@ nohup: ignoring input
 2026-11-16 03:48:04.231  INFO 2165586 --- [nio-8081-exec-6] e.b.e.c.r.analyzer.SpringClientAnalyzer  : com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.getAllUsers(org.springframework.http.HttpHeaders) exchange type GET
 2026-11-16 03:48:04.231  INFO 2165586 --- [nio-8081-exec-6] e.b.e.c.r.analyzer.SpringClientAnalyzer  : com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.updateUser(com.cloudhubs.trainticket.user.dto.UserDto,org.springframework.http.HttpHeaders) exchange type PUT
 2026-11-16 03:48:04.231  INFO 2165586 --- [nio-8081-exec-6] e.b.e.c.r.analyzer.SpringClientAnalyzer  : com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.addUser(com.cloudhubs.trainticket.user.dto.UserDto,org.springframework.http.HttpHeaders) exchange type POST
+2026-11-16 17:28:52.761  INFO 2165586 --- [extShutdownHook] o.s.s.concurrent.ThreadPoolTaskExecutor  : Shutting down ExecutorService 'applicationTaskExecutor'

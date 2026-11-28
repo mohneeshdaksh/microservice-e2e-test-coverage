@@ -1,3 +1,4 @@
 test-coverage-analysis/repositories/
 test-coverage-analysis/trainticket-aitest/runs/runner-output/curl-commands/
 .DS_Store
+*.pid
