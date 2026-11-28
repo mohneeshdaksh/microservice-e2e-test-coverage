@@ -1,0 +1,195 @@
+{
+  "scenarioId": "scn_fooddeliveryservice:130cb7e037b8269b69d42fb8ffb35483",
+  "serviceName": "ts-fooddelivery-service",
+  "endpoint": "/api/v1/fooddeliveryservice/orders",
+  "method": "POST",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/fooddeliveryservice/orders",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\"}",
+        "bodyJson": "{\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"foodList\":[{\"price\":10,\"foodName\":\"Pizza\"}],\"stationFoodStoreId\":\"550e8400-e29b-41d4-a716-446655440001\",\"deliveryTime\":\"2026-12-01T12:00:00Z\",\"deliveryFee\":5,\"tripId\":\"550e8400-e29b-41d4-a716-446655440002\",\"createdTime\":\"2026-12-01T12:00:00Z\",\"seatNo\":\"A1\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}"
+        },
+        "body": {
+          "id": "550e8400-e29b-41d4-a716-446655440000",
+          "foodList": [
+            {
+              "price": 10,
+              "foodName": "Pizza"
+            }
+          ],
+          "stationFoodStoreId": "550e8400-e29b-41d4-a716-446655440001",
+          "deliveryTime": "2026-12-01T12:00:00Z",
+          "deliveryFee": 5,
+          "tripId": "550e8400-e29b-41d4-a716-446655440002",
+          "createdTime": "2026-12-01T12:00:00Z",
+          "seatNo": "A1"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/fooddeliveryservice/orders",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\"}",
+        "bodyJson": "{\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"foodList\":[{\"price\":10,\"foodName\":\"Pizza\"}],\"stationFoodStoreId\":\"550e8400-e29b-41d4-a716-446655440001\",\"deliveryTime\":\"2026-12-01T12:00:00Z\",\"deliveryFee\":5,\"tripId\":\"550e8400-e29b-41d4-a716-446655440002\",\"createdTime\":\"2026-12-01T12:00:00Z\",\"seatNo\":\"A1\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}"
+        },
+        "body": {
+          "id": "550e8400-e29b-41d4-a716-446655440000",
+          "foodList": [
+            {
+              "price": 10,
+              "foodName": "Pizza"
+            }
+          ],
+          "stationFoodStoreId": "550e8400-e29b-41d4-a716-446655440001",
+          "deliveryTime": "2026-12-01T12:00:00Z",
+          "deliveryFee": 5,
+          "tripId": "550e8400-e29b-41d4-a716-446655440002",
+          "createdTime": "2026-12-01T12:00:00Z",
+          "seatNo": "A1"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/fooddeliveryservice/orders",
+        "headersJson": "{\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"foodList\":[{\"price\":10,\"foodName\":\"Pizza\"}],\"stationFoodStoreId\":\"550e8400-e29b-41d4-a716-446655440001\",\"deliveryTime\":\"2026-12-01T12:00:00Z\",\"deliveryFee\":5,\"tripId\":\"550e8400-e29b-41d4-a716-446655440002\",\"createdTime\":\"2026-12-01T12:00:00Z\",\"seatNo\":\"A1\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "id": "550e8400-e29b-41d4-a716-446655440000",
+          "foodList": [
+            {
+              "price": 10,
+              "foodName": "Pizza"
+            }
+          ],
+          "stationFoodStoreId": "550e8400-e29b-41d4-a716-446655440001",
+          "deliveryTime": "2026-12-01T12:00:00Z",
+          "deliveryFee": 5,
+          "tripId": "550e8400-e29b-41d4-a716-446655440002",
+          "createdTime": "2026-12-01T12:00:00Z",
+          "seatNo": "A1"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "is_public is true, so anonymous access is allowed.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/fooddeliveryservice/orders",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_INVALID}}\"}",
+        "bodyJson": "{\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"foodList\":[{\"price\":10,\"foodName\":\"Pizza\"}],\"stationFoodStoreId\":\"550e8400-e29b-41d4-a716-446655440001\",\"deliveryTime\":\"2026-12-01T12:00:00Z\",\"deliveryFee\":5,\"tripId\":\"550e8400-e29b-41d4-a716-446655440002\",\"createdTime\":\"2026-12-01T12:00:00Z\",\"seatNo\":\"A1\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_INVALID}}"
+        },
+        "body": {
+          "id": "550e8400-e29b-41d4-a716-446655440000",
+          "foodList": [
+            {
+              "price": 10,
+              "foodName": "Pizza"
+            }
+          ],
+          "stationFoodStoreId": "550e8400-e29b-41d4-a716-446655440001",
+          "deliveryTime": "2026-12-01T12:00:00Z",
+          "deliveryFee": 5,
+          "tripId": "550e8400-e29b-41d4-a716-446655440002",
+          "createdTime": "2026-12-01T12:00:00Z",
+          "seatNo": "A1"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          400,
+          403,
+          500,
+          502,
+          503
+        ]
+      },
+      "rationale": "The token is invalid, so access is denied.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-21T06:30:43.262Z",
+  "llmModel": "qwen2.5-coder:7b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "orders",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "CHAIN_OF_THOUGHT"
+  }
+}

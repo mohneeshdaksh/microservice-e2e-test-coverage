@@ -1,0 +1,171 @@
+{
+  "scenarioId": "scn_userservice:a7b24ef469dab9ae23542bfb6676f1ff",
+  "serviceName": "ts-user-service",
+  "endpoint": "/api/v1/userservice/users",
+  "method": "PUT",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/userservice/users",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\"}",
+        "bodyJson": "{\"documentNum\":\"1234567890\",\"email\":\"admin@example.com\",\"userId\":\"550e8400-e29b-41d4-a716-446655440000\",\"userName\":\"Admin User\",\"documentType\":1,\"password\":\"admin123\",\"gender\":1}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}"
+        },
+        "body": {
+          "documentNum": "1234567890",
+          "email": "admin@example.com",
+          "userId": "550e8400-e29b-41d4-a716-446655440000",
+          "userName": "Admin User",
+          "documentType": 1,
+          "password": "admin123",
+          "gender": 1
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "PII",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/userservice/users",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\"}",
+        "bodyJson": "{\"documentNum\":\"0987654321\",\"email\":\"user@example.com\",\"userId\":\"550e8400-e29b-41d4-a716-446655440001\",\"userName\":\"Regular User\",\"documentType\":2,\"password\":\"user123\",\"gender\":2}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}"
+        },
+        "body": {
+          "documentNum": "0987654321",
+          "email": "user@example.com",
+          "userId": "550e8400-e29b-41d4-a716-446655440001",
+          "userName": "Regular User",
+          "documentType": 2,
+          "password": "user123",
+          "gender": 2
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in allowed_roles.",
+      "sensitivityLevel": "PII",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/userservice/users",
+        "headersJson": "{\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"documentNum\":\"1234567890\",\"email\":\"admin@example.com\",\"userId\":\"550e8400-e29b-41d4-a716-446655440000\",\"userName\":\"Admin User\",\"documentType\":1,\"password\":\"admin123\",\"gender\":1}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "documentNum": "1234567890",
+          "email": "admin@example.com",
+          "userId": "550e8400-e29b-41d4-a716-446655440000",
+          "userName": "Admin User",
+          "documentType": 1,
+          "password": "admin123",
+          "gender": 1
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "is_public is true, so anonymous access is allowed.",
+      "sensitivityLevel": "PII",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/userservice/users",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_INVALID}}\"}",
+        "bodyJson": "{\"documentNum\":\"1234567890\",\"email\":\"admin@example.com\",\"userId\":\"550e8400-e29b-41d4-a716-446655440000\",\"userName\":\"Admin User\",\"documentType\":1,\"password\":\"admin123\",\"gender\":1}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_INVALID}}"
+        },
+        "body": {
+          "documentNum": "1234567890",
+          "email": "admin@example.com",
+          "userId": "550e8400-e29b-41d4-a716-446655440000",
+          "userName": "Admin User",
+          "documentType": 1,
+          "password": "admin123",
+          "gender": 1
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          400,
+          403,
+          500,
+          502,
+          503
+        ]
+      },
+      "rationale": "Invalid token is rejected.",
+      "sensitivityLevel": "PII",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-21T11:06:56.556Z",
+  "llmModel": "qwen2.5-coder:7b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "users",
+    "isIdempotent": false,
+    "sensitivityType": "PII",
+    "handlesPii": false,
+    "promptComplexity": "SIMPLE"
+  }
+}

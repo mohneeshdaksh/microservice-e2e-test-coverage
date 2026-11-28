@@ -1,0 +1,171 @@
+{
+  "scenarioId": "scn_foodservice:594f945d0e8f53146ba0113ae47affb7",
+  "serviceName": "ts-food-service",
+  "endpoint": "/api/v1/foodservice/orders",
+  "method": "POST",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/foodservice/orders",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\"}",
+        "bodyJson": "{\"orderId\":\"550e8400-e29b-41d4-a716-446655440000\",\"storeName\":\"Central Market\",\"foodType\":1,\"foodName\":\"Steak\",\"price\":25.99,\"stationName\":\"Shanghai\",\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"foodName\":\"Steak\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}"
+        },
+        "body": {
+          "orderId": "550e8400-e29b-41d4-a716-446655440000",
+          "storeName": "Central Market",
+          "foodType": 1,
+          "foodName": "Steak",
+          "price": 25.99,
+          "stationName": "Shanghai",
+          "id": "550e8400-e29b-41d4-a716-446655440000"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/foodservice/orders",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\"}",
+        "bodyJson": "{\"orderId\":\"550e8400-e29b-41d4-a716-446655440000\",\"storeName\":\"Central Market\",\"foodType\":1,\"foodName\":\"Steak\",\"price\":25.99,\"stationName\":\"Shanghai\",\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"foodName\":\"Steak\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}"
+        },
+        "body": {
+          "orderId": "550e8400-e29b-41d4-a716-446655440000",
+          "storeName": "Central Market",
+          "foodType": 1,
+          "foodName": "Steak",
+          "price": 25.99,
+          "stationName": "Shanghai",
+          "id": "550e8400-e29b-41d4-a716-446655440000"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/foodservice/orders",
+        "headersJson": "{}",
+        "bodyJson": "{\"orderId\":\"550e8400-e29b-41d4-a716-446655440000\",\"storeName\":\"Central Market\",\"foodType\":1,\"foodName\":\"Steak\",\"price\":25.99,\"stationName\":\"Shanghai\",\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"foodName\":\"Steak\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {},
+        "body": {
+          "orderId": "550e8400-e29b-41d4-a716-446655440000",
+          "storeName": "Central Market",
+          "foodType": 1,
+          "foodName": "Steak",
+          "price": 25.99,
+          "stationName": "Shanghai",
+          "id": "550e8400-e29b-41d4-a716-446655440000"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so ANONYMOUS requests are denied.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/foodservice/orders",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_INVALID}}\"}",
+        "bodyJson": "{\"orderId\":\"550e8400-e29b-41d4-a716-446655440000\",\"storeName\":\"Central Market\",\"foodType\":1,\"foodName\":\"Steak\",\"price\":25.99,\"stationName\":\"Shanghai\",\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"foodName\":\"Steak\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_INVALID}}"
+        },
+        "body": {
+          "orderId": "550e8400-e29b-41d4-a716-446655440000",
+          "storeName": "Central Market",
+          "foodType": 1,
+          "foodName": "Steak",
+          "price": 25.99,
+          "stationName": "Shanghai",
+          "id": "550e8400-e29b-41d4-a716-446655440000"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          400,
+          403,
+          500,
+          502,
+          503
+        ]
+      },
+      "rationale": "INVALID_TOKEN is rejected with a 401 status.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-21T06:41:08.321Z",
+  "llmModel": "qwen2.5-coder:7b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "orders",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "SIMPLE"
+  }
+}
