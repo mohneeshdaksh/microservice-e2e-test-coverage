@@ -15,7 +15,7 @@ for path in glob.glob(os.path.join(run, "scn_*.log")):
         ours[(sid, role, seen[role])] = ok or got
         runner[kind] += 1
 
-rows = list(csv.DictReader(open(hers_file, encoding="utf-8-sig")))
+rows = list(csv.DictReader(line.replace("\x00", "") for line in open(hers_file, encoding="utf-8-sig")))
 same, different, absent, her_fail = 0, [], [], []
 for row in rows:
     parts = row["caseId"].split("#")
