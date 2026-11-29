@@ -1,0 +1,153 @@
+{
+  "scenarioId": "scn_deliveryservice:44ada7180e4fd2c2834067224531678d",
+  "serviceName": "ts-delivery-service",
+  "endpoint": "/api/v1/inside_pay_service/inside_payment/account",
+  "method": "POST",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/inside_pay_service/inside_payment/account",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\"}",
+        "bodyJson": "{\"money\":\"1000\",\"userId\":\"550e8400-e29b-41d4-a716-446655440000\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}"
+        },
+        "body": {
+          "money": "1000",
+          "userId": "550e8400-e29b-41d4-a716-446655440000"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "FINANCIAL",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/inside_pay_service/inside_payment/account",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\"}",
+        "bodyJson": "{\"money\":\"500\",\"userId\":\"550e8400-e29b-41d4-a716-446655440001\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}"
+        },
+        "body": {
+          "money": "500",
+          "userId": "550e8400-e29b-41d4-a716-446655440001"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in allowed_roles.",
+      "sensitivityLevel": "FINANCIAL",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/inside_pay_service/inside_payment/account",
+        "headersJson": "{\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"money\":\"1000\",\"userId\":\"550e8400-e29b-41d4-a716-446655440000\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "money": "1000",
+          "userId": "550e8400-e29b-41d4-a716-446655440000"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so ANONYMOUS requests are denied.",
+      "sensitivityLevel": "FINANCIAL",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/inside_pay_service/inside_payment/account",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_INVALID}}\"}",
+        "bodyJson": "{\"money\":\"1000\",\"userId\":\"550e8400-e29b-41d4-a716-446655440000\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_INVALID}}"
+        },
+        "body": {
+          "money": "1000",
+          "userId": "550e8400-e29b-41d4-a716-446655440000"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          400,
+          403,
+          500,
+          502,
+          503
+        ]
+      },
+      "rationale": "INVALID_TOKEN is rejected with 401.",
+      "sensitivityLevel": "FINANCIAL",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-21T01:44:52.661Z",
+  "llmModel": "qwen2.5-coder:7b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "account",
+    "isIdempotent": false,
+    "sensitivityType": "FINANCIAL",
+    "handlesPii": false,
+    "promptComplexity": "SIMPLE"
+  }
+}

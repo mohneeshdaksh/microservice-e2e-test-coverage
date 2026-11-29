@@ -1,0 +1,31 @@
+diff --git a/auth-test-generator/src/executor/test-executor.ts b/auth-test-generator/src/executor/test-executor.ts
+index b78cd2b..d6e6f39 100644
+--- a/auth-test-generator/src/executor/test-executor.ts
++++ b/auth-test-generator/src/executor/test-executor.ts
+@@ -12,6 +12,8 @@ import { buildCurlCommand, generateCurlScript, CurlCommand } from '../utils/curl
+ import { getEnvConfig } from '../config/env.js';
+ import { Errors } from '../utils/errors.js';
+ import { httpRequest } from '../utils/http-client.js';
++import { randomBytes } from 'node:crypto';
++import { appendFileSync } from 'node:fs';
+ 
+ export interface ExecuteOptions {
+   baseUrl?: string;
+@@ -206,6 +208,17 @@ export class TestExecutor {
+       ),
+     };
+ 
++    // Coverage attribution: give each TEST request a known trace id (W3C Trace Context header).
++    // Logins are sent by AuthProvider and get no id, so their traces can be told apart.
++    if (process.env.TRACE_LOG) {
++      const traceId = randomBytes(16).toString('hex');
++      headers['traceparent'] = `00-${traceId}-${randomBytes(8).toString('hex')}-01`;
++      appendFileSync(
++        process.env.TRACE_LOG,
++        `${process.env.TRACE_SCENARIO ?? ''},${testCase.role},${testCase.request.method},${traceId}\n`
++      );
++    }
++
+     // Execute request with high-precision timing
+     const startTime = performance.now();
+ 
