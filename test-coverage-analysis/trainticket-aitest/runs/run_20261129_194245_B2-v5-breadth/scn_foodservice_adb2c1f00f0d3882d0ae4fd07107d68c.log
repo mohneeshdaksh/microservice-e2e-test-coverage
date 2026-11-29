@@ -1,0 +1,10 @@
+[2026-11-29T19:44:10.444Z] [INFO] Executing tests for: /api/v1/foodservice/createOrderBatch
+[2026-11-29T19:44:10.444Z] [INFO] Base URL: http://localhost:8888
+  ✗ FAIL ROLE_ADMIN expected 200, got 400
+  ✗ FAIL ROLE_USER expected 200, got 400
+  ✗ FAIL ANONYMOUS expected 200, got 400
+  ✓ PASS INVALID_TOKEN (403)
+
+  Summary: 1/4 passed (25%)
+  3 test(s) failed
+[2026-11-29T19:44:10.722Z] [WARN] Some tests failed

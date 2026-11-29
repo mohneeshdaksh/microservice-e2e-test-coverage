@@ -1,0 +1,10 @@
+[2026-11-29T19:45:35.507Z] [INFO] Executing tests for: /api/v1/adminuserservice/users
+[2026-11-29T19:45:35.507Z] [INFO] Base URL: http://localhost:8888
+  ✓ PASS ROLE_ADMIN (200)
+  ✓ PASS ROLE_USER (403)
+  ✓ PASS ANONYMOUS (403)
+[2026-11-29T19:45:35.790Z] [WARN] Failed to get token for INVALID_TOKEN: Error: No token in response for role INVALID_TOKEN
+  ✓ PASS INVALID_TOKEN (403)
+
+  Summary: 4/4 passed (100%)
+[2026-11-29T19:45:35.807Z] [SUCCESS] All tests passed!

@@ -1,0 +1,9 @@
+[2026-11-29T19:43:54.879Z] [INFO] Executing tests for: /api/v1/fooddeliveryservice/orders/tripid
+[2026-11-29T19:43:54.880Z] [INFO] Base URL: http://localhost:8888
+  ✓ PASS ROLE_ADMIN (200)
+  ✓ PASS ROLE_USER (200)
+  ✓ PASS ANONYMOUS (200)
+  ✓ PASS INVALID_TOKEN (403)
+
+  Summary: 4/4 passed (100%)
+[2026-11-29T19:43:55.189Z] [SUCCESS] All tests passed!

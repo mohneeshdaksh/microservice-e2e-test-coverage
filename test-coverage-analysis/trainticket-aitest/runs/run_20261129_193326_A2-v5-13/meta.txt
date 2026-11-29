@@ -1,0 +1,8 @@
+label: A2-v5-13
+specs: /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/trainticket-aitest/tests/krisha-qwen-v5/v5-13/tests
+order: alphabetical
+started_utc: 2026-11-29T19:33:26Z
+train-ticket-aitest commit: a84716f160b885baac04aa65866e97d0f1cb9ff5
+aitest-scripts commit: c85885e898b14265ead5548d90469f4e2d3c402b (plus patches/runner-traceparent.patch)
+database container created: 2026-11-29T19:26:24.037895425Z
+finished_utc: 2026-11-29T19:34:33Z

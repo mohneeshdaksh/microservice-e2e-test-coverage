@@ -1,0 +1,181 @@
+{
+  "scenarioId": "scn_travelservice:650375bd4b6277d2c4c8668cf64e9f29",
+  "serviceName": "ts-travel-service",
+  "endpoint": "/api/v1/travelservice/trips",
+  "method": "PUT",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/travelservice/trips",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\"}",
+        "bodyJson": "{\"tripId\":\"550e8400-e29b-41d4-a716-446655440000\",\"routeId\":\"550e8400-e29b-41d4-a716-446655440001\",\"startTime\":\"2026-12-01T00:00:00Z\",\"startStationName\":\"Shanghai\",\"endTime\":\"2026-12-02T00:00:00Z\",\"stationsName\":\"Beijing,Shanghai\",\"loginId\":\"550e8400-e29b-41d4-a716-446655440002\",\"trainTypeName\":\"CRH\",\"terminalStationName\":\"Beijing\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}"
+        },
+        "body": {
+          "tripId": "550e8400-e29b-41d4-a716-446655440000",
+          "routeId": "550e8400-e29b-41d4-a716-446655440001",
+          "startTime": "2026-12-01T00:00:00Z",
+          "startStationName": "Shanghai",
+          "endTime": "2026-12-02T00:00:00Z",
+          "stationsName": "Beijing,Shanghai",
+          "loginId": "550e8400-e29b-41d4-a716-446655440002",
+          "trainTypeName": "CRH",
+          "terminalStationName": "Beijing"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/travelservice/trips",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\"}",
+        "bodyJson": "{\"tripId\":\"550e8400-e29b-41d4-a716-446655440000\",\"routeId\":\"550e8400-e29b-41d4-a716-446655440001\",\"startTime\":\"2026-12-01T00:00:00Z\",\"startStationName\":\"Shanghai\",\"endTime\":\"2026-12-02T00:00:00Z\",\"stationsName\":\"Beijing,Shanghai\",\"loginId\":\"550e8400-e29b-41d4-a716-446655440002\",\"trainTypeName\":\"CRH\",\"terminalStationName\":\"Beijing\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}"
+        },
+        "body": {
+          "tripId": "550e8400-e29b-41d4-a716-446655440000",
+          "routeId": "550e8400-e29b-41d4-a716-446655440001",
+          "startTime": "2026-12-01T00:00:00Z",
+          "startStationName": "Shanghai",
+          "endTime": "2026-12-02T00:00:00Z",
+          "stationsName": "Beijing,Shanghai",
+          "loginId": "550e8400-e29b-41d4-a716-446655440002",
+          "trainTypeName": "CRH",
+          "terminalStationName": "Beijing"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in denied_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/travelservice/trips",
+        "headersJson": "{\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"tripId\":\"550e8400-e29b-41d4-a716-446655440000\",\"routeId\":\"550e8400-e29b-41d4-a716-446655440001\",\"startTime\":\"2026-12-01T00:00:00Z\",\"startStationName\":\"Shanghai\",\"endTime\":\"2026-12-02T00:00:00Z\",\"stationsName\":\"Beijing,Shanghai\",\"loginId\":\"550e8400-e29b-41d4-a716-446655440002\",\"trainTypeName\":\"CRH\",\"terminalStationName\":\"Beijing\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "tripId": "550e8400-e29b-41d4-a716-446655440000",
+          "routeId": "550e8400-e29b-41d4-a716-446655440001",
+          "startTime": "2026-12-01T00:00:00Z",
+          "startStationName": "Shanghai",
+          "endTime": "2026-12-02T00:00:00Z",
+          "stationsName": "Beijing,Shanghai",
+          "loginId": "550e8400-e29b-41d4-a716-446655440002",
+          "trainTypeName": "CRH",
+          "terminalStationName": "Beijing"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so ANONYMOUS requests are denied.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/travelservice/trips",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_INVALID}}\"}",
+        "bodyJson": "{\"tripId\":\"550e8400-e29b-41d4-a716-446655440000\",\"routeId\":\"550e8400-e29b-41d4-a716-446655440001\",\"startTime\":\"2026-12-01T00:00:00Z\",\"startStationName\":\"Shanghai\",\"endTime\":\"2026-12-02T00:00:00Z\",\"stationsName\":\"Beijing,Shanghai\",\"loginId\":\"550e8400-e29b-41d4-a716-446655440002\",\"trainTypeName\":\"CRH\",\"terminalStationName\":\"Beijing\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_INVALID}}"
+        },
+        "body": {
+          "tripId": "550e8400-e29b-41d4-a716-446655440000",
+          "routeId": "550e8400-e29b-41d4-a716-446655440001",
+          "startTime": "2026-12-01T00:00:00Z",
+          "startStationName": "Shanghai",
+          "endTime": "2026-12-02T00:00:00Z",
+          "stationsName": "Beijing,Shanghai",
+          "loginId": "550e8400-e29b-41d4-a716-446655440002",
+          "trainTypeName": "CRH",
+          "terminalStationName": "Beijing"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          400,
+          403,
+          500,
+          502,
+          503
+        ]
+      },
+      "rationale": "The token is invalid, so the request is rejected.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-21T10:05:54.108Z",
+  "llmModel": "qwen2.5-coder:7b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "trips",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "SIMPLE"
+  }
+}

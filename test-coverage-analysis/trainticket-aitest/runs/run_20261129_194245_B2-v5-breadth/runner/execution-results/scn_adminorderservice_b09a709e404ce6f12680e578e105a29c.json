@@ -1,0 +1,392 @@
+{
+  "scenarioId": "scn_adminorderservice:b09a709e404ce6f12680e578e105a29c",
+  "serviceName": "ts-adminorder-service",
+  "endpoint": "/api/v1/adminorderservice/adminorder",
+  "method": "GET",
+  "executedAt": "2026-11-29T19:42:59.441Z",
+  "baseUrl": "http://localhost:8888",
+  "totalTestCases": 4,
+  "passed": 4,
+  "failed": 0,
+  "testCaseResults": [
+    {
+      "role": "ROLE_ADMIN",
+      "passed": true,
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "actual": {
+        "statusCode": 200,
+        "headers": {
+          "content-type": "application/json",
+          "date": "Sun, 29 Nov 2026 19:42:59 GMT",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": {
+          "status": 1,
+          "msg": "Get the orders successfully!",
+          "data": [
+            {
+              "id": "517a0fd5-cf40-4154-ab1c-4ad98511dda5",
+              "boughtDate": "2026-11-29 19:42:06",
+              "travelDate": "2022-10-01 00:00:00",
+              "travelTime": "2022-10-01 00:00:00",
+              "accountId": "4d2a46c7-71cb-4cf1-b5bb-b68406d9da6f",
+              "contactsName": "Contacts_One",
+              "documentType": 1,
+              "contactsDocumentNumber": "DocumentNumber_One",
+              "trainNumber": "G1237",
+              "coachNumber": 5,
+              "seatClass": 2,
+              "seatNumber": "FirstClass-30",
+              "from": "nanjing",
+              "to": "shanghaihongqiao",
+              "status": 0,
+              "price": "100.0"
+            },
+            {
+              "id": "5f7afc70-704e-49e8-9672-0793b376a95e",
+              "boughtDate": "2026-11-29 19:42:07",
+              "travelDate": "2022-10-01 00:00:00",
+              "travelTime": "2022-10-01 00:00:00",
+              "accountId": "4d2a46c7-71cb-4cf1-b5bb-b68406d9da6f",
+              "contactsName": "Contacts_One",
+              "documentType": 1,
+              "contactsDocumentNumber": "DocumentNumber_One",
+              "trainNumber": "G1234",
+              "coachNumber": 5,
+              "seatClass": 2,
+              "seatNumber": "FirstClass-30",
+              "from": "shanghai",
+              "to": "beijing",
+              "status": 0,
+              "price": "100.0"
+            },
+            {
+              "id": "ba361240-e747-4695-9e45-09b9bdec74bc",
+              "boughtDate": "2026-11-29 19:42:07",
+              "travelDate": "2022-10-01 00:00:00",
+              "travelTime": "2022-10-01 00:00:00",
+              "accountId": "4d2a46c7-71cb-4cf1-b5bb-b68406d9da6f",
+              "contactsName": "Contacts_One",
+              "documentType": 1,
+              "contactsDocumentNumber": "DocumentNumber_One",
+              "trainNumber": "G1235",
+              "coachNumber": 5,
+              "seatClass": 2,
+              "seatNumber": "FirstClass-30",
+              "from": "shanghai",
+              "to": "beijing",
+              "status": 0,
+              "price": "100.0"
+            },
+            {
+              "id": "517a0fd5-cf40-4154-ab1c-4ad98511dda5",
+              "boughtDate": "2026-11-29 19:42:06",
+              "travelDate": "2022-10-01 00:00:00",
+              "travelTime": "2022-10-01 00:00:00",
+              "accountId": "4d2a46c7-71cb-4cf1-b5bb-b68406d9da6f",
+              "contactsName": "Contacts_One",
+              "documentType": 1,
+              "contactsDocumentNumber": "DocumentNumber_One",
+              "trainNumber": "G1237",
+              "coachNumber": 5,
+              "seatClass": 2,
+              "seatNumber": "FirstClass-30",
+              "from": "nanjing",
+              "to": "shanghaihongqiao",
+              "status": 0,
+              "price": "100.0"
+            },
+            {
+              "id": "5f7afc70-704e-49e8-9672-0793b376a95e",
+              "boughtDate": "2026-11-29 19:42:07",
+              "travelDate": "2022-10-01 00:00:00",
+              "travelTime": "2022-10-01 00:00:00",
+              "accountId": "4d2a46c7-71cb-4cf1-b5bb-b68406d9da6f",
+              "contactsName": "Contacts_One",
+              "documentType": 1,
+              "contactsDocumentNumber": "DocumentNumber_One",
+              "trainNumber": "G1234",
+              "coachNumber": 5,
+              "seatClass": 2,
+              "seatNumber": "FirstClass-30",
+              "from": "shanghai",
+              "to": "beijing",
+              "status": 0,
+              "price": "100.0"
+            },
+            {
+              "id": "ba361240-e747-4695-9e45-09b9bdec74bc",
+              "boughtDate": "2026-11-29 19:42:07",
+              "travelDate": "2022-10-01 00:00:00",
+              "travelTime": "2022-10-01 00:00:00",
+              "accountId": "4d2a46c7-71cb-4cf1-b5bb-b68406d9da6f",
+              "contactsName": "Contacts_One",
+              "documentType": 1,
+              "contactsDocumentNumber": "DocumentNumber_One",
+              "trainNumber": "G1235",
+              "coachNumber": 5,
+              "seatClass": 2,
+              "seatNumber": "FirstClass-30",
+              "from": "shanghai",
+              "to": "beijing",
+              "status": 0,
+              "price": "100.0"
+            }
+          ]
+        },
+        "responseTimeMs": 403.024047,
+        "bodySizeBytes": 2690,
+        "contentType": "application/json",
+        "contentEncoding": null,
+        "isEmpty": false,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": false,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": true,
+          "expectedStatus": 200,
+          "actualStatus": 200,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      },
+      "tokenUsed": "eyJhbGciOiJIUzI1NiJ9..."
+    },
+    {
+      "role": "ROLE_USER",
+      "passed": true,
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          500,
+          502,
+          503,
+          403
+        ]
+      },
+      "actual": {
+        "statusCode": 403,
+        "headers": {
+          "content-length": "0",
+          "date": "Sun, 29 Nov 2026 19:42:59 GMT",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": "",
+        "responseTimeMs": 19.5492670000001,
+        "bodySizeBytes": 0,
+        "contentType": null,
+        "contentEncoding": null,
+        "isEmpty": true,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": true,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": true,
+          "expectedStatus": 403,
+          "actualStatus": 403,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      },
+      "tokenUsed": "eyJhbGciOiJIUzI1NiJ9..."
+    },
+    {
+      "role": "ANONYMOUS",
+      "passed": true,
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "actual": {
+        "statusCode": 403,
+        "headers": {
+          "content-length": "0",
+          "date": "Sun, 29 Nov 2026 19:42:59 GMT",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": "",
+        "responseTimeMs": 19.854042000000163,
+        "bodySizeBytes": 0,
+        "contentType": null,
+        "contentEncoding": null,
+        "isEmpty": true,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": true,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": true,
+          "expectedStatus": 403,
+          "actualStatus": 403,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      }
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "passed": true,
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          400,
+          403,
+          500,
+          502,
+          503
+        ]
+      },
+      "actual": {
+        "statusCode": 403,
+        "headers": {
+          "content-length": "0",
+          "date": "Sun, 29 Nov 2026 19:42:59 GMT",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": "",
+        "responseTimeMs": 21.83453899999995,
+        "bodySizeBytes": 0,
+        "contentType": null,
+        "contentEncoding": null,
+        "isEmpty": true,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": true,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": false,
+          "expectedStatus": 401,
+          "actualStatus": 403,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      },
+      "tokenUsed": "eyJhbGciOiJIUzI1NiJ9..."
+    }
+  ],
+  "summary": {
+    "overallPassed": true,
+    "failureReasons": [],
+    "executionTimeMs": 782
+  }
+}

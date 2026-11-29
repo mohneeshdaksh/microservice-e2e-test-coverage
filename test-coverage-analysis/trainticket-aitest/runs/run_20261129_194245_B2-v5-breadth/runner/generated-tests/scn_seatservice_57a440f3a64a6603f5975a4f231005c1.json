@@ -1,0 +1,183 @@
+{
+  "scenarioId": "scn_seatservice:57a440f3a64a6603f5975a4f231005c1",
+  "serviceName": "ts-seat-service",
+  "endpoint": "/api/v1/seatservice/seats/left_tickets",
+  "method": "POST",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/seatservice/seats/left_tickets",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\"}",
+        "bodyJson": "{\"startStation\":\"shanghai\",\"travelDate\":\"2026-12-01\",\"trainNumber\":\"G1234\",\"seatType\":1,\"totalNum\":2,\"stations\":[\"shanghai\",\"beijing\"],\"destStation\":\"beijing\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}"
+        },
+        "body": {
+          "startStation": "shanghai",
+          "travelDate": "2026-12-01",
+          "trainNumber": "G1234",
+          "seatType": 1,
+          "totalNum": 2,
+          "stations": [
+            "shanghai",
+            "beijing"
+          ],
+          "destStation": "beijing"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/seatservice/seats/left_tickets",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\"}",
+        "bodyJson": "{\"startStation\":\"shanghai\",\"travelDate\":\"2026-12-01\",\"trainNumber\":\"G1234\",\"seatType\":1,\"totalNum\":2,\"stations\":[\"shanghai\",\"beijing\"],\"destStation\":\"beijing\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}"
+        },
+        "body": {
+          "startStation": "shanghai",
+          "travelDate": "2026-12-01",
+          "trainNumber": "G1234",
+          "seatType": 1,
+          "totalNum": 2,
+          "stations": [
+            "shanghai",
+            "beijing"
+          ],
+          "destStation": "beijing"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/seatservice/seats/left_tickets",
+        "headersJson": "{\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"startStation\":\"shanghai\",\"travelDate\":\"2026-12-01\",\"trainNumber\":\"G1234\",\"seatType\":1,\"totalNum\":2,\"stations\":[\"shanghai\",\"beijing\"],\"destStation\":\"beijing\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "startStation": "shanghai",
+          "travelDate": "2026-12-01",
+          "trainNumber": "G1234",
+          "seatType": 1,
+          "totalNum": 2,
+          "stations": [
+            "shanghai",
+            "beijing"
+          ],
+          "destStation": "beijing"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "is_public is true, allowing anonymous access.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/seatservice/seats/left_tickets",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_INVALID}}\"}",
+        "bodyJson": "{\"startStation\":\"shanghai\",\"travelDate\":\"2026-12-01\",\"trainNumber\":\"G1234\",\"seatType\":1,\"totalNum\":2,\"stations\":[\"shanghai\",\"beijing\"],\"destStation\":\"beijing\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_INVALID}}"
+        },
+        "body": {
+          "startStation": "shanghai",
+          "travelDate": "2026-12-01",
+          "trainNumber": "G1234",
+          "seatType": 1,
+          "totalNum": 2,
+          "stations": [
+            "shanghai",
+            "beijing"
+          ],
+          "destStation": "beijing"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          400,
+          403,
+          500,
+          502,
+          503
+        ]
+      },
+      "rationale": "Invalid token should be rejected.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-21T10:43:36.156Z",
+  "llmModel": "qwen2.5-coder:7b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "left_tickets",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "CHAIN_OF_THOUGHT"
+  }
+}
