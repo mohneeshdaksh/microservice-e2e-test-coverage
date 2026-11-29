@@ -1,0 +1,155 @@
+{
+  "scenarioId": "scn_paymentservice:9bc56771957de779a5256dfb421ee53b",
+  "serviceName": "ts-payment-service",
+  "endpoint": "/api/v1/paymentservice/payment",
+  "method": "POST",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/paymentservice/payment",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"orderId\":\"c4a81e36-0d7f-4b25-96c8-e13f5a92d760\",\"userId\":\"7d1c0f9e-3b52-4e68-8a94-2f6b1c5d7e03\",\"price\":1.5}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "orderId": "c4a81e36-0d7f-4b25-96c8-e13f5a92d760",
+          "userId": "7d1c0f9e-3b52-4e68-8a94-2f6b1c5d7e03",
+          "price": 1.5
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "FINANCIAL",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/paymentservice/payment",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"orderId\":\"c4a81e36-0d7f-4b25-96c8-e13f5a92d760\",\"userId\":\"7d1c0f9e-3b52-4e68-8a94-2f6b1c5d7e03\",\"price\":1.5}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "orderId": "c4a81e36-0d7f-4b25-96c8-e13f5a92d760",
+          "userId": "7d1c0f9e-3b52-4e68-8a94-2f6b1c5d7e03",
+          "price": 1.5
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in allowed_roles.",
+      "sensitivityLevel": "FINANCIAL",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/paymentservice/payment",
+        "headersJson": "{}",
+        "bodyJson": "{\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"orderId\":\"c4a81e36-0d7f-4b25-96c8-e13f5a92d760\",\"userId\":\"7d1c0f9e-3b52-4e68-8a94-2f6b1c5d7e03\",\"price\":1.5}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {},
+        "body": {
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "orderId": "c4a81e36-0d7f-4b25-96c8-e13f5a92d760",
+          "userId": "7d1c0f9e-3b52-4e68-8a94-2f6b1c5d7e03",
+          "price": 1.5
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so a call without a token is denied.",
+      "sensitivityLevel": "FINANCIAL",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/paymentservice/payment",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_INVALID}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"orderId\":\"c4a81e36-0d7f-4b25-96c8-e13f5a92d760\",\"userId\":\"7d1c0f9e-3b52-4e68-8a94-2f6b1c5d7e03\",\"price\":1.5}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_INVALID}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "orderId": "c4a81e36-0d7f-4b25-96c8-e13f5a92d760",
+          "userId": "7d1c0f9e-3b52-4e68-8a94-2f6b1c5d7e03",
+          "price": 1.5
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          403
+        ]
+      },
+      "rationale": "INVALID_TOKEN is always denied.",
+      "sensitivityLevel": "FINANCIAL",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-29T09:32:51.844Z",
+  "llmModel": "llama3.1:8b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "payment",
+    "isIdempotent": false,
+    "sensitivityType": "FINANCIAL",
+    "handlesPii": false,
+    "promptComplexity": "SIMPLE"
+  }
+}

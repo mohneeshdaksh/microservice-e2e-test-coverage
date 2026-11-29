@@ -1,0 +1,6 @@
+controller + service methods: JaCoCo saw 63 run, traces hold 61
+run but not traced, explained by logins/idle alone: 3
+   (login) auth.controller.AuthUserController.getToken
+   (login) auth.service.impl.ServiceResolverImpl.getServiceUrl
+   (login) auth.service.impl.TokenServiceImpl.getToken
+RUN BUT NOT TRACED, unexplained: 0

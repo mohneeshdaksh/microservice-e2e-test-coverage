@@ -1,0 +1,27 @@
+run folder: /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/trainticket-aitest/runs/run_20261129_224245_A3-v5-13   (13 scenarios)
+jacoco reset: 21 of 21 services
+   1/13 scn_adminbasicservice_043613f91593945e178f3efde9dc5c92                 4/4 passed
+   2/13 scn_adminbasicservice_2f9ff9c5f0ee4abfade5fb19c8544f0b                 4/4 passed
+   3/13 scn_adminbasicservice_c47f7e0ed4fdb7b6cc17263f98df70ed                 4/4 passed
+   4/13 scn_adminbasicservice_c548502b7fdc232e12ec0e1694e4f456                 3/4 passed
+   5/13 scn_adminorderservice_54e009bc1164ed3119fbf2eb2515920d                 3/4 passed
+   6/13 scn_adminuserservice_552e89aaa2a61d20b5432b6aae930b44                  4/4 passed
+   7/13 scn_assuranceservice_fee26d910ff1b99f66845493d829e7ad                  2/4 passed
+   8/13 scn_cancelservice_0878acc834584246d0a824969af2c35e                     4/4 passed
+   9/13 scn_contactservice_0943f3033ac9a3e82f09125748a8dd9a                    4/4 passed
+  10/13 scn_contactservice_48cdba4e2fce261166196727eb6abee1                    4/4 passed
+  11/13 scn_deliveryservice_44ada7180e4fd2c2834067224531678d                   4/4 passed
+  12/13 scn_orderservice_b846949a108b0a333793d69932570d74                      4/4 passed
+  13/13 scn_preserveservice_fbb390ff0f653ca58e11358f012aefd8                   4/4 passed
+jacoco dump: 21 of 21 services
+jacoco report: 21 of 21 services; class mismatch warnings: 0
+traces asked: 52, found: 52, missing: 0, grew on second look: 0
+executed project methods: 81
+reconnecting calls across services:
+   reconnected                          50
+== totals
+scenarios without a result summary: 0
+cases passed (runner's own check): 48 of 52
+labelled requests sent: 52
+'Failed to get token' warnings: 0
+run folder: /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/trainticket-aitest/runs/run_20261129_224245_A3-v5-13

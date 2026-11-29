@@ -1,0 +1,163 @@
+{
+  "scenarioId": "scn_rebookservice:8e3ad72b0d525bba5e155a4f64fbb737",
+  "serviceName": "ts-rebook-service",
+  "endpoint": "/api/v1/rebookservice/rebook/difference",
+  "method": "POST",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/rebookservice/rebook/difference",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"orderId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"seatType\":1,\"loginId\":\"Alice Zhang\",\"oldTripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"tripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"date\":\"2026-12-01\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "orderId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "seatType": 1,
+          "loginId": "Alice Zhang",
+          "oldTripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "tripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "date": "2026-12-01"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "LOW",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/rebookservice/rebook/difference",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"orderId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"seatType\":1,\"loginId\":\"Alice Zhang\",\"oldTripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"tripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"date\":\"2026-12-01\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "orderId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "seatType": 1,
+          "loginId": "Alice Zhang",
+          "oldTripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "tripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "date": "2026-12-01"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in allowed_roles.",
+      "sensitivityLevel": "LOW",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/rebookservice/rebook/difference",
+        "headersJson": "{}",
+        "bodyJson": "{\"orderId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"seatType\":1,\"loginId\":\"Alice Zhang\",\"oldTripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"tripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"date\":\"2026-12-01\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {},
+        "body": {
+          "orderId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "seatType": 1,
+          "loginId": "Alice Zhang",
+          "oldTripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "tripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "date": "2026-12-01"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false.",
+      "sensitivityLevel": "LOW",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/rebookservice/rebook/difference",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_INVALID}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"orderId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"seatType\":1,\"loginId\":\"Alice Zhang\",\"oldTripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"tripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"date\":\"2026-12-01\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_INVALID}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "orderId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "seatType": 1,
+          "loginId": "Alice Zhang",
+          "oldTripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "tripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "date": "2026-12-01"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          403
+        ]
+      },
+      "rationale": "INVALID_TOKEN is always denied.",
+      "sensitivityLevel": "LOW",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-29T13:04:00.632Z",
+  "llmModel": "llama3.1:8b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "difference",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "SIMPLE"
+  }
+}

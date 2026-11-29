@@ -1,0 +1,9 @@
+[2026-11-29T22:33:25.218Z] [INFO] Executing tests for: /api/v1/securityservice/securityConfigs/{accountId}
+[2026-11-29T22:33:25.219Z] [INFO] Base URL: http://localhost:8888
+  ✓ PASS ROLE_ADMIN (200)
+  ✓ PASS ROLE_USER (200)
+  ✓ PASS ANONYMOUS (403)
+  ✓ PASS INVALID_TOKEN (403)
+
+  Summary: 4/4 passed (100%)
+[2026-11-29T22:33:25.710Z] [SUCCESS] All tests passed!

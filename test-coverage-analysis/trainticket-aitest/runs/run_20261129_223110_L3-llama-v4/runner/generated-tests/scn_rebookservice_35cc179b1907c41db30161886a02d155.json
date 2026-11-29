@@ -1,0 +1,160 @@
+{
+  "scenarioId": "scn_rebookservice:35cc179b1907c41db30161886a02d155",
+  "serviceName": "ts-rebook-service",
+  "endpoint": "/api/v1/rebookservice/rebook",
+  "method": "POST",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/rebookservice/rebook",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\"}",
+        "bodyJson": "{\"date\":\"2026-12-01\",\"tripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"orderId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"oldTripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"loginId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"seatType\":1}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}"
+        },
+        "body": {
+          "date": "2026-12-01",
+          "tripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "orderId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "oldTripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "loginId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "seatType": 1
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/rebookservice/rebook",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\"}",
+        "bodyJson": "{\"date\":\"2026-12-01\",\"tripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"orderId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"oldTripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"loginId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"seatType\":1}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}"
+        },
+        "body": {
+          "date": "2026-12-01",
+          "tripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "orderId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "oldTripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "loginId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "seatType": 1
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in allowed_roles.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/rebookservice/rebook",
+        "headersJson": "{}",
+        "bodyJson": "{\"date\":\"2026-12-01\",\"tripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"orderId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"oldTripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"loginId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"seatType\":1}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {},
+        "body": {
+          "date": "2026-12-01",
+          "tripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "orderId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "oldTripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "loginId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "seatType": 1
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so a call without a token is denied.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/rebookservice/rebook",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_INVALID}}\"}",
+        "bodyJson": "{\"date\":\"2026-12-01\",\"tripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"orderId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"oldTripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"loginId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"seatType\":1}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_INVALID}}"
+        },
+        "body": {
+          "date": "2026-12-01",
+          "tripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "orderId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "oldTripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "loginId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "seatType": 1
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          403
+        ]
+      },
+      "rationale": "INVALID_TOKEN is always denied.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-29T12:47:52.176Z",
+  "llmModel": "llama3.1:8b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "rebook",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "CHAIN_OF_THOUGHT"
+  }
+}

@@ -1,0 +1,10 @@
+[2026-11-29T22:21:03.194Z] [INFO] Executing tests for: /api/v1/basicservice/basic/travel
+[2026-11-29T22:21:03.194Z] [INFO] Base URL: http://localhost:8888
+  ✗ FAIL ROLE_ADMIN expected 200, got 400
+  ✗ FAIL ROLE_USER expected 200, got 400
+  ✗ FAIL ANONYMOUS expected 200, got 400
+  ✓ PASS INVALID_TOKEN (403)
+
+  Summary: 1/4 passed (25%)
+  3 test(s) failed
+[2026-11-29T22:21:03.497Z] [WARN] Some tests failed

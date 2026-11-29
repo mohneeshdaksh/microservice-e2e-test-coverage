@@ -1,0 +1,163 @@
+{
+  "scenarioId": "scn_contactservice:11d5bb119f9764a380b38cc25ed43d62",
+  "serviceName": "ts-contact-service",
+  "endpoint": "/api/v1/contactservice/contacts",
+  "method": "PUT",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/contactservice/contacts",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"documentNumber\":\"1234567890\",\"documentType\":1,\"accountId\":\"c4a81e36-0d7f-4b25-96c8-e13f5a92d760\",\"phoneNumber\":\"13800000000\",\"name\":\"Alice Zhang\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "documentNumber": "1234567890",
+          "documentType": 1,
+          "accountId": "c4a81e36-0d7f-4b25-96c8-e13f5a92d760",
+          "phoneNumber": "13800000000",
+          "name": "Alice Zhang"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/contactservice/contacts",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"documentNumber\":\"1234567890\",\"documentType\":1,\"accountId\":\"c4a81e36-0d7f-4b25-96c8-e13f5a92d760\",\"phoneNumber\":\"13800000000\",\"name\":\"Alice Zhang\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "documentNumber": "1234567890",
+          "documentType": 1,
+          "accountId": "c4a81e36-0d7f-4b25-96c8-e13f5a92d760",
+          "phoneNumber": "13800000000",
+          "name": "Alice Zhang"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in allowed_roles.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/contactservice/contacts",
+        "headersJson": "{}",
+        "bodyJson": "{\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"documentNumber\":\"1234567890\",\"documentType\":1,\"accountId\":\"c4a81e36-0d7f-4b25-96c8-e13f5a92d760\",\"phoneNumber\":\"13800000000\",\"name\":\"Alice Zhang\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {},
+        "body": {
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "documentNumber": "1234567890",
+          "documentType": 1,
+          "accountId": "c4a81e36-0d7f-4b25-96c8-e13f5a92d760",
+          "phoneNumber": "13800000000",
+          "name": "Alice Zhang"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so a call without a token is denied.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/contactservice/contacts",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_INVALID}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"documentNumber\":\"1234567890\",\"documentType\":1,\"accountId\":\"c4a81e36-0d7f-4b25-96c8-e13f5a92d760\",\"phoneNumber\":\"13800000000\",\"name\":\"Alice Zhang\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_INVALID}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "documentNumber": "1234567890",
+          "documentType": 1,
+          "accountId": "c4a81e36-0d7f-4b25-96c8-e13f5a92d760",
+          "phoneNumber": "13800000000",
+          "name": "Alice Zhang"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          403
+        ]
+      },
+      "rationale": "INVALID_TOKEN is always denied.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-29T09:56:49.716Z",
+  "llmModel": "llama3.1:8b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "contacts",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "SIMPLE"
+  }
+}

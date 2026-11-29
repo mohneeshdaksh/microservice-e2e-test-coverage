@@ -1,0 +1,165 @@
+{
+  "scenarioId": "scn_trainservice:3f208f00e4b1417fc0632fecfcdddc9f",
+  "serviceName": "ts-train-service",
+  "endpoint": "/api/v1/trainservice/trains",
+  "method": "PUT",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/trainservice/trains",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\"}",
+        "bodyJson": "{\"averageSpeed\":120,\"name\":\"Shanghai Express\",\"confortClass\":\"First Class\",\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"economyClass\":\"Standard\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}"
+        },
+        "body": {
+          "averageSpeed": 120,
+          "name": "Shanghai Express",
+          "confortClass": "First Class",
+          "id": "550e8400-e29b-41d4-a716-446655440000",
+          "economyClass": "Standard"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/trainservice/trains",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\"}",
+        "bodyJson": "{\"averageSpeed\":120,\"name\":\"Shanghai Express\",\"confortClass\":\"First Class\",\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"economyClass\":\"Standard\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}"
+        },
+        "body": {
+          "averageSpeed": 120,
+          "name": "Shanghai Express",
+          "confortClass": "First Class",
+          "id": "550e8400-e29b-41d4-a716-446655440000",
+          "economyClass": "Standard"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in denied_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/trainservice/trains",
+        "headersJson": "{\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"averageSpeed\":120,\"name\":\"Shanghai Express\",\"confortClass\":\"First Class\",\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"economyClass\":\"Standard\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "averageSpeed": 120,
+          "name": "Shanghai Express",
+          "confortClass": "First Class",
+          "id": "550e8400-e29b-41d4-a716-446655440000",
+          "economyClass": "Standard"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so ANONYMOUS requests are denied.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/trainservice/trains",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_INVALID}}\"}",
+        "bodyJson": "{\"averageSpeed\":120,\"name\":\"Shanghai Express\",\"confortClass\":\"First Class\",\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"economyClass\":\"Standard\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_INVALID}}"
+        },
+        "body": {
+          "averageSpeed": 120,
+          "name": "Shanghai Express",
+          "confortClass": "First Class",
+          "id": "550e8400-e29b-41d4-a716-446655440000",
+          "economyClass": "Standard"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          400,
+          403,
+          500,
+          502,
+          503
+        ]
+      },
+      "rationale": "INVALID_TOKEN is rejected with a 401 status.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-21T05:08:36.914Z",
+  "llmModel": "qwen2.5-coder:7b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "trains",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "SIMPLE"
+  }
+}

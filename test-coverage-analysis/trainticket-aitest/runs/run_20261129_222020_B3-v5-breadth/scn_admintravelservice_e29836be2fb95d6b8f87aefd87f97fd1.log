@@ -1,0 +1,11 @@
+[2026-11-29T22:20:51.124Z] [INFO] Executing tests for: /api/v1/admintravelservice/admintravel
+[2026-11-29T22:20:51.124Z] [INFO] Base URL: http://localhost:8888
+  ✓ PASS ROLE_ADMIN (200)
+  ✓ PASS ROLE_USER (403)
+  ✓ PASS ROLE_USER (403)
+  ✓ PASS ROLE_USER (403)
+  ✓ PASS ANONYMOUS (403)
+  ✓ PASS INVALID_TOKEN (403)
+
+  Summary: 6/6 passed (100%)
+[2026-11-29T22:20:51.633Z] [SUCCESS] All tests passed!
