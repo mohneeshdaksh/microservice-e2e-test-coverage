@@ -1,0 +1,209 @@
+{
+  "scenarioId": "scn_orderotherservice:9995eb9806fc9fa9b74b483129ce3dd8",
+  "serviceName": "ts-order-other-service",
+  "endpoint": "/api/v1/orderOtherService/orderOther",
+  "method": "POST",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/orderOtherService/orderOther",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\"}",
+        "bodyJson": "{\"contactsDocumentNumber\":\"1234567890\",\"status\":1,\"price\":100.0,\"trainNumber\":\"G1234\",\"contactsName\":\"Alice Zhang\",\"from\":\"Shanghai\",\"seatNumber\":\"A1\",\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"coachNumber\":\"1\",\"travelDate\":\"2026-12-01\",\"boughtDate\":\"2023-10-01\",\"to\":\"Beijing\",\"seatClass\":1,\"travelTime\":\"10:00\",\"documentType\":1,\"accountId\":\"550e8400-e29b-41d4-a716-446655440001\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}"
+        },
+        "body": {
+          "contactsDocumentNumber": "1234567890",
+          "status": 1,
+          "price": 100,
+          "trainNumber": "G1234",
+          "contactsName": "Alice Zhang",
+          "from": "Shanghai",
+          "seatNumber": "A1",
+          "id": "550e8400-e29b-41d4-a716-446655440000",
+          "coachNumber": "1",
+          "travelDate": "2026-12-01",
+          "boughtDate": "2023-10-01",
+          "to": "Beijing",
+          "seatClass": 1,
+          "travelTime": "10:00",
+          "documentType": 1,
+          "accountId": "550e8400-e29b-41d4-a716-446655440001"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/orderOtherService/orderOther",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\"}",
+        "bodyJson": "{\"contactsDocumentNumber\":\"1234567890\",\"status\":1,\"price\":100.0,\"trainNumber\":\"G1234\",\"contactsName\":\"Alice Zhang\",\"from\":\"Shanghai\",\"seatNumber\":\"A1\",\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"coachNumber\":\"1\",\"travelDate\":\"2026-12-01\",\"boughtDate\":\"2023-10-01\",\"to\":\"Beijing\",\"seatClass\":1,\"travelTime\":\"10:00\",\"documentType\":1,\"accountId\":\"550e8400-e29b-41d4-a716-446655440001\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}"
+        },
+        "body": {
+          "contactsDocumentNumber": "1234567890",
+          "status": 1,
+          "price": 100,
+          "trainNumber": "G1234",
+          "contactsName": "Alice Zhang",
+          "from": "Shanghai",
+          "seatNumber": "A1",
+          "id": "550e8400-e29b-41d4-a716-446655440000",
+          "coachNumber": "1",
+          "travelDate": "2026-12-01",
+          "boughtDate": "2023-10-01",
+          "to": "Beijing",
+          "seatClass": 1,
+          "travelTime": "10:00",
+          "documentType": 1,
+          "accountId": "550e8400-e29b-41d4-a716-446655440001"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/orderOtherService/orderOther",
+        "headersJson": "{\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"contactsDocumentNumber\":\"1234567890\",\"status\":1,\"price\":100.0,\"trainNumber\":\"G1234\",\"contactsName\":\"Alice Zhang\",\"from\":\"Shanghai\",\"seatNumber\":\"A1\",\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"coachNumber\":\"1\",\"travelDate\":\"2026-12-01\",\"boughtDate\":\"2023-10-01\",\"to\":\"Beijing\",\"seatClass\":1,\"travelTime\":\"10:00\",\"documentType\":1,\"accountId\":\"550e8400-e29b-41d4-a716-446655440001\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "contactsDocumentNumber": "1234567890",
+          "status": 1,
+          "price": 100,
+          "trainNumber": "G1234",
+          "contactsName": "Alice Zhang",
+          "from": "Shanghai",
+          "seatNumber": "A1",
+          "id": "550e8400-e29b-41d4-a716-446655440000",
+          "coachNumber": "1",
+          "travelDate": "2026-12-01",
+          "boughtDate": "2023-10-01",
+          "to": "Beijing",
+          "seatClass": 1,
+          "travelTime": "10:00",
+          "documentType": 1,
+          "accountId": "550e8400-e29b-41d4-a716-446655440001"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so ANONYMOUS requests are denied.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/orderOtherService/orderOther",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_INVALID}}\"}",
+        "bodyJson": "{\"contactsDocumentNumber\":\"1234567890\",\"status\":1,\"price\":100.0,\"trainNumber\":\"G1234\",\"contactsName\":\"Alice Zhang\",\"from\":\"Shanghai\",\"seatNumber\":\"A1\",\"id\":\"550e8400-e29b-41d4-a716-446655440000\",\"coachNumber\":\"1\",\"travelDate\":\"2026-12-01\",\"boughtDate\":\"2023-10-01\",\"to\":\"Beijing\",\"seatClass\":1,\"travelTime\":\"10:00\",\"documentType\":1,\"accountId\":\"550e8400-e29b-41d4-a716-446655440001\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_INVALID}}"
+        },
+        "body": {
+          "contactsDocumentNumber": "1234567890",
+          "status": 1,
+          "price": 100,
+          "trainNumber": "G1234",
+          "contactsName": "Alice Zhang",
+          "from": "Shanghai",
+          "seatNumber": "A1",
+          "id": "550e8400-e29b-41d4-a716-446655440000",
+          "coachNumber": "1",
+          "travelDate": "2026-12-01",
+          "boughtDate": "2023-10-01",
+          "to": "Beijing",
+          "seatClass": 1,
+          "travelTime": "10:00",
+          "documentType": 1,
+          "accountId": "550e8400-e29b-41d4-a716-446655440001"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          400,
+          403,
+          500,
+          502,
+          503
+        ]
+      },
+      "rationale": "INVALID_TOKEN is not a valid token, so the request is rejected.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-21T08:29:17.575Z",
+  "llmModel": "qwen2.5-coder:7b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "orderOther",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "SIMPLE"
+  }
+}

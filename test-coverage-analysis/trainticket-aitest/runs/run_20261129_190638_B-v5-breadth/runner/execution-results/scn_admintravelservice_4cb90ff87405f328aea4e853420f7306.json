@@ -1,0 +1,1048 @@
+{
+  "scenarioId": "scn_admintravelservice:4cb90ff87405f328aea4e853420f7306",
+  "serviceName": "ts-admintravel-service",
+  "endpoint": "/api/v1/admintravelservice/admintravel",
+  "method": "GET",
+  "executedAt": "2026-11-29T19:07:03.850Z",
+  "baseUrl": "http://localhost:8888",
+  "totalTestCases": 4,
+  "passed": 4,
+  "failed": 0,
+  "testCaseResults": [
+    {
+      "role": "ROLE_ADMIN",
+      "passed": true,
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "actual": {
+        "statusCode": 200,
+        "headers": {
+          "content-type": "application/json",
+          "date": "Sun, 29 Nov 2026 19:07:03 GMT",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": {
+          "status": 1,
+          "msg": "Travel Service Admin Query All Travel Success",
+          "data": [
+            {
+              "trip": {
+                "id": "2b13e116-ef56-4a4b-987f-bcaa002d3e3d",
+                "tripId": {
+                  "type": "Z",
+                  "number": "1234"
+                },
+                "trainTypeName": "ZhiDa",
+                "routeId": "0b23bd3e-876a-4af3-b920-c50a90c90b04",
+                "startStationName": "shanghai",
+                "stationsName": "nanjing",
+                "terminalStationName": "beijing",
+                "startTime": "2013-05-04 09:51:52",
+                "endTime": "2013-05-04 15:51:52"
+              },
+              "trainType": {
+                "id": "425a5692-e62a-4a31-92e7-56140176cd4d",
+                "name": "ZhiDa",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 120
+              },
+              "route": {
+                "id": "0b23bd3e-876a-4af3-b920-c50a90c90b04",
+                "stations": [
+                  "shanghai",
+                  "nanjing",
+                  "shijiazhuang",
+                  "taiyuan"
+                ],
+                "distances": [
+                  0,
+                  350,
+                  1000,
+                  1300
+                ],
+                "startStation": "shanghai",
+                "endStation": "taiyuan"
+              }
+            },
+            {
+              "trip": {
+                "id": "3d043dd9-1990-49d8-9337-9ab52e851d35",
+                "tripId": {
+                  "type": "G",
+                  "number": "1235"
+                },
+                "trainTypeName": "GaoTieOne",
+                "routeId": "aefcef3f-3f42-46e8-afd7-6cb2a928bd3d",
+                "startStationName": "shanghai",
+                "stationsName": "suzhou",
+                "terminalStationName": "taiyuan",
+                "startTime": "2013-05-04 12:00:00",
+                "endTime": "2013-05-04 17:51:52"
+              },
+              "trainType": {
+                "id": "30c26a30-32fb-421a-a97b-c8ce754a3576",
+                "name": "GaoTieOne",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 250
+              },
+              "route": {
+                "id": "aefcef3f-3f42-46e8-afd7-6cb2a928bd3d",
+                "stations": [
+                  "nanjing",
+                  "shanghai"
+                ],
+                "distances": [
+                  0,
+                  250
+                ],
+                "startStation": "nanjing",
+                "endStation": "shanghai"
+              }
+            },
+            {
+              "trip": {
+                "id": "4d9a53af-e52a-4129-a59d-5edd9ee14f7c",
+                "tripId": {
+                  "type": "T",
+                  "number": "1235"
+                },
+                "trainTypeName": "TeKuai",
+                "routeId": "20eb7122-3a11-423f-b10a-be0dc5bce7db",
+                "startStationName": "shanghai",
+                "stationsName": "nanjing",
+                "terminalStationName": "beijing",
+                "startTime": "2013-05-04 08:31:52",
+                "endTime": "2013-05-04 17:21:52"
+              },
+              "trainType": {
+                "id": "aad8b5e4-9426-46c6-bc69-c9b7dd603be9",
+                "name": "TeKuai",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 120
+              },
+              "route": {
+                "id": "20eb7122-3a11-423f-b10a-be0dc5bce7db",
+                "stations": [
+                  "shanghai",
+                  "taiyuan"
+                ],
+                "distances": [
+                  0,
+                  1300
+                ],
+                "startStation": "shanghai",
+                "endStation": "taiyuan"
+              }
+            },
+            {
+              "trip": {
+                "id": "6f744b9a-6757-4c15-8375-d8c199d46a8f",
+                "tripId": {
+                  "type": "G",
+                  "number": "1237"
+                },
+                "trainTypeName": "GaoTieTwo",
+                "routeId": "084837bb-53c8-4438-87c8-0321a4d09917",
+                "startStationName": "shanghai",
+                "stationsName": "suzhou",
+                "terminalStationName": "taiyuan",
+                "startTime": "2013-05-04 08:00:00",
+                "endTime": "2013-05-04 17:21:52"
+              },
+              "trainType": {
+                "id": "693e6557-6688-47b4-ada5-d54ade6eaaab",
+                "name": "GaoTieTwo",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 200
+              },
+              "route": {
+                "id": "084837bb-53c8-4438-87c8-0321a4d09917",
+                "stations": [
+                  "suzhou",
+                  "shanghai"
+                ],
+                "distances": [
+                  0,
+                  50
+                ],
+                "startStation": "suzhou",
+                "endStation": "shanghai"
+              }
+            },
+            {
+              "trip": {
+                "id": "7210b3ad-108f-47c8-90eb-764de536a06e",
+                "tripId": {
+                  "type": "G",
+                  "number": "1234"
+                },
+                "trainTypeName": "GaoTieOne",
+                "routeId": "92708982-77af-4318-be25-57ccb0ff69ad",
+                "startStationName": "shanghai",
+                "stationsName": "suzhou",
+                "terminalStationName": "taiyuan",
+                "startTime": "2013-05-04 09:00:00",
+                "endTime": "2013-05-04 15:51:52"
+              },
+              "trainType": {
+                "id": "30c26a30-32fb-421a-a97b-c8ce754a3576",
+                "name": "GaoTieOne",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 250
+              },
+              "route": {
+                "id": "92708982-77af-4318-be25-57ccb0ff69ad",
+                "stations": [
+                  "nanjing",
+                  "zhenjiang",
+                  "wuxi",
+                  "suzhou",
+                  "shanghai"
+                ],
+                "distances": [
+                  0,
+                  100,
+                  150,
+                  200,
+                  250
+                ],
+                "startStation": "nanjing",
+                "endStation": "shanghai"
+              }
+            },
+            {
+              "trip": {
+                "id": "8d04e8ee-5945-4bba-b3fd-46246810578e",
+                "tripId": {
+                  "type": "Z",
+                  "number": "1236"
+                },
+                "trainTypeName": "ZhiDa",
+                "routeId": "d693a2c5-ef87-4a3c-bef8-600b43f62c68",
+                "startStationName": "shanghai",
+                "stationsName": "nanjing",
+                "terminalStationName": "beijing",
+                "startTime": "2013-05-04 7:05:52",
+                "endTime": "2013-05-04 12:51:52"
+              },
+              "trainType": {
+                "id": "425a5692-e62a-4a31-92e7-56140176cd4d",
+                "name": "ZhiDa",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 120
+              },
+              "route": {
+                "id": "d693a2c5-ef87-4a3c-bef8-600b43f62c68",
+                "stations": [
+                  "taiyuan",
+                  "shijiazhuang",
+                  "nanjing",
+                  "shanghai"
+                ],
+                "distances": [
+                  0,
+                  300,
+                  950,
+                  1300
+                ],
+                "startStation": "taiyuan",
+                "endStation": "shanghai"
+              }
+            },
+            {
+              "trip": {
+                "id": "9458c221-59cd-4ee9-8c22-d60f8c2d771d",
+                "tripId": {
+                  "type": "K",
+                  "number": "1345"
+                },
+                "trainTypeName": "KuaiSu",
+                "routeId": "1367db1f-461e-4ab7-87ad-2bcc05fd9cb7",
+                "startStationName": "shanghai",
+                "stationsName": "nanjing",
+                "terminalStationName": "beijing",
+                "startTime": "2013-05-04 07:51:52",
+                "endTime": "2013-05-04 19:59:52"
+              },
+              "trainType": {
+                "id": "20a21b71-6822-48a2-a397-80f3a75c496e",
+                "name": "KuaiSu",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 90
+              },
+              "route": {
+                "id": "1367db1f-461e-4ab7-87ad-2bcc05fd9cb7",
+                "stations": [
+                  "shanghaihongqiao",
+                  "jiaxingnan",
+                  "hangzhou"
+                ],
+                "distances": [
+                  0,
+                  150,
+                  300
+                ],
+                "startStation": "shanghaihongqiao",
+                "endStation": "hangzhou"
+              }
+            },
+            {
+              "trip": {
+                "id": "a9c0fd67-a454-4f9c-a48f-1831cb29cbe7",
+                "tripId": {
+                  "type": "D",
+                  "number": "1345"
+                },
+                "trainTypeName": "DongCheOne",
+                "routeId": "f3d4d4ef-693b-4456-8eed-59c0d717dd08",
+                "startStationName": "shanghai",
+                "stationsName": "suzhou",
+                "terminalStationName": "taiyuan",
+                "startTime": "2013-05-04 07:00:00",
+                "endTime": "2013-05-04 19:59:52"
+              },
+              "trainType": {
+                "id": "25e74ebc-8638-4807-afb8-fa41aa1d6569",
+                "name": "DongCheOne",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 180
+              },
+              "route": {
+                "id": "f3d4d4ef-693b-4456-8eed-59c0d717dd08",
+                "stations": [
+                  "shanghai",
+                  "suzhou"
+                ],
+                "distances": [
+                  0,
+                  50
+                ],
+                "startStation": "shanghai",
+                "endStation": "suzhou"
+              }
+            },
+            {
+              "trip": {
+                "id": "b35273c2-c126-44fb-a8b5-f805c28b2264",
+                "tripId": {
+                  "type": "Z",
+                  "number": "1235"
+                },
+                "trainTypeName": "ZhiDa",
+                "routeId": "9fc9c261-3263-4bfa-82f8-bb44e06b2f52",
+                "startStationName": "shanghai",
+                "stationsName": "nanjing",
+                "terminalStationName": "beijing",
+                "startTime": "2013-05-04 11:31:52",
+                "endTime": "2013-05-04 17:51:52"
+              },
+              "trainType": {
+                "id": "425a5692-e62a-4a31-92e7-56140176cd4d",
+                "name": "ZhiDa",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 120
+              },
+              "route": {
+                "id": "9fc9c261-3263-4bfa-82f8-bb44e06b2f52",
+                "stations": [
+                  "nanjing",
+                  "xuzhou",
+                  "jinan",
+                  "beijing"
+                ],
+                "distances": [
+                  0,
+                  500,
+                  700,
+                  1200
+                ],
+                "startStation": "nanjing",
+                "endStation": "beijing"
+              }
+            },
+            {
+              "trip": {
+                "id": "db9c5466-513f-4450-9ab1-cc1acba40bc3",
+                "tripId": {
+                  "type": "G",
+                  "number": "1236"
+                },
+                "trainTypeName": "GaoTieOne",
+                "routeId": "a3f256c1-0e43-4f7d-9c21-121bf258101f",
+                "startStationName": "shanghai",
+                "stationsName": "suzhou",
+                "terminalStationName": "taiyuan",
+                "startTime": "2013-05-04 14:00:00",
+                "endTime": "2013-05-04 20:51:52"
+              },
+              "trainType": {
+                "id": "30c26a30-32fb-421a-a97b-c8ce754a3576",
+                "name": "GaoTieOne",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 250
+              },
+              "route": {
+                "id": "a3f256c1-0e43-4f7d-9c21-121bf258101f",
+                "stations": [
+                  "nanjing",
+                  "suzhou",
+                  "shanghai"
+                ],
+                "distances": [
+                  0,
+                  200,
+                  250
+                ],
+                "startStation": "nanjing",
+                "endStation": "shanghai"
+              }
+            },
+            {
+              "trip": {
+                "id": "2b13e116-ef56-4a4b-987f-bcaa002d3e3d",
+                "tripId": {
+                  "type": "Z",
+                  "number": "1234"
+                },
+                "trainTypeName": "ZhiDa",
+                "routeId": "0b23bd3e-876a-4af3-b920-c50a90c90b04",
+                "startStationName": "shanghai",
+                "stationsName": "nanjing",
+                "terminalStationName": "beijing",
+                "startTime": "2013-05-04 09:51:52",
+                "endTime": "2013-05-04 15:51:52"
+              },
+              "trainType": {
+                "id": "425a5692-e62a-4a31-92e7-56140176cd4d",
+                "name": "ZhiDa",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 120
+              },
+              "route": {
+                "id": "0b23bd3e-876a-4af3-b920-c50a90c90b04",
+                "stations": [
+                  "shanghai",
+                  "nanjing",
+                  "shijiazhuang",
+                  "taiyuan"
+                ],
+                "distances": [
+                  0,
+                  350,
+                  1000,
+                  1300
+                ],
+                "startStation": "shanghai",
+                "endStation": "taiyuan"
+              }
+            },
+            {
+              "trip": {
+                "id": "3d043dd9-1990-49d8-9337-9ab52e851d35",
+                "tripId": {
+                  "type": "G",
+                  "number": "1235"
+                },
+                "trainTypeName": "GaoTieOne",
+                "routeId": "aefcef3f-3f42-46e8-afd7-6cb2a928bd3d",
+                "startStationName": "shanghai",
+                "stationsName": "suzhou",
+                "terminalStationName": "taiyuan",
+                "startTime": "2013-05-04 12:00:00",
+                "endTime": "2013-05-04 17:51:52"
+              },
+              "trainType": {
+                "id": "30c26a30-32fb-421a-a97b-c8ce754a3576",
+                "name": "GaoTieOne",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 250
+              },
+              "route": {
+                "id": "aefcef3f-3f42-46e8-afd7-6cb2a928bd3d",
+                "stations": [
+                  "nanjing",
+                  "shanghai"
+                ],
+                "distances": [
+                  0,
+                  250
+                ],
+                "startStation": "nanjing",
+                "endStation": "shanghai"
+              }
+            },
+            {
+              "trip": {
+                "id": "4d9a53af-e52a-4129-a59d-5edd9ee14f7c",
+                "tripId": {
+                  "type": "T",
+                  "number": "1235"
+                },
+                "trainTypeName": "TeKuai",
+                "routeId": "20eb7122-3a11-423f-b10a-be0dc5bce7db",
+                "startStationName": "shanghai",
+                "stationsName": "nanjing",
+                "terminalStationName": "beijing",
+                "startTime": "2013-05-04 08:31:52",
+                "endTime": "2013-05-04 17:21:52"
+              },
+              "trainType": {
+                "id": "aad8b5e4-9426-46c6-bc69-c9b7dd603be9",
+                "name": "TeKuai",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 120
+              },
+              "route": {
+                "id": "20eb7122-3a11-423f-b10a-be0dc5bce7db",
+                "stations": [
+                  "shanghai",
+                  "taiyuan"
+                ],
+                "distances": [
+                  0,
+                  1300
+                ],
+                "startStation": "shanghai",
+                "endStation": "taiyuan"
+              }
+            },
+            {
+              "trip": {
+                "id": "6f744b9a-6757-4c15-8375-d8c199d46a8f",
+                "tripId": {
+                  "type": "G",
+                  "number": "1237"
+                },
+                "trainTypeName": "GaoTieTwo",
+                "routeId": "084837bb-53c8-4438-87c8-0321a4d09917",
+                "startStationName": "shanghai",
+                "stationsName": "suzhou",
+                "terminalStationName": "taiyuan",
+                "startTime": "2013-05-04 08:00:00",
+                "endTime": "2013-05-04 17:21:52"
+              },
+              "trainType": {
+                "id": "693e6557-6688-47b4-ada5-d54ade6eaaab",
+                "name": "GaoTieTwo",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 200
+              },
+              "route": {
+                "id": "084837bb-53c8-4438-87c8-0321a4d09917",
+                "stations": [
+                  "suzhou",
+                  "shanghai"
+                ],
+                "distances": [
+                  0,
+                  50
+                ],
+                "startStation": "suzhou",
+                "endStation": "shanghai"
+              }
+            },
+            {
+              "trip": {
+                "id": "7210b3ad-108f-47c8-90eb-764de536a06e",
+                "tripId": {
+                  "type": "G",
+                  "number": "1234"
+                },
+                "trainTypeName": "GaoTieOne",
+                "routeId": "92708982-77af-4318-be25-57ccb0ff69ad",
+                "startStationName": "shanghai",
+                "stationsName": "suzhou",
+                "terminalStationName": "taiyuan",
+                "startTime": "2013-05-04 09:00:00",
+                "endTime": "2013-05-04 15:51:52"
+              },
+              "trainType": {
+                "id": "30c26a30-32fb-421a-a97b-c8ce754a3576",
+                "name": "GaoTieOne",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 250
+              },
+              "route": {
+                "id": "92708982-77af-4318-be25-57ccb0ff69ad",
+                "stations": [
+                  "nanjing",
+                  "zhenjiang",
+                  "wuxi",
+                  "suzhou",
+                  "shanghai"
+                ],
+                "distances": [
+                  0,
+                  100,
+                  150,
+                  200,
+                  250
+                ],
+                "startStation": "nanjing",
+                "endStation": "shanghai"
+              }
+            },
+            {
+              "trip": {
+                "id": "8d04e8ee-5945-4bba-b3fd-46246810578e",
+                "tripId": {
+                  "type": "Z",
+                  "number": "1236"
+                },
+                "trainTypeName": "ZhiDa",
+                "routeId": "d693a2c5-ef87-4a3c-bef8-600b43f62c68",
+                "startStationName": "shanghai",
+                "stationsName": "nanjing",
+                "terminalStationName": "beijing",
+                "startTime": "2013-05-04 7:05:52",
+                "endTime": "2013-05-04 12:51:52"
+              },
+              "trainType": {
+                "id": "425a5692-e62a-4a31-92e7-56140176cd4d",
+                "name": "ZhiDa",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 120
+              },
+              "route": {
+                "id": "d693a2c5-ef87-4a3c-bef8-600b43f62c68",
+                "stations": [
+                  "taiyuan",
+                  "shijiazhuang",
+                  "nanjing",
+                  "shanghai"
+                ],
+                "distances": [
+                  0,
+                  300,
+                  950,
+                  1300
+                ],
+                "startStation": "taiyuan",
+                "endStation": "shanghai"
+              }
+            },
+            {
+              "trip": {
+                "id": "9458c221-59cd-4ee9-8c22-d60f8c2d771d",
+                "tripId": {
+                  "type": "K",
+                  "number": "1345"
+                },
+                "trainTypeName": "KuaiSu",
+                "routeId": "1367db1f-461e-4ab7-87ad-2bcc05fd9cb7",
+                "startStationName": "shanghai",
+                "stationsName": "nanjing",
+                "terminalStationName": "beijing",
+                "startTime": "2013-05-04 07:51:52",
+                "endTime": "2013-05-04 19:59:52"
+              },
+              "trainType": {
+                "id": "20a21b71-6822-48a2-a397-80f3a75c496e",
+                "name": "KuaiSu",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 90
+              },
+              "route": {
+                "id": "1367db1f-461e-4ab7-87ad-2bcc05fd9cb7",
+                "stations": [
+                  "shanghaihongqiao",
+                  "jiaxingnan",
+                  "hangzhou"
+                ],
+                "distances": [
+                  0,
+                  150,
+                  300
+                ],
+                "startStation": "shanghaihongqiao",
+                "endStation": "hangzhou"
+              }
+            },
+            {
+              "trip": {
+                "id": "a9c0fd67-a454-4f9c-a48f-1831cb29cbe7",
+                "tripId": {
+                  "type": "D",
+                  "number": "1345"
+                },
+                "trainTypeName": "DongCheOne",
+                "routeId": "f3d4d4ef-693b-4456-8eed-59c0d717dd08",
+                "startStationName": "shanghai",
+                "stationsName": "suzhou",
+                "terminalStationName": "taiyuan",
+                "startTime": "2013-05-04 07:00:00",
+                "endTime": "2013-05-04 19:59:52"
+              },
+              "trainType": {
+                "id": "25e74ebc-8638-4807-afb8-fa41aa1d6569",
+                "name": "DongCheOne",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 180
+              },
+              "route": {
+                "id": "f3d4d4ef-693b-4456-8eed-59c0d717dd08",
+                "stations": [
+                  "shanghai",
+                  "suzhou"
+                ],
+                "distances": [
+                  0,
+                  50
+                ],
+                "startStation": "shanghai",
+                "endStation": "suzhou"
+              }
+            },
+            {
+              "trip": {
+                "id": "b35273c2-c126-44fb-a8b5-f805c28b2264",
+                "tripId": {
+                  "type": "Z",
+                  "number": "1235"
+                },
+                "trainTypeName": "ZhiDa",
+                "routeId": "9fc9c261-3263-4bfa-82f8-bb44e06b2f52",
+                "startStationName": "shanghai",
+                "stationsName": "nanjing",
+                "terminalStationName": "beijing",
+                "startTime": "2013-05-04 11:31:52",
+                "endTime": "2013-05-04 17:51:52"
+              },
+              "trainType": {
+                "id": "425a5692-e62a-4a31-92e7-56140176cd4d",
+                "name": "ZhiDa",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 120
+              },
+              "route": {
+                "id": "9fc9c261-3263-4bfa-82f8-bb44e06b2f52",
+                "stations": [
+                  "nanjing",
+                  "xuzhou",
+                  "jinan",
+                  "beijing"
+                ],
+                "distances": [
+                  0,
+                  500,
+                  700,
+                  1200
+                ],
+                "startStation": "nanjing",
+                "endStation": "beijing"
+              }
+            },
+            {
+              "trip": {
+                "id": "db9c5466-513f-4450-9ab1-cc1acba40bc3",
+                "tripId": {
+                  "type": "G",
+                  "number": "1236"
+                },
+                "trainTypeName": "GaoTieOne",
+                "routeId": "a3f256c1-0e43-4f7d-9c21-121bf258101f",
+                "startStationName": "shanghai",
+                "stationsName": "suzhou",
+                "terminalStationName": "taiyuan",
+                "startTime": "2013-05-04 14:00:00",
+                "endTime": "2013-05-04 20:51:52"
+              },
+              "trainType": {
+                "id": "30c26a30-32fb-421a-a97b-c8ce754a3576",
+                "name": "GaoTieOne",
+                "economyClass": 2147483647,
+                "confortClass": 2147483647,
+                "averageSpeed": 250
+              },
+              "route": {
+                "id": "a3f256c1-0e43-4f7d-9c21-121bf258101f",
+                "stations": [
+                  "nanjing",
+                  "suzhou",
+                  "shanghai"
+                ],
+                "distances": [
+                  0,
+                  200,
+                  250
+                ],
+                "startStation": "nanjing",
+                "endStation": "shanghai"
+              }
+            }
+          ]
+        },
+        "responseTimeMs": 1185.0231990000002,
+        "bodySizeBytes": 12905,
+        "contentType": "application/json",
+        "contentEncoding": null,
+        "isEmpty": false,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": false,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": true,
+          "expectedStatus": 200,
+          "actualStatus": 200,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      },
+      "tokenUsed": "eyJhbGciOiJIUzI1NiJ9..."
+    },
+    {
+      "role": "ROLE_USER",
+      "passed": true,
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          500,
+          502,
+          503,
+          403
+        ]
+      },
+      "actual": {
+        "statusCode": 403,
+        "headers": {
+          "content-length": "0",
+          "date": "Sun, 29 Nov 2026 19:07:03 GMT",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": "",
+        "responseTimeMs": 22.578036999999995,
+        "bodySizeBytes": 0,
+        "contentType": null,
+        "contentEncoding": null,
+        "isEmpty": true,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": true,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": true,
+          "expectedStatus": 403,
+          "actualStatus": 403,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      },
+      "tokenUsed": "eyJhbGciOiJIUzI1NiJ9..."
+    },
+    {
+      "role": "ANONYMOUS",
+      "passed": true,
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "actual": {
+        "statusCode": 403,
+        "headers": {
+          "content-length": "0",
+          "date": "Sun, 29 Nov 2026 19:07:03 GMT",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": "",
+        "responseTimeMs": 9.30314999999996,
+        "bodySizeBytes": 0,
+        "contentType": null,
+        "contentEncoding": null,
+        "isEmpty": true,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": true,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": true,
+          "expectedStatus": 403,
+          "actualStatus": 403,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      }
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "passed": true,
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          400,
+          403,
+          500,
+          502,
+          503
+        ]
+      },
+      "actual": {
+        "statusCode": 403,
+        "headers": {
+          "content-length": "0",
+          "date": "Sun, 29 Nov 2026 19:07:03 GMT",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": "",
+        "responseTimeMs": 15.839760999999953,
+        "bodySizeBytes": 0,
+        "contentType": null,
+        "contentEncoding": null,
+        "isEmpty": true,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": true,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": false,
+          "expectedStatus": 401,
+          "actualStatus": 403,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      },
+      "tokenUsed": "eyJhbGciOiJIUzI1NiJ9..."
+    }
+  ],
+  "summary": {
+    "overallPassed": true,
+    "failureReasons": [],
+    "executionTimeMs": 1484
+  }
+}

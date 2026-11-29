@@ -1,0 +1,9 @@
+[2026-11-29T19:09:18.993Z] [INFO] Executing tests for: /api/v1/userservice/users/register
+[2026-11-29T19:09:18.994Z] [INFO] Base URL: http://localhost:8888
+  ✓ PASS ROLE_ADMIN (201)
+  ✓ PASS ROLE_USER (201)
+  ✓ PASS ANONYMOUS (201)
+  ✓ PASS INVALID_TOKEN (403)
+
+  Summary: 4/4 passed (100%)
+[2026-11-29T19:09:19.507Z] [SUCCESS] All tests passed!

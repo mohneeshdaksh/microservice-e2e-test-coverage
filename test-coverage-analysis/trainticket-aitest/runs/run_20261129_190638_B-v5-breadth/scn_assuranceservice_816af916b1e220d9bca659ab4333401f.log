@@ -1,0 +1,10 @@
+[2026-11-29T19:07:15.592Z] [INFO] Executing tests for: /api/v1/assuranceservice/assurances/assuranceid/{assuranceId}
+[2026-11-29T19:07:15.592Z] [INFO] Base URL: http://localhost:8888
+  ✗ FAIL ROLE_ADMIN expected 200, got 403
+  ✓ PASS ROLE_USER (200)
+  ✓ PASS ANONYMOUS (403)
+  ✓ PASS INVALID_TOKEN (403)
+
+  Summary: 3/4 passed (75%)
+  1 test(s) failed
+[2026-11-29T19:07:15.896Z] [WARN] Some tests failed

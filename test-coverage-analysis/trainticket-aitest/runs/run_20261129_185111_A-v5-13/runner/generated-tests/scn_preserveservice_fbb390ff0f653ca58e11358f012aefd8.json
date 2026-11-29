@@ -1,0 +1,221 @@
+{
+  "scenarioId": "scn_preserveservice:fbb390ff0f653ca58e11358f012aefd8",
+  "serviceName": "ts-preserve-service",
+  "endpoint": "/api/v1/preserveservice/preserve",
+  "method": "POST",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/preserveservice/preserve",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\"}",
+        "bodyJson": "{\"stationName\":\"shanghai\",\"contactsId\":\"550e8400-e29b-41d4-a716-446655440000\",\"seatType\":1,\"foodType\":1,\"consigneePhone\":\"13800000000\",\"consigneeName\":\"Alice Zhang\",\"from\":\"beijing\",\"foodName\":\"pizza\",\"isWithin\":true,\"date\":\"2026-12-01\",\"handleDate\":\"2026-12-01\",\"foodPrice\":10.5,\"tripId\":\"550e8400-e29b-41d4-a716-446655440000\",\"storeName\":\"store1\",\"consigneeWeight\":50.0,\"accountId\":\"550e8400-e29b-41d4-a716-446655440000\",\"loginToken\":\"token1\",\"assurance\":1,\"to\":\"guangzhou\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}"
+        },
+        "body": {
+          "stationName": "shanghai",
+          "contactsId": "550e8400-e29b-41d4-a716-446655440000",
+          "seatType": 1,
+          "foodType": 1,
+          "consigneePhone": "13800000000",
+          "consigneeName": "Alice Zhang",
+          "from": "beijing",
+          "foodName": "pizza",
+          "isWithin": true,
+          "date": "2026-12-01",
+          "handleDate": "2026-12-01",
+          "foodPrice": 10.5,
+          "tripId": "550e8400-e29b-41d4-a716-446655440000",
+          "storeName": "store1",
+          "consigneeWeight": 50,
+          "accountId": "550e8400-e29b-41d4-a716-446655440000",
+          "loginToken": "token1",
+          "assurance": 1,
+          "to": "guangzhou"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/preserveservice/preserve",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\"}",
+        "bodyJson": "{\"stationName\":\"shanghai\",\"contactsId\":\"550e8400-e29b-41d4-a716-446655440000\",\"seatType\":1,\"foodType\":1,\"consigneePhone\":\"13800000000\",\"consigneeName\":\"Alice Zhang\",\"from\":\"beijing\",\"foodName\":\"pizza\",\"isWithin\":true,\"date\":\"2026-12-01\",\"handleDate\":\"2026-12-01\",\"foodPrice\":10.5,\"tripId\":\"550e8400-e29b-41d4-a716-446655440000\",\"storeName\":\"store1\",\"consigneeWeight\":50.0,\"accountId\":\"550e8400-e29b-41d4-a716-446655440000\",\"loginToken\":\"token1\",\"assurance\":1,\"to\":\"guangzhou\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}"
+        },
+        "body": {
+          "stationName": "shanghai",
+          "contactsId": "550e8400-e29b-41d4-a716-446655440000",
+          "seatType": 1,
+          "foodType": 1,
+          "consigneePhone": "13800000000",
+          "consigneeName": "Alice Zhang",
+          "from": "beijing",
+          "foodName": "pizza",
+          "isWithin": true,
+          "date": "2026-12-01",
+          "handleDate": "2026-12-01",
+          "foodPrice": 10.5,
+          "tripId": "550e8400-e29b-41d4-a716-446655440000",
+          "storeName": "store1",
+          "consigneeWeight": 50,
+          "accountId": "550e8400-e29b-41d4-a716-446655440000",
+          "loginToken": "token1",
+          "assurance": 1,
+          "to": "guangzhou"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/preserveservice/preserve",
+        "headersJson": "{\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"stationName\":\"shanghai\",\"contactsId\":\"550e8400-e29b-41d4-a716-446655440000\",\"seatType\":1,\"foodType\":1,\"consigneePhone\":\"13800000000\",\"consigneeName\":\"Alice Zhang\",\"from\":\"beijing\",\"foodName\":\"pizza\",\"isWithin\":true,\"date\":\"2026-12-01\",\"handleDate\":\"2026-12-01\",\"foodPrice\":10.5,\"tripId\":\"550e8400-e29b-41d4-a716-446655440000\",\"storeName\":\"store1\",\"consigneeWeight\":50.0,\"accountId\":\"550e8400-e29b-41d4-a716-446655440000\",\"loginToken\":\"token1\",\"assurance\":1,\"to\":\"guangzhou\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "stationName": "shanghai",
+          "contactsId": "550e8400-e29b-41d4-a716-446655440000",
+          "seatType": 1,
+          "foodType": 1,
+          "consigneePhone": "13800000000",
+          "consigneeName": "Alice Zhang",
+          "from": "beijing",
+          "foodName": "pizza",
+          "isWithin": true,
+          "date": "2026-12-01",
+          "handleDate": "2026-12-01",
+          "foodPrice": 10.5,
+          "tripId": "550e8400-e29b-41d4-a716-446655440000",
+          "storeName": "store1",
+          "consigneeWeight": 50,
+          "accountId": "550e8400-e29b-41d4-a716-446655440000",
+          "loginToken": "token1",
+          "assurance": 1,
+          "to": "guangzhou"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so anonymous access is denied.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/preserveservice/preserve",
+        "headersJson": "{\"Content-Type\":\"application/json\",\"Authorization\":\"Bearer {{TOKEN_INVALID}}\"}",
+        "bodyJson": "{\"stationName\":\"shanghai\",\"contactsId\":\"550e8400-e29b-41d4-a716-446655440000\",\"seatType\":1,\"foodType\":1,\"consigneePhone\":\"13800000000\",\"consigneeName\":\"Alice Zhang\",\"from\":\"beijing\",\"foodName\":\"pizza\",\"isWithin\":true,\"date\":\"2026-12-01\",\"handleDate\":\"2026-12-01\",\"foodPrice\":10.5,\"tripId\":\"550e8400-e29b-41d4-a716-446655440000\",\"storeName\":\"store1\",\"consigneeWeight\":50.0,\"accountId\":\"550e8400-e29b-41d4-a716-446655440000\",\"loginToken\":\"token1\",\"assurance\":1,\"to\":\"guangzhou\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer {{TOKEN_INVALID}}"
+        },
+        "body": {
+          "stationName": "shanghai",
+          "contactsId": "550e8400-e29b-41d4-a716-446655440000",
+          "seatType": 1,
+          "foodType": 1,
+          "consigneePhone": "13800000000",
+          "consigneeName": "Alice Zhang",
+          "from": "beijing",
+          "foodName": "pizza",
+          "isWithin": true,
+          "date": "2026-12-01",
+          "handleDate": "2026-12-01",
+          "foodPrice": 10.5,
+          "tripId": "550e8400-e29b-41d4-a716-446655440000",
+          "storeName": "store1",
+          "consigneeWeight": 50,
+          "accountId": "550e8400-e29b-41d4-a716-446655440000",
+          "loginToken": "token1",
+          "assurance": 1,
+          "to": "guangzhou"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          400,
+          403,
+          500,
+          502,
+          503
+        ]
+      },
+      "rationale": "The token is invalid, so access is denied.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-21T00:53:50.512Z",
+  "llmModel": "qwen2.5-coder:7b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "preserve",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "CHAIN_OF_THOUGHT"
+  }
+}
