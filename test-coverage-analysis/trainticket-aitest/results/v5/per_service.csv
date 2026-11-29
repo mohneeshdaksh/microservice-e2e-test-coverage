@@ -1,7 +1,7 @@
 service,controller_methods,service_methods,repository_methods,methods_covered,methods_total,method_percent,entities_touched,entities_with_repository,entity_percent,entities_touched_names,branch_outcomes_covered_of_total,reached_decisions_with_all_sides
 ts-admin-service,7/21,8/37,0/0,15,58,25.9,,no repository,,,none,none reached
 ts-assurance-service,2/7,2/126,2/67,6,200,3.0,1,18,5.6,TrainType,4/450,0/4
-ts-auth-service,2/6,6/7,2/4,10,17,58.8,2,2,100.0,AuthUser; User,9/18,1/6
+ts-auth-service,5/6,6/7,2/4,13,17,76.5,2,2,100.0,AuthUser; User,9/18,1/6
 ts-cancel-service,3/3,6/147,0/72,9,222,4.1,0,17,0.0,,5/606,0/5
 ts-config-service,6/13,6/16,2/13,14,42,33.3,2,4,50.0,Money; Payment,15/48,3/11
 ts-consign-service,3/14,5/26,2/11,10,51,19.6,2,4,50.0,ConsignPrice; ConsignRecord,4/98,0/4

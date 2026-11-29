@@ -7,7 +7,7 @@ T = REPO + "/trainticket-aitest"
 OUT = os.path.join(S, "v5", "final")
 os.makedirs(OUT, exist_ok=True)
 P = "com.cloudhubs.trainticket."
-RUNS = {"A": glob.glob(T + "/runs/run_*_A-v5-13")[0], "B": glob.glob(T + "/runs/run_*_B-v5-breadth")[0]}
+RUNS = {"A": glob.glob(T + "/runs/run_*_A3-v5-13")[0], "B": glob.glob(T + "/runs/run_*_B3-v5-breadth")[0]}
 HERS = {"A": T + "/tests/krisha-qwen-v5/v5-13/results-v5.csv", "B": T + "/tests/krisha-qwen-v5/v5-breadth/results.csv"}
 SETNAME = {"A": "13 regenerated", "B": "84 breadth"}
 

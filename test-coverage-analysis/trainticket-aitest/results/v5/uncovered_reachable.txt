@@ -101,9 +101,10 @@
     travel.service.TravelService2.update
     user.service.UserService.deleteUserAuth
     user.service.UserService.findByUserId
-== repository: reachable but not executed (44)
+== repository: reachable but not executed (45)
     assurance.repository.TrainTypeRepository.deleteById
     assurance.repository.TrainTypeRepository.findByNames
+    auth.repository.AuthUserRepository.findByUsername
     config.repository.UserRepository.deleteByUserId
     config.repository.UserRepository.findAll
     config.repository.UserRepository.findByUserId

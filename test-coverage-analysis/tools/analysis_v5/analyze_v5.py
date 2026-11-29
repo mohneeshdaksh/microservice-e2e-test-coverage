@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 S, T = sys.argv[1], sys.argv[2]
 P = "com.cloudhubs.trainticket."
 A = os.path.join(S, "v5")
-RUNS = {"A": glob.glob(T + "/runs/run_*_A-v5-13")[0], "B": glob.glob(T + "/runs/run_*_B-v5-breadth")[0], "A+B": A + "/AB"}
+RUNS = {"A": glob.glob(T + "/runs/run_*_A3-v5-13")[0], "B": glob.glob(T + "/runs/run_*_B3-v5-breadth")[0], "A+B": A + "/AB"}
 LAYERS = ("controller", "service_impl", "repository")
 
 
@@ -23,7 +23,7 @@ def read_set(path):
     return {l.strip() for l in open(path) if l.strip().startswith(P)}
 
 
-executed = {n: read_set(r + "/executed_methods_tests_only.txt") for n, r in RUNS.items()}
+executed = {n: read_set(r + ("/executed_methods_tests_only.txt" if os.path.exists(r + "/executed_methods_tests_only.txt") else "/executed_methods.txt")) for n, r in RUNS.items()}
 den = {}   # service -> layer -> methods
 for f in glob.glob(T + "/static/methods/*.controller.txt"):
     s = os.path.basename(f)[: -len(".controller.txt")]

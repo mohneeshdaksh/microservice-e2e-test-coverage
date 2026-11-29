@@ -1,0 +1,22 @@
+service,methods_total,llama_methods,llama_percent,qwen_methods,qwen_percent,entities_with_repository,llama_entities,qwen_entities,llama_branch_outcomes,qwen_branch_outcomes,branch_outcomes_total
+ts-admin-service,58,7,12.1,7,12.1,no repository,0,0,0,0,44
+ts-assurance-service,200,8,4.0,6,3.0,18,1,1,7,4,450
+ts-auth-service,17,13,76.5,13,76.5,2,2,2,9,9,18
+ts-cancel-service,222,7,3.2,7,3.2,17,0,0,3,3,606
+ts-config-service,42,14,33.3,14,33.3,4,2,2,15,15,48
+ts-consign-service,51,10,19.6,10,19.6,4,2,2,4,4,98
+ts-contacts-service,48,18,37.5,18,37.5,3,2,2,11,12,44
+ts-delivery-service,45,7,15.6,7,15.6,3,0,0,6,6,82
+ts-food-service,56,24,42.9,16,28.6,3,3,2,10,7,90
+ts-new-gateway,0,0,0.0,0,0.0,no repository,0,0,0,0,0
+ts-notification-service,34,3,8.8,3,8.8,2,1,1,1,1,88
+ts-order-related-service,56,9,16.1,7,12.5,6,1,1,5,4,60
+ts-order-service,54,7,13.0,7,13.0,no repository,0,0,6,2,100
+ts-preserve-service,171,40,23.4,35,20.5,2,1,1,22,17,548
+ts-price-service,38,14,36.8,14,36.8,5,1,1,8,8,82
+ts-rebook-service,128,35,27.3,35,27.3,2,1,1,33,33,404
+ts-route-service,108,15,13.9,18,16.7,7,1,1,6,14,174
+ts-security-service,58,13,22.4,11,19.0,5,2,2,5,4,50
+ts-station-service,88,0,0.0,0,0.0,4,0,0,0,0,118
+ts-travel-service,142,7,4.9,6,4.2,3,0,0,6,3,344
+ts-user-service,89,14,15.7,14,15.7,2,1,1,7,8,338
