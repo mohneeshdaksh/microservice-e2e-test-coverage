@@ -3,7 +3,7 @@
   "serviceName": "ts-contact-service",
   "endpoint": "/api/v1/contactservice/contacts/{contactsId}",
   "method": "DELETE",
-  "executedAt": "2026-11-29T00:49:43.447Z",
+  "executedAt": "2026-11-29T18:03:04.488Z",
   "baseUrl": "http://localhost:8888",
   "totalTestCases": 4,
   "passed": 4,
@@ -22,7 +22,7 @@
         "statusCode": 200,
         "headers": {
           "content-type": "application/json",
-          "date": "Sun, 29 Nov 2026 00:49:42 GMT",
+          "date": "Sun, 29 Nov 2026 18:03:04 GMT",
           "transfer-encoding": "chunked",
           "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
           "x-content-type-options": "nosniff",
@@ -34,7 +34,7 @@
           "msg": "Delete success",
           "data": "550e8400-e29b-41d4-a716-446655440000"
         },
-        "responseTimeMs": 136.95259899999996,
+        "responseTimeMs": 117.77601100000004,
         "bodySizeBytes": 81,
         "contentType": "application/json",
         "contentEncoding": null,
@@ -89,7 +89,7 @@
         "statusCode": 200,
         "headers": {
           "content-type": "application/json",
-          "date": "Sun, 29 Nov 2026 00:49:42 GMT",
+          "date": "Sun, 29 Nov 2026 18:03:04 GMT",
           "transfer-encoding": "chunked",
           "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
           "x-content-type-options": "nosniff",
@@ -101,7 +101,7 @@
           "msg": "Delete success",
           "data": "550e8400-e29b-41d4-a716-446655440000"
         },
-        "responseTimeMs": 13.845300000000066,
+        "responseTimeMs": 18.03463499999998,
         "bodySizeBytes": 81,
         "contentType": "application/json",
         "contentEncoding": null,
@@ -158,14 +158,14 @@
         "statusCode": 403,
         "headers": {
           "content-length": "0",
-          "date": "Sun, 29 Nov 2026 00:49:42 GMT",
+          "date": "Sun, 29 Nov 2026 18:03:04 GMT",
           "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
           "x-content-type-options": "nosniff",
           "x-frame-options": "DENY",
           "x-xss-protection": "0"
         },
         "body": "",
-        "responseTimeMs": 17.444868000000042,
+        "responseTimeMs": 39.32613700000002,
         "bodySizeBytes": 0,
         "contentType": null,
         "contentEncoding": null,
@@ -225,14 +225,14 @@
         "statusCode": 403,
         "headers": {
           "content-length": "0",
-          "date": "Sun, 29 Nov 2026 00:49:42 GMT",
+          "date": "Sun, 29 Nov 2026 18:03:04 GMT",
           "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
           "x-content-type-options": "nosniff",
           "x-frame-options": "DENY",
           "x-xss-protection": "0"
         },
         "body": "",
-        "responseTimeMs": 13.548275999999987,
+        "responseTimeMs": 14.99911099999997,
         "bodySizeBytes": 0,
         "contentType": null,
         "contentEncoding": null,
@@ -278,6 +278,6 @@
   "summary": {
     "overallPassed": true,
     "failureReasons": [],
-    "executionTimeMs": 484
+    "executionTimeMs": 450
   }
 }
