@@ -1,0 +1,344 @@
+This DELETES all containers of train-ticket-aitest and these volumes:
+3f433d58d3c3728016c9b5789146a9ae10cd848ae2f12f2632d2bfd825f0eb24
+9e0d9a11deb93317ebcc50aaebb4ddc1353ef97665f500f13c508b45d231a8f0
+train-ticket-aitest_consul_data
+train-ticket-aitest_mysql_data
+train-ticket-aitest_rabbitmq_data
+reset began 21:29:10 UTC
+ Container train-ticket-aitest-ts-cancel-service-1 Stopping 
+ Container train-ticket-aitest-ts-preserve-service-1 Stopping 
+ Container train-ticket-aitest-ts-cancel-service-1 Stopped 
+ Container train-ticket-aitest-ts-cancel-service-1 Removing 
+ Container train-ticket-aitest-ts-preserve-service-1 Stopped 
+ Container train-ticket-aitest-ts-preserve-service-1 Removing 
+ Container train-ticket-aitest-ts-cancel-service-1 Removed 
+ Container train-ticket-aitest-ts-travel-service-1 Stopping 
+ Container train-ticket-aitest-ts-preserve-service-1 Removed 
+ Container train-ticket-aitest-ts-order-service-1 Stopping 
+ Container train-ticket-aitest-ts-travel-service-1 Stopped 
+ Container train-ticket-aitest-ts-travel-service-1 Removing 
+ Container train-ticket-aitest-ts-order-service-1 Stopped 
+ Container train-ticket-aitest-ts-order-service-1 Removing 
+ Container train-ticket-aitest-ts-travel-service-1 Removed 
+ Container train-ticket-aitest-ts-security-service-1 Stopping 
+ Container train-ticket-aitest-ts-order-service-1 Removed 
+ Container train-ticket-aitest-ts-admin-service-1 Stopping 
+ Container train-ticket-aitest-ts-security-service-1 Stopped 
+ Container train-ticket-aitest-ts-security-service-1 Removing 
+ Container train-ticket-aitest-ts-security-service-1 Removed 
+ Container train-ticket-aitest-ts-delivery-service-1 Stopping 
+ Container train-ticket-aitest-ts-admin-service-1 Stopped 
+ Container train-ticket-aitest-ts-admin-service-1 Removing 
+ Container train-ticket-aitest-ts-admin-service-1 Removed 
+ Container train-ticket-aitest-ts-assurance-service-1 Stopping 
+ Container train-ticket-aitest-ts-delivery-service-1 Stopped 
+ Container train-ticket-aitest-ts-delivery-service-1 Removing 
+ Container train-ticket-aitest-ts-assurance-service-1 Stopped 
+ Container train-ticket-aitest-ts-assurance-service-1 Removing 
+ Container train-ticket-aitest-ts-delivery-service-1 Removed 
+ Container train-ticket-aitest-ts-route-service-1 Stopping 
+ Container train-ticket-aitest-ts-assurance-service-1 Removed 
+ Container train-ticket-aitest-ts-rebook-service-1 Stopping 
+ Container train-ticket-aitest-ts-rebook-service-1 Stopped 
+ Container train-ticket-aitest-ts-rebook-service-1 Removing 
+ Container train-ticket-aitest-ts-route-service-1 Stopped 
+ Container train-ticket-aitest-ts-route-service-1 Removing 
+ Container train-ticket-aitest-ts-rebook-service-1 Removed 
+ Container train-ticket-aitest-ts-contacts-service-1 Stopping 
+ Container train-ticket-aitest-ts-route-service-1 Removed 
+ Container train-ticket-aitest-rabbitmq-1 Stopping 
+ Container train-ticket-aitest-ts-contacts-service-1 Stopped 
+ Container train-ticket-aitest-ts-contacts-service-1 Removing 
+ Container train-ticket-aitest-ts-contacts-service-1 Removed 
+ Container train-ticket-aitest-ts-notification-service-1 Stopping 
+ Container train-ticket-aitest-rabbitmq-1 Stopped 
+ Container train-ticket-aitest-rabbitmq-1 Removing 
+ Container train-ticket-aitest-ts-notification-service-1 Stopped 
+ Container train-ticket-aitest-ts-notification-service-1 Removing 
+ Container train-ticket-aitest-rabbitmq-1 Removed 
+ Container train-ticket-aitest-ts-station-service-1 Stopping 
+ Container train-ticket-aitest-ts-notification-service-1 Removed 
+ Container train-ticket-aitest-ts-user-service-1 Stopping 
+ Container train-ticket-aitest-ts-station-service-1 Stopped 
+ Container train-ticket-aitest-ts-station-service-1 Removing 
+ Container train-ticket-aitest-ts-user-service-1 Stopped 
+ Container train-ticket-aitest-ts-user-service-1 Removing 
+ Container train-ticket-aitest-ts-station-service-1 Removed 
+ Container train-ticket-aitest-ts-price-service-1 Stopping 
+ Container train-ticket-aitest-ts-user-service-1 Removed 
+ Container grafana Stopping 
+ Container train-ticket-aitest-ts-price-service-1 Stopped 
+ Container train-ticket-aitest-ts-price-service-1 Removing 
+ Container train-ticket-aitest-ts-price-service-1 Removed 
+ Container prometheus Stopping 
+ Container prometheus Stopped 
+ Container prometheus Removing 
+ Container prometheus Removed 
+ Container train-ticket-aitest-ts-food-service-1 Stopping 
+ Container train-ticket-aitest-ts-food-service-1 Stopped 
+ Container train-ticket-aitest-ts-food-service-1 Removing 
+ Container train-ticket-aitest-ts-food-service-1 Removed 
+ Container train-ticket-aitest-ts-consign-service-1 Stopping 
+ Container train-ticket-aitest-ts-consign-service-1 Stopped 
+ Container train-ticket-aitest-ts-consign-service-1 Removing 
+ Container train-ticket-aitest-ts-consign-service-1 Removed 
+ Container train-ticket-aitest-ts-ui-service-1 Stopping 
+ Container grafana Stopped 
+ Container grafana Removing 
+ Container train-ticket-aitest-ts-ui-service-1 Stopped 
+ Container train-ticket-aitest-ts-ui-service-1 Removing 
+ Container grafana Removed 
+ Container otelcol Stopping 
+ Container train-ticket-aitest-ts-ui-service-1 Removed 
+ Container train-ticket-aitest-ts-auth-service-1 Stopping 
+ Container otelcol Stopped 
+ Container otelcol Removing 
+ Container otelcol Removed 
+ Container train-ticket-aitest-ts-order-related-service-1 Stopping 
+ Container train-ticket-aitest-ts-auth-service-1 Stopped 
+ Container train-ticket-aitest-ts-auth-service-1 Removing 
+ Container train-ticket-aitest-ts-auth-service-1 Removed 
+ Container train-ticket-aitest-ts-config-service-1 Stopping 
+ Container train-ticket-aitest-ts-order-related-service-1 Stopped 
+ Container train-ticket-aitest-ts-order-related-service-1 Removing 
+ Container train-ticket-aitest-ts-order-related-service-1 Removed 
+ Container opensearch Stopping 
+ Container train-ticket-aitest-ts-config-service-1 Stopped 
+ Container train-ticket-aitest-ts-config-service-1 Removing 
+ Container train-ticket-aitest-ts-config-service-1 Removed 
+ Container jaeger Stopping 
+ Container jaeger Stopped 
+ Container jaeger Removing 
+ Container jaeger Removed 
+ Container mysql_db Stopping 
+ Container mysql_db Stopped 
+ Container mysql_db Removing 
+ Container mysql_db Removed 
+ Container train-ticket-aitest-ts-new-gateway-1 Stopping 
+ Container train-ticket-aitest-ts-new-gateway-1 Stopped 
+ Container train-ticket-aitest-ts-new-gateway-1 Removing 
+ Container train-ticket-aitest-ts-new-gateway-1 Removed 
+ Container train-ticket-aitest-consul-1 Stopping 
+ Container train-ticket-aitest-consul-1 Stopped 
+ Container train-ticket-aitest-consul-1 Removing 
+ Container train-ticket-aitest-consul-1 Removed 
+ Container opensearch Stopped 
+ Container opensearch Removing 
+ Container opensearch Removed 
+ Network train-ticket-aitest_ts-dkr-network Removing 
+ Volume train-ticket-aitest_consul_data Removing 
+ Volume train-ticket-aitest_consul_data Removed 
+ Volume train-ticket-aitest_rabbitmq_data Removing 
+ Volume train-ticket-aitest_rabbitmq_data Removed 
+ Volume train-ticket-aitest_mysql_data Removing 
+ Volume train-ticket-aitest_mysql_data Removed 
+ Network train-ticket-aitest_ts-dkr-network Removed 
+ Network train-ticket-aitest_ts-dkr-network Creating 
+ Network train-ticket-aitest_ts-dkr-network Creating 
+ Volume train-ticket-aitest_consul_data Creating 
+ Volume train-ticket-aitest_consul_data Creating 
+ Volume train-ticket-aitest_consul_data Created 
+ Volume train-ticket-aitest_consul_data Created 
+ Volume train-ticket-aitest_rabbitmq_data Creating 
+ Volume train-ticket-aitest_rabbitmq_data Creating 
+ Volume train-ticket-aitest_rabbitmq_data Created 
+ Volume train-ticket-aitest_rabbitmq_data Created 
+ Volume train-ticket-aitest_mysql_data Creating 
+ Volume train-ticket-aitest_mysql_data Creating 
+ Volume train-ticket-aitest_mysql_data Created 
+ Volume train-ticket-aitest_mysql_data Created 
+ Network train-ticket-aitest_ts-dkr-network Created 
+ Network train-ticket-aitest_ts-dkr-network Created 
+ Container train-ticket-aitest-rabbitmq-1 Creating 
+ Container train-ticket-aitest-consul-1 Creating 
+ Container train-ticket-aitest-consul-1 Created 
+ Container prometheus Creating 
+ Container train-ticket-aitest-rabbitmq-1 Created 
+ Container jaeger Creating 
+ Container prometheus Created 
+ Container mysql_db Creating 
+ Container jaeger Created 
+ Container opensearch Creating 
+ Container mysql_db Created 
+ Container grafana Creating 
+ Container opensearch Created 
+ Container otelcol Creating 
+ Container grafana Created 
+ Container otelcol Created 
+ Container grafana Starting 
+ Container train-ticket-aitest-rabbitmq-1 Starting 
+ Container grafana Started 
+ Container train-ticket-aitest-consul-1 Starting 
+ Container train-ticket-aitest-rabbitmq-1 Started 
+ Container opensearch Starting 
+ Container train-ticket-aitest-consul-1 Started 
+ Container jaeger Starting 
+ Container jaeger Started 
+ Container mysql_db Starting 
+ Container opensearch Started 
+ Container prometheus Starting 
+ Container mysql_db Started 
+ Container otelcol Starting 
+ Container prometheus Started 
+ Container otelcol Started 
+waiting for MySQL...
+ Container train-ticket-aitest-consul-1 Running 
+ Container mysql_db Running 
+ Container train-ticket-aitest-ts-new-gateway-1 Creating 
+ Container train-ticket-aitest-ts-new-gateway-1 Created 
+ Container train-ticket-aitest-ts-user-service-1 Creating 
+ Container train-ticket-aitest-ts-route-service-1 Creating 
+ Container train-ticket-aitest-ts-user-service-1 Created 
+ Container train-ticket-aitest-ts-auth-service-1 Creating 
+ Container train-ticket-aitest-ts-route-service-1 Created 
+ Container train-ticket-aitest-ts-config-service-1 Creating 
+ Container train-ticket-aitest-ts-auth-service-1 Created 
+ Container train-ticket-aitest-ts-station-service-1 Creating 
+ Container train-ticket-aitest-ts-config-service-1 Created 
+ Container train-ticket-aitest-ts-station-service-1 Created 
+ Container train-ticket-aitest-consul-1 Waiting 
+ Container mysql_db Waiting 
+ Container mysql_db Healthy 
+ Container train-ticket-aitest-consul-1 Healthy 
+ Container train-ticket-aitest-ts-new-gateway-1 Starting 
+ Container train-ticket-aitest-ts-new-gateway-1 Started 
+ Container train-ticket-aitest-ts-user-service-1 Starting 
+ Container train-ticket-aitest-ts-auth-service-1 Starting 
+ Container train-ticket-aitest-ts-user-service-1 Started 
+ Container train-ticket-aitest-ts-config-service-1 Starting 
+ Container train-ticket-aitest-ts-auth-service-1 Started 
+ Container train-ticket-aitest-ts-route-service-1 Starting 
+ Container train-ticket-aitest-ts-route-service-1 Started 
+ Container train-ticket-aitest-ts-station-service-1 Starting 
+ Container train-ticket-aitest-ts-config-service-1 Started 
+ Container train-ticket-aitest-ts-station-service-1 Started 
+  ts-auth-service started
+  ts-user-service started
+  ts-new-gateway started
+  ts-config-service started
+  ts-station-service started
+  ts-route-service started
+ Container train-ticket-aitest-ts-new-gateway-1 Running 
+ Container mysql_db Running 
+ Container train-ticket-aitest-consul-1 Running 
+ Container train-ticket-aitest-ts-travel-service-1 Creating 
+ Container train-ticket-aitest-ts-assurance-service-1 Creating 
+ Container train-ticket-aitest-ts-travel-service-1 Created 
+ Container train-ticket-aitest-ts-contacts-service-1 Creating 
+ Container train-ticket-aitest-ts-assurance-service-1 Created 
+ Container train-ticket-aitest-ts-food-service-1 Creating 
+ Container train-ticket-aitest-ts-contacts-service-1 Created 
+ Container train-ticket-aitest-ts-order-related-service-1 Creating 
+ Container train-ticket-aitest-ts-food-service-1 Created 
+ Container train-ticket-aitest-ts-order-service-1 Creating 
+ Container train-ticket-aitest-ts-order-related-service-1 Created 
+ Container train-ticket-aitest-ts-price-service-1 Creating 
+ Container train-ticket-aitest-ts-order-service-1 Created 
+ Container train-ticket-aitest-ts-security-service-1 Creating 
+ Container train-ticket-aitest-ts-price-service-1 Created 
+ Container train-ticket-aitest-ts-security-service-1 Created 
+ Container train-ticket-aitest-consul-1 Waiting 
+ Container mysql_db Waiting 
+ Container mysql_db Healthy 
+ Container train-ticket-aitest-consul-1 Healthy 
+ Container train-ticket-aitest-ts-food-service-1 Starting 
+ Container train-ticket-aitest-ts-price-service-1 Starting 
+ Container train-ticket-aitest-ts-food-service-1 Started 
+ Container train-ticket-aitest-ts-contacts-service-1 Starting 
+ Container train-ticket-aitest-ts-price-service-1 Started 
+ Container train-ticket-aitest-ts-assurance-service-1 Starting 
+ Container train-ticket-aitest-ts-contacts-service-1 Started 
+ Container train-ticket-aitest-ts-security-service-1 Starting 
+ Container train-ticket-aitest-ts-security-service-1 Started 
+ Container train-ticket-aitest-ts-order-related-service-1 Starting 
+ Container train-ticket-aitest-ts-assurance-service-1 Started 
+ Container train-ticket-aitest-ts-order-service-1 Starting 
+ Container train-ticket-aitest-ts-order-service-1 Started 
+ Container train-ticket-aitest-ts-travel-service-1 Starting 
+ Container train-ticket-aitest-ts-order-related-service-1 Started 
+ Container train-ticket-aitest-ts-travel-service-1 Started 
+  ts-order-service started
+  ts-order-related-service started
+  ts-travel-service started
+  ts-contacts-service started
+  ts-price-service started
+  ts-security-service started
+  ts-assurance-service started
+  ts-food-service started
+ Container train-ticket-aitest-ts-new-gateway-1 Running 
+ Container mysql_db Running 
+ Container train-ticket-aitest-consul-1 Running 
+ Container train-ticket-aitest-ts-rebook-service-1 Creating 
+ Container train-ticket-aitest-ts-consign-service-1 Creating 
+ Container train-ticket-aitest-ts-rebook-service-1 Created 
+ Container train-ticket-aitest-ts-admin-service-1 Creating 
+ Container train-ticket-aitest-ts-consign-service-1 Created 
+ Container train-ticket-aitest-ts-cancel-service-1 Creating 
+ Container train-ticket-aitest-ts-admin-service-1 Created 
+ Container train-ticket-aitest-ts-notification-service-1 Creating 
+ Container train-ticket-aitest-ts-cancel-service-1 Created 
+ Container train-ticket-aitest-ts-delivery-service-1 Creating 
+ Container train-ticket-aitest-ts-notification-service-1 Created 
+ Container train-ticket-aitest-ts-preserve-service-1 Creating 
+ Container train-ticket-aitest-ts-delivery-service-1 Created 
+ Container train-ticket-aitest-ts-preserve-service-1 Created 
+ Container train-ticket-aitest-consul-1 Waiting 
+ Container mysql_db Waiting 
+ Container train-ticket-aitest-consul-1 Healthy 
+ Container mysql_db Healthy 
+ Container train-ticket-aitest-ts-rebook-service-1 Starting 
+ Container train-ticket-aitest-ts-consign-service-1 Starting 
+ Container train-ticket-aitest-ts-rebook-service-1 Started 
+ Container train-ticket-aitest-ts-admin-service-1 Starting 
+ Container train-ticket-aitest-ts-admin-service-1 Started 
+ Container train-ticket-aitest-ts-cancel-service-1 Starting 
+ Container train-ticket-aitest-ts-consign-service-1 Started 
+ Container train-ticket-aitest-ts-notification-service-1 Starting 
+ Container train-ticket-aitest-ts-cancel-service-1 Started 
+ Container train-ticket-aitest-ts-delivery-service-1 Starting 
+ Container train-ticket-aitest-ts-notification-service-1 Started 
+ Container train-ticket-aitest-ts-preserve-service-1 Starting 
+ Container train-ticket-aitest-ts-delivery-service-1 Started 
+ Container train-ticket-aitest-ts-preserve-service-1 Started 
+  ts-admin-service started
+  ts-cancel-service started
+  ts-consign-service started
+  ts-delivery-service started
+  ts-notification-service started
+  ts-preserve-service started
+  ts-rebook-service started
+ Container train-ticket-aitest-ts-new-gateway-1 Running 
+ Container train-ticket-aitest-consul-1 Running 
+ Container train-ticket-aitest-ts-ui-service-1 Creating 
+ Container train-ticket-aitest-ts-ui-service-1 Created 
+ Container train-ticket-aitest-consul-1 Waiting 
+ Container train-ticket-aitest-consul-1 Healthy 
+ Container train-ticket-aitest-ts-ui-service-1 Starting 
+ Container train-ticket-aitest-ts-ui-service-1 Started 
+== checks
+containers running: 30   (expect 30)
+invalid tracing-list warnings: 0   (expect 0)
+admin controller in admin tracing list: 1   (expect 1)
+admin login: HTTP 200   (expect 200)
+== rows per database (approximate)
+ts-admin-service	0
+ts-assurance-service	7
+ts-auth-service	4
+ts-cancel-service	0
+ts-config-service	0
+ts-consign-service	1
+ts-contacts-service	15
+ts-delivery-service	19
+ts-food-service	28
+ts-notification-service	0
+ts-order-related-service	1
+ts-order-service	0
+ts-preserve-service	3
+ts-price-service	11
+ts-rebook-service	10
+ts-route-service	74
+ts-security-service	3
+ts-station-service	0
+ts-travel-service	4
+ts-user-service	1
+reset finished 21:37:01 UTC

@@ -1,0 +1,159 @@
+{
+  "scenarioId": "scn_priceservice:53965052aefa84d4938d6afd503699d7",
+  "serviceName": "ts-price-service",
+  "endpoint": "/api/v1/priceservice/prices",
+  "method": "PUT",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/priceservice/prices",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"trainType\":1,\"basicPriceRate\":1.5,\"firstClassPriceRate\":1.5,\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"routeId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "trainType": 1,
+          "basicPriceRate": 1.5,
+          "firstClassPriceRate": 1.5,
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "routeId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "LOW",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/priceservice/prices",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"trainType\":1,\"basicPriceRate\":1.5,\"firstClassPriceRate\":1.5,\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"routeId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "trainType": 1,
+          "basicPriceRate": 1.5,
+          "firstClassPriceRate": 1.5,
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "routeId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in denied_roles.",
+      "sensitivityLevel": "LOW",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/priceservice/prices",
+        "headersJson": "{}",
+        "bodyJson": "{\"trainType\":1,\"basicPriceRate\":1.5,\"firstClassPriceRate\":1.5,\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"routeId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {},
+        "body": {
+          "trainType": 1,
+          "basicPriceRate": 1.5,
+          "firstClassPriceRate": 1.5,
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "routeId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so a call without a token is denied.",
+      "sensitivityLevel": "LOW",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/priceservice/prices",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_INVALID}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"trainType\":1,\"basicPriceRate\":1.5,\"firstClassPriceRate\":1.5,\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"routeId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_INVALID}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "trainType": 1,
+          "basicPriceRate": 1.5,
+          "firstClassPriceRate": 1.5,
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "routeId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          403
+        ]
+      },
+      "rationale": "INVALID_TOKEN is always denied.",
+      "sensitivityLevel": "LOW",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-29T12:24:03.088Z",
+  "llmModel": "llama3.1:8b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "prices",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "SIMPLE"
+  }
+}

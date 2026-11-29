@@ -1,0 +1,167 @@
+{
+  "scenarioId": "scn_adminuserservice:85d4eae6a44d78df33005e57748e6a99",
+  "serviceName": "ts-adminuser-service",
+  "endpoint": "/api/v1/adminuserservice/users",
+  "method": "POST",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/adminuserservice/users",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"documentNum\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"email\":\"alice.zhang@example.com\",\"userId\":\"c4a81e36-0d7f-4b25-96c8-e13f5a92d760\",\"userName\":\"Alice Zhang\",\"documentType\":1,\"password\":\"123456\",\"gender\":1}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "documentNum": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "email": "alice.zhang@example.com",
+          "userId": "c4a81e36-0d7f-4b25-96c8-e13f5a92d760",
+          "userName": "Alice Zhang",
+          "documentType": 1,
+          "password": "123456",
+          "gender": 1
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "PII",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/adminuserservice/users",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"documentNum\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"email\":\"alice.zhang@example.com\",\"userId\":\"c4a81e36-0d7f-4b25-96c8-e13f5a92d760\",\"userName\":\"Alice Zhang\",\"documentType\":1,\"password\":\"123456\",\"gender\":1}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "documentNum": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "email": "alice.zhang@example.com",
+          "userId": "c4a81e36-0d7f-4b25-96c8-e13f5a92d760",
+          "userName": "Alice Zhang",
+          "documentType": 1,
+          "password": "123456",
+          "gender": 1
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in denied_roles.",
+      "sensitivityLevel": "PII",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/adminuserservice/users",
+        "headersJson": "{}",
+        "bodyJson": "{\"documentNum\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"email\":\"alice.zhang@example.com\",\"userId\":\"c4a81e36-0d7f-4b25-96c8-e13f5a92d760\",\"userName\":\"Alice Zhang\",\"documentType\":1,\"password\":\"123456\",\"gender\":1}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {},
+        "body": {
+          "documentNum": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "email": "alice.zhang@example.com",
+          "userId": "c4a81e36-0d7f-4b25-96c8-e13f5a92d760",
+          "userName": "Alice Zhang",
+          "documentType": 1,
+          "password": "123456",
+          "gender": 1
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so a call without a token is denied.",
+      "sensitivityLevel": "PII",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/adminuserservice/users",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_INVALID}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"documentNum\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"email\":\"alice.zhang@example.com\",\"userId\":\"c4a81e36-0d7f-4b25-96c8-e13f5a92d760\",\"userName\":\"Alice Zhang\",\"documentType\":1,\"password\":\"123456\",\"gender\":1}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_INVALID}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "documentNum": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "email": "alice.zhang@example.com",
+          "userId": "c4a81e36-0d7f-4b25-96c8-e13f5a92d760",
+          "userName": "Alice Zhang",
+          "documentType": 1,
+          "password": "123456",
+          "gender": 1
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          403
+        ]
+      },
+      "rationale": "INVALID_TOKEN is always denied.",
+      "sensitivityLevel": "PII",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-29T10:06:33.529Z",
+  "llmModel": "llama3.1:8b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "users",
+    "isIdempotent": false,
+    "sensitivityType": "PII",
+    "handlesPii": false,
+    "promptComplexity": "CHAIN_OF_THOUGHT"
+  }
+}

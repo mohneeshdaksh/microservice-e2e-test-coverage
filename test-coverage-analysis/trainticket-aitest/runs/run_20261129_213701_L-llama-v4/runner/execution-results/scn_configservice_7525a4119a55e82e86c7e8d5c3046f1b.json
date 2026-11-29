@@ -1,0 +1,270 @@
+{
+  "scenarioId": "scn_configservice:7525a4119a55e82e86c7e8d5c3046f1b",
+  "serviceName": "ts-config-service",
+  "endpoint": "/api/v1/verifycode/generate",
+  "method": "GET",
+  "executedAt": "2026-11-29T21:37:52.969Z",
+  "baseUrl": "http://localhost:8888",
+  "totalTestCases": 4,
+  "passed": 4,
+  "failed": 0,
+  "testCaseResults": [
+    {
+      "role": "ROLE_ADMIN",
+      "passed": true,
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "actual": {
+        "statusCode": 200,
+        "headers": {
+          "date": "Sun, 29 Nov 2026 21:37:52 GMT",
+          "set-cookie": "JSESSIONID=0BC8D20AA4F92E74D9BB5CCBFD9AABDC; Path=/; HttpOnly",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": "����\u0000\u0010JFIF\u0000\u0001\u0002\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0000C\u0000\b\u0006\u0006\u0007\u0006\u0005\b\u0007\u0007\u0007\t\t\b\n\f\u0014\r\f\u000b\u000b\f\u0019\u0012\u0013\u000f\u0014\u001d\u001a\u001f\u001e\u001d\u001a\u001c\u001c $.' \",#\u001c\u001c(7),01444\u001f'9=82<.342��\u0000C\u0001\t\t\t\f\u000b\f\u0018\r\r\u00182!\u001c!22222222222222222222222222222222222222222222222222��\u0000\u0011\b\u0000\u0014\u0000<\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br�\t\n\u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz���������������������������������������������������������������������������\u0000\u001f\u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B����\t#3R�\u0015br�\n\u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000\f\u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000����.\u0015^�8A\\�B�$\u0011�3��޹k�\u0016_Y�{m�B\u0012�>-�8�YՁ\bT\u00169\u0004�y#�9���<\rk��v�5\u0005fnB\f�q�\u0018$�G�����Q�_\u0015ƨc� [Ą\u000f>\u0014-�\u0016��$\u0013�׃�CQ'b�SR�W����#��\r���V�1\r�6r@nA\u0018\u0018'�aү����\u001e����\u0017w�۝�I���\u000ey<w�=��?\u0012�ou�i���K-���Wm\u0010������\u0004��\u000f<`C�j�w��M\u001e�F��\u000b���a\u0013������$�\u000e0I\u0000�o\u0018���tB��R����t]f]H^Y�\u0002+}F���\u001f��I8\u0004\u001e�9��k(x�Q������b�i��*nYDk���POL\u0001�>�\u0011Kyi�.�jL��P��Te�d��r��$\u0002q�u�\rB�+\u000f\b����R���+����\u0004��Ny?x�֡���\u0012E��\u0005�^\u0017MM�F��y�3\u0019+�����>�-��{u��ܴ�\u001ehRGڼd�'\u0019���s\\��WG\u0004\u001b�d~��\u001f8K�?.#,x�\u0007cӱ�V4-063�H�\u0000�T\u001ej#��i\u001a������LȥA��=�\u0001Vm\"Y�kv,\u0001�6�p܅���E\u0015l�PE�\u0014�'\b���\u0019�\u0015z�\n�!���!�\u0019$�\u0003�\u0000��\u0014P����\"��eQ�P̽�\u0000�K\u0012������Nz\u0002\u000f�\u001d\b�Q��(�\u0005V���kt\u0001��F\u001b����R^&�\u0006\u0019��T�s��\u0014S\u0003��",
+        "responseTimeMs": 291.32472800000005,
+        "bodySizeBytes": 2142,
+        "contentType": null,
+        "contentEncoding": null,
+        "isEmpty": false,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": false,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": true,
+          "expectedStatus": 200,
+          "actualStatus": 200,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      },
+      "tokenUsed": "eyJhbGciOiJIUzI1NiJ9..."
+    },
+    {
+      "role": "ROLE_USER",
+      "passed": true,
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "actual": {
+        "statusCode": 200,
+        "headers": {
+          "date": "Sun, 29 Nov 2026 21:37:52 GMT",
+          "set-cookie": "JSESSIONID=1B334B57A639A326A95704B982D82F9E; Path=/; HttpOnly",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": "����\u0000\u0010JFIF\u0000\u0001\u0002\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0000C\u0000\b\u0006\u0006\u0007\u0006\u0005\b\u0007\u0007\u0007\t\t\b\n\f\u0014\r\f\u000b\u000b\f\u0019\u0012\u0013\u000f\u0014\u001d\u001a\u001f\u001e\u001d\u001a\u001c\u001c $.' \",#\u001c\u001c(7),01444\u001f'9=82<.342��\u0000C\u0001\t\t\t\f\u000b\f\u0018\r\r\u00182!\u001c!22222222222222222222222222222222222222222222222222��\u0000\u0011\b\u0000\u0014\u0000<\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br�\t\n\u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz���������������������������������������������������������������������������\u0000\u001f\u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B����\t#3R�\u0015br�\n\u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000\f\u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000�!y-�R��\u0011D�Sp%W��9$q�׷+�\u0016_kq�<�8.\"\"O&0U$��n\u0000�'�\u0004\u0012:dw&�\t�̌�\u0015������#'\r�\b��۞��.�!�\u000f\u0007i�Ų��Y�\u0012m;|�|�g���?��pF@�`ˊM\u001a2��Vm3I��\u001bu��Id�6rR�v�\u0004����\u00069�Gp\u0001���_�M�^�:ݭ���\b�\u0012�3ym\u0019\u0003 �|۾a�\f�x\u0018'��U���\u001a\u0017厈�2\u001b�\u0016K!��2���ϝ���+[\u001e\b��_\u0012�/��1�\u001a\u0014Y&do+�\u0007�a���䃁�s�ܗ��p�%��_������h�\rJ�O6s[[m ˻q�3���rOSږ]~�|3w�Ae\u0017�\u0015��Ʋ�\u001b2 c��\u001f.G�\u0003޳����\\�\"�D��\u001f���L+nN��q��lѯ�\f\u001e\f�m�jyV\u0012�j�#\u0018bF}y�G���h�����<I\u0007�\u001d޹c��/Qx��;����\u001a=���\u0004�ޘ<�n�&ԭ��\fqʑ�\u0001f�8\u0007\u0019����+��`д\fx����Q��a\u0017\u0010_I��h�\u0000\u0016H@�6\u001ca0I��m�^�$�j�\u0015�\n�\u0011�v5��P�\u0019\u0018 �Ɔ\\��8��uY\"8�#�_���d�㊩;26�ī\"�\u0007\u0018\u0019\u001b�\u001d�'��\u0014T�P��B�q�ʑ�Ӝ�z~\u001cU�(��beVI\u0001\f\u0019A�\u0001?Ί([��ı\u000bsr�I\u001ame*H\u0018=3���?_SL�C%�r2��Q��1\u0000a��|ǚ(�����+<%p�v\b�g\u0000�8\u0019��\u0011��\u0003��Q\u00173+1�F�3\u0016�\u001b\u0010\u0007�E\u00140G��",
+        "responseTimeMs": 11.432019999999966,
+        "bodySizeBytes": 2179,
+        "contentType": null,
+        "contentEncoding": null,
+        "isEmpty": false,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": false,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": true,
+          "expectedStatus": 200,
+          "actualStatus": 200,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      },
+      "tokenUsed": "eyJhbGciOiJIUzI1NiJ9..."
+    },
+    {
+      "role": "ANONYMOUS",
+      "passed": true,
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "actual": {
+        "statusCode": 200,
+        "headers": {
+          "date": "Sun, 29 Nov 2026 21:37:52 GMT",
+          "set-cookie": "JSESSIONID=17F60E53BF102633CD854917A30A1559; Path=/; HttpOnly",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": "����\u0000\u0010JFIF\u0000\u0001\u0002\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0000C\u0000\b\u0006\u0006\u0007\u0006\u0005\b\u0007\u0007\u0007\t\t\b\n\f\u0014\r\f\u000b\u000b\f\u0019\u0012\u0013\u000f\u0014\u001d\u001a\u001f\u001e\u001d\u001a\u001c\u001c $.' \",#\u001c\u001c(7),01444\u001f'9=82<.342��\u0000C\u0001\t\t\t\f\u000b\f\u0018\r\r\u00182!\u001c!22222222222222222222222222222222222222222222222222��\u0000\u0011\b\u0000\u0014\u0000<\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br�\t\n\u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz���������������������������������������������������������������������������\u0000\u001f\u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B����\t#3R�\u0015br�\n\u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000\f\u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000�\u000b�g62��X�\u0001�d�BA\u001b���\u0019<zzV\u0004z���Վ�\u0017Oy�>v\nI�\u0013��&�)�\u0006iFv��\fX�\u0007\u0019=��~���3x԰�9$�\u0000;��\u0000�L~u�D�:n�\u0018����qٝ\u0011Sh2��J\u0017x'�;\u0015\u000b׾}�?�z��u����h�g4��{d\u0012\u0015\r�\n\u000eF~S�~�k��\u001e\u0013�J�K1\u0007��~GO|*�|\u0006vx&Ȳ��́�\u001279�y\u001f�l�FN��+�oQ��e�CH�\u001b\\��܆Ti\u0001��\u0003����\u0000�&֧����sߴh���\\\b��\u0015�d\u000f|\u001e���u�]ǥ�y�í}�LӼЅ-�\u000e3��d\u0000I��\u0006��\u0017M��qw+\u001b��\\oI\u0006Y~V#�\u0003��z�qI+\u001as6ͽ\u001bR��I���bi��Ⴎ\u0000r��;�\u0007��5q5\u0006�mh��N9���5���\u0007úHވ�g\u000e\u001b\u001f�\u000fA��\u0000�j�g,���X\u000e\u000e09\u000fӊ��')_�.�3%�e\u0018�Y\u0001\u0000����~\u0014��R8\f���2Ol���\r��\b\u0018�a3�,��{�\u0014`�i��-�'� �+�w\f~?Z(��_ø���\nX�ܦX\f��z�?��<m}t���<S�\u0016���+�\u0016\u00032�A��\u001c1\u001eペ(���\u0014�����\u0014P�YE\u0014J��\u000bF�\t�P`\f�'��OsQ�F������H��QRES��",
+        "responseTimeMs": 8.661902999999938,
+        "bodySizeBytes": 2012,
+        "contentType": null,
+        "contentEncoding": null,
+        "isEmpty": false,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": false,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": true,
+          "expectedStatus": 200,
+          "actualStatus": 200,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      }
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "passed": true,
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          403
+        ]
+      },
+      "actual": {
+        "statusCode": 403,
+        "headers": {
+          "content-length": "0",
+          "date": "Sun, 29 Nov 2026 21:37:52 GMT",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": "",
+        "responseTimeMs": 26.035608000000025,
+        "bodySizeBytes": 0,
+        "contentType": null,
+        "contentEncoding": null,
+        "isEmpty": true,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": true,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": false,
+          "expectedStatus": 401,
+          "actualStatus": 403,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      },
+      "tokenUsed": "eyJhbGciOiJIUzI1NiJ9..."
+    }
+  ],
+  "summary": {
+    "overallPassed": true,
+    "failureReasons": [],
+    "executionTimeMs": 582
+  }
+}

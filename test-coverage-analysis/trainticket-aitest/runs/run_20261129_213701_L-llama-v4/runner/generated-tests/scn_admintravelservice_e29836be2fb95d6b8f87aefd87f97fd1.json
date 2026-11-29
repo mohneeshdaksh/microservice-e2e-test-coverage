@@ -1,0 +1,171 @@
+{
+  "scenarioId": "scn_admintravelservice:e29836be2fb95d6b8f87aefd87f97fd1",
+  "serviceName": "ts-admintravel-service",
+  "endpoint": "/api/v1/admintravelservice/admintravel",
+  "method": "PUT",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/admintravelservice/admintravel",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"trainTypeName\":\"1\",\"terminalStationName\":\"1\",\"tripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"startTime\":\"2026-12-01\",\"startStationName\":\"1\",\"endTime\":\"2026-12-01\",\"stationsName\":\"1\",\"loginId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"trainTypeName\":\"1\",\"terminalStationName\":\"1\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "trainTypeName": "1",
+          "terminalStationName": "1",
+          "tripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "startTime": "2026-12-01",
+          "startStationName": "1",
+          "endTime": "2026-12-01",
+          "stationsName": "1",
+          "loginId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": false,
+      "isInconsistencyRole": true,
+      "inconsistencyType": "OverPermissiveDownstream",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/admintravelservice/admintravel",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"trainTypeName\":\"1\",\"terminalStationName\":\"1\",\"tripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"startTime\":\"2026-12-01\",\"startStationName\":\"1\",\"endTime\":\"2026-12-01\",\"stationsName\":\"1\",\"loginId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"trainTypeName\":\"1\",\"terminalStationName\":\"1\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "trainTypeName": "1",
+          "terminalStationName": "1",
+          "tripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "startTime": "2026-12-01",
+          "startStationName": "1",
+          "endTime": "2026-12-01",
+          "stationsName": "1",
+          "loginId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in denied_roles.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/admintravelservice/admintravel",
+        "headersJson": "{}",
+        "bodyJson": "{\"trainTypeName\":\"1\",\"terminalStationName\":\"1\",\"tripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"startTime\":\"2026-12-01\",\"startStationName\":\"1\",\"endTime\":\"2026-12-01\",\"stationsName\":\"1\",\"loginId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"trainTypeName\":\"1\",\"terminalStationName\":\"1\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {},
+        "body": {
+          "trainTypeName": "1",
+          "terminalStationName": "1",
+          "tripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "startTime": "2026-12-01",
+          "startStationName": "1",
+          "endTime": "2026-12-01",
+          "stationsName": "1",
+          "loginId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so a call without a token is denied.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/admintravelservice/admintravel",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_INVALID}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"trainTypeName\":\"1\",\"terminalStationName\":\"1\",\"tripId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"startTime\":\"2026-12-01\",\"startStationName\":\"1\",\"endTime\":\"2026-12-01\",\"stationsName\":\"1\",\"loginId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"trainTypeName\":\"1\",\"terminalStationName\":\"1\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_INVALID}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "trainTypeName": "1",
+          "terminalStationName": "1",
+          "tripId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "startTime": "2026-12-01",
+          "startStationName": "1",
+          "endTime": "2026-12-01",
+          "stationsName": "1",
+          "loginId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          403
+        ]
+      },
+      "rationale": "INVALID_TOKEN is always denied.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-29T12:39:28.097Z",
+  "llmModel": "llama3.1:8b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "admintravel",
+    "isIdempotent": false,
+    "sensitivityType": "INTERNAL",
+    "handlesPii": false,
+    "promptComplexity": "CHAIN_OF_THOUGHT"
+  }
+}

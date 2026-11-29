@@ -1,0 +1,99 @@
+run folder: /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/trainticket-aitest/runs/run_20261129_214808_L2-llama-v4   (84 scenarios)
+jacoco reset: 21 of 21 services
+   1/84 scn_adminbasicservice_0fc9a1ed05bfa90591a551fdc82a9aa6                 3/4 passed
+   2/84 scn_adminbasicservice_19a4a4e3c2407d804bc8ab28a5ee1c61                 4/4 passed
+   3/84 scn_adminbasicservice_1b939974f415620f9f4aecc015cfa805                 4/4 passed
+   4/84 scn_adminorderservice_0db7f9b8ac5c01236b28e8885d518498                 4/4 passed
+   5/84 scn_adminorderservice_b09a709e404ce6f12680e578e105a29c                 4/4 passed
+   6/84 scn_adminorderservice_c6bb572f5f8bb26f7adf22265a86eb5f                 3/4 passed
+   7/84 scn_adminrouteservice_0ee09cf0a42239838c7eb4bfe9ab0235                 3/4 passed
+   8/84 scn_adminrouteservice_7c6245303609cca6fbcd329b487e2985                 3/4 passed
+   9/84 scn_adminrouteservice_ba2b6256582aee2bdc1b69172963eb84                 4/4 passed
+  10/84 scn_admintravelservice_4cb90ff87405f328aea4e853420f7306                4/4 passed
+  11/84 scn_admintravelservice_a0e43a047f7eb55051285800bf50c048                4/4 passed
+  12/84 scn_admintravelservice_a56b55bd5d8c8d5588afb3bff11280f9                4/4 passed
+  13/84 scn_admintravelservice_e29836be2fb95d6b8f87aefd87f97fd1                4/4 passed
+  14/84 scn_assuranceservice_2b50e524e7bd8bf8a1249495f0e4ad8d                  3/4 passed
+  15/84 scn_assuranceservice_7e127a512197a4f0be656016b1b4405b                  3/4 passed
+  16/84 scn_assuranceservice_816af916b1e220d9bca659ab4333401f                  3/4 passed
+  17/84 scn_basicservice_496b2d144250ce9460f145d7215a0ca6                      4/4 passed
+  18/84 scn_basicservice_eba39be39ae0b72de6f81e9fc1f13870                      1/4 passed
+  19/84 scn_basicservice_f29a4412da8d99120de59403ac16a49a                      1/4 passed
+  20/84 scn_cancelservice_89df82a21f9df83bd5054de5cb4ce69b                     4/4 passed
+  21/84 scn_cancelservice_acb30fc5d68aeb9ac751c7b369486bb8                     4/4 passed
+  22/84 scn_configservice_49a892344917c5b779b3613e26fef310                     3/4 passed
+  23/84 scn_configservice_7525a4119a55e82e86c7e8d5c3046f1b                     4/4 passed
+  24/84 scn_configservice_d45a7dd8a760cff9f6ebb87b0f52e32f                     4/4 passed
+  25/84 scn_configservice_dd46a76b4b5499909f47d99cee3d2cb7                     4/4 passed
+  26/84 scn_consignpriceservice_508b3c94d822c59f7a4ec967b5e4c3fb               4/4 passed
+  27/84 scn_consignservice_5e668e41aae85ef99c6d7f8ebfd2439c                    4/4 passed
+  28/84 scn_contactservice_11d5bb119f9764a380b38cc25ed43d62                    4/4 passed
+  29/84 scn_contactservice_26d9e457e06a96301a04eda21bc2e706                    4/4 passed
+  30/84 scn_executeservice_22fda9bf8f1d9bd7dfe31d9d66b1138a                    3/4 passed
+  31/84 scn_fooddeliveryservice_130cb7e037b8269b69d42fb8ffb35483               1/4 passed
+  32/84 scn_fooddeliveryservice_23774a5185e0c43feb81f80022df30f6               4/4 passed
+  33/84 scn_fooddeliveryservice_3dffe5241eea43e95b3a684628d2b4b2               4/4 passed
+  34/84 scn_fooddeliveryservice_6174c2a8abe4131daee4499e1e5a5a41               4/4 passed
+  35/84 scn_fooddeliveryservice_6ba7f7ecd63faec81ade398658245dd2               4/4 passed
+  36/84 scn_fooddeliveryservice_6e471c0c6a7ca96fc9dbc918465b6b12               4/4 passed
+  37/84 scn_fooddeliveryservice_a577a5be789cea4b2b1e86b9db59dfa3               4/4 passed
+  38/84 scn_foodservice_2838f982290136cdb2ccd117ffe73675                       4/4 passed
+  39/84 scn_foodservice_594f945d0e8f53146ba0113ae47affb7                       3/4 passed
+  40/84 scn_foodservice_adb2c1f00f0d3882d0ae4fd07107d68c                       1/4 passed
+  41/84 scn_orderotherservice_107ba6529ce756166c6af38fbc9f6af7                 4/4 passed
+  42/84 scn_orderotherservice_3f5d4dccf15527eb8583035666a83723                 4/4 passed
+  43/84 scn_orderotherservice_57342a140331917e8e1e76cf7ac0cc4d                 4/4 passed
+  44/84 scn_orderotherservice_713bb454d6419f20ffcfd2707acd4c73                 4/4 passed
+  45/84 scn_orderotherservice_9995eb9806fc9fa9b74b483129ce3dd8                 4/4 passed
+  46/84 scn_orderotherservice_bf4c5f596ad16c45dff3e80f1ab4b4de                 4/4 passed
+  47/84 scn_orderotherservice_c952885a5a27c76ff1dde89a11aa2e98                 4/4 passed
+  48/84 scn_orderservice_85c2a7d9ca1927d5b9252453c793c21d                      4/4 passed
+  49/84 scn_orderservice_ee5ee1f3fa5045f541893e17a01de8ca                      4/4 passed
+  50/84 scn_paymentservice_242cdd64f4e4932ee64266d9d025f24b                    4/4 passed
+  51/84 scn_paymentservice_41e6197221955b36a1422067432f4c64                    4/4 passed
+  52/84 scn_paymentservice_9bc56771957de779a5256dfb421ee53b                    4/4 passed
+  53/84 scn_paymentservice_ac5cb0f8136cc98a5e4552479cf1bb89                    4/4 passed
+  54/84 scn_priceservice_079d08c499ff0277efaa2187e4174956                      4/4 passed
+  55/84 scn_priceservice_1334179301a184e88690ca90e01bf64f                      4/4 passed
+  56/84 scn_priceservice_1ad7696238ac8dc3124d15bedc237584                      1/4 passed
+  57/84 scn_priceservice_24be12948c090ecc1080f1f633f9933b                      4/4 passed
+  58/84 scn_priceservice_264fd384bea6a2453e0ca294b02baf0b                      4/4 passed
+  59/84 scn_priceservice_4424fe7f7f43e9e6d244d831cabc2464                      4/4 passed
+  60/84 scn_priceservice_53965052aefa84d4938d6afd503699d7                      4/4 passed
+  61/84 scn_rebookservice_35cc179b1907c41db30161886a02d155                     4/4 passed
+  62/84 scn_rebookservice_8e3ad72b0d525bba5e155a4f64fbb737                     4/4 passed
+  63/84 scn_seatservice_57a440f3a64a6603f5975a4f231005c1                       1/4 passed
+  64/84 scn_seatservice_78f9e8eff8ce9567f58518771fd27d13                       4/4 passed
+  65/84 scn_seatservice_99f639d13471c7f245435434f244da89                       4/4 passed
+  66/84 scn_securityservice_d62f8e2d0feedf74abd2c3c05ef161ac                   4/4 passed
+  67/84 scn_stationservice_b0505d93f2695f84ff377484a120970d                    3/4 passed
+  68/84 scn_trainservice_3f208f00e4b1417fc0632fecfcdddc9f                      3/4 passed
+  69/84 scn_trainservice_40569c01bb757dd55cef5dc29d352fa7                      4/4 passed
+  70/84 scn_trainservice_4cc411372ec983e237cb71e9c96fd339                      4/4 passed
+  71/84 scn_travel2service_0c49ae1ac5f0ef64fb27a0532d4b176a                    4/4 passed
+  72/84 scn_travel2service_8070ab2b9ef6c4f95fcad847611b268d                    4/4 passed
+  73/84 scn_travel2service_d06d46b218537ccbdd0c12c4653efc4a                    3/4 passed
+  74/84 scn_travelservice_650375bd4b6277d2c4c8668cf64e9f29                     4/4 passed
+  75/84 scn_adminuserservice_b026eeb4aeb40dc2e14fa44f2ffbc0fd                  4/4 passed
+  76/84 scn_userservice_b5b360e33456c8c7ade95e8778d58bce                       3/4 passed
+  77/84 scn_userservice_cea3ff6ec843feef38735f08d6e96c16                       4/4 passed
+  78/84 scn_userservice_074f074715ee35ebe44f614ffea48cb1                       4/4 passed
+  79/84 scn_userservice_88dc3f08364a728b27a06a6b3907812e                       4/4 passed
+  80/84 scn_userservice_a7b24ef469dab9ae23542bfb6676f1ff                       4/4 passed
+  81/84 scn_adminuserservice_11afe2f7dd6136a9232c68a238f3f2c1                  4/4 passed
+  82/84 scn_userservice_d16c0518068b89236814c775e84cfa8f                       3/4 passed
+  83/84 scn_userservice_ecf0e6c69b9d7da50a5f21848e279eba                       4/4 passed
+  84/84 scn_adminuserservice_85d4eae6a44d78df33005e57748e6a99                  4/4 passed
+jacoco dump: 21 of 21 services
+jacoco report: 21 of 21 services; class mismatch warnings: 0
+traces asked: 336, found: 336, missing: 0, grew on second look: 0
+executed project methods: 300
+reconnecting calls across services:
+   reconnected                          288
+   reconnected (smallest of several)    10
+== totals
+scenarios without a result summary: 0
+cases passed (runner's own check): 303 of 336
+labelled requests sent: 336
+'Failed to get token' warnings: 0
+run folder: /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/trainticket-aitest/runs/run_20261129_214808_L2-llama-v4

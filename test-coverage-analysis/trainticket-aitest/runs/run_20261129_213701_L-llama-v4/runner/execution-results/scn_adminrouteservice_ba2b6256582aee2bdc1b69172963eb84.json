@@ -1,0 +1,427 @@
+{
+  "scenarioId": "scn_adminrouteservice:ba2b6256582aee2bdc1b69172963eb84",
+  "serviceName": "ts-adminroute-service",
+  "endpoint": "/api/v1/adminrouteservice/adminroute",
+  "method": "GET",
+  "executedAt": "2026-11-29T21:37:23.468Z",
+  "baseUrl": "http://localhost:8888",
+  "totalTestCases": 4,
+  "passed": 4,
+  "failed": 0,
+  "testCaseResults": [
+    {
+      "role": "ROLE_ADMIN",
+      "passed": true,
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "actual": {
+        "statusCode": 200,
+        "headers": {
+          "content-type": "application/json",
+          "date": "Sun, 29 Nov 2026 21:37:23 GMT",
+          "transfer-encoding": "chunked",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": {
+          "status": 1,
+          "msg": "Success",
+          "data": [
+            {
+              "id": "084837bb-53c8-4438-87c8-0321a4d09917",
+              "stations": [
+                "suzhou",
+                "shanghai"
+              ],
+              "distances": [
+                0,
+                50
+              ],
+              "startStation": "suzhou",
+              "endStation": "shanghai"
+            },
+            {
+              "id": "0b23bd3e-876a-4af3-b920-c50a90c90b04",
+              "stations": [
+                "shanghai",
+                "nanjing",
+                "shijiazhuang",
+                "taiyuan"
+              ],
+              "distances": [
+                0,
+                350,
+                1000,
+                1300
+              ],
+              "startStation": "shanghai",
+              "endStation": "taiyuan"
+            },
+            {
+              "id": "1367db1f-461e-4ab7-87ad-2bcc05fd9cb7",
+              "stations": [
+                "shanghaihongqiao",
+                "jiaxingnan",
+                "hangzhou"
+              ],
+              "distances": [
+                0,
+                150,
+                300
+              ],
+              "startStation": "shanghaihongqiao",
+              "endStation": "hangzhou"
+            },
+            {
+              "id": "20eb7122-3a11-423f-b10a-be0dc5bce7db",
+              "stations": [
+                "shanghai",
+                "taiyuan"
+              ],
+              "distances": [
+                0,
+                1300
+              ],
+              "startStation": "shanghai",
+              "endStation": "taiyuan"
+            },
+            {
+              "id": "92708982-77af-4318-be25-57ccb0ff69ad",
+              "stations": [
+                "nanjing",
+                "zhenjiang",
+                "wuxi",
+                "suzhou",
+                "shanghai"
+              ],
+              "distances": [
+                0,
+                100,
+                150,
+                200,
+                250
+              ],
+              "startStation": "nanjing",
+              "endStation": "shanghai"
+            },
+            {
+              "id": "9fc9c261-3263-4bfa-82f8-bb44e06b2f52",
+              "stations": [
+                "nanjing",
+                "xuzhou",
+                "jinan",
+                "beijing"
+              ],
+              "distances": [
+                0,
+                500,
+                700,
+                1200
+              ],
+              "startStation": "nanjing",
+              "endStation": "beijing"
+            },
+            {
+              "id": "a3f256c1-0e43-4f7d-9c21-121bf258101f",
+              "stations": [
+                "nanjing",
+                "suzhou",
+                "shanghai"
+              ],
+              "distances": [
+                0,
+                200,
+                250
+              ],
+              "startStation": "nanjing",
+              "endStation": "shanghai"
+            },
+            {
+              "id": "aefcef3f-3f42-46e8-afd7-6cb2a928bd3d",
+              "stations": [
+                "nanjing",
+                "shanghai"
+              ],
+              "distances": [
+                0,
+                250
+              ],
+              "startStation": "nanjing",
+              "endStation": "shanghai"
+            },
+            {
+              "id": "d693a2c5-ef87-4a3c-bef8-600b43f62c68",
+              "stations": [
+                "taiyuan",
+                "shijiazhuang",
+                "nanjing",
+                "shanghai"
+              ],
+              "distances": [
+                0,
+                300,
+                950,
+                1300
+              ],
+              "startStation": "taiyuan",
+              "endStation": "shanghai"
+            },
+            {
+              "id": "f3d4d4ef-693b-4456-8eed-59c0d717dd08",
+              "stations": [
+                "shanghai",
+                "suzhou"
+              ],
+              "distances": [
+                0,
+                50
+              ],
+              "startStation": "shanghai",
+              "endStation": "suzhou"
+            }
+          ]
+        },
+        "responseTimeMs": 85.07162100000005,
+        "bodySizeBytes": 1703,
+        "contentType": "application/json",
+        "contentEncoding": null,
+        "isEmpty": false,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": false,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": true,
+          "expectedStatus": 200,
+          "actualStatus": 200,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      },
+      "tokenUsed": "eyJhbGciOiJIUzI1NiJ9..."
+    },
+    {
+      "role": "ROLE_USER",
+      "passed": true,
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "actual": {
+        "statusCode": 403,
+        "headers": {
+          "content-length": "0",
+          "date": "Sun, 29 Nov 2026 21:37:23 GMT",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": "",
+        "responseTimeMs": 10.338139999999953,
+        "bodySizeBytes": 0,
+        "contentType": null,
+        "contentEncoding": null,
+        "isEmpty": true,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": true,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": true,
+          "expectedStatus": 403,
+          "actualStatus": 403,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      },
+      "tokenUsed": "eyJhbGciOiJIUzI1NiJ9..."
+    },
+    {
+      "role": "ANONYMOUS",
+      "passed": true,
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "actual": {
+        "statusCode": 403,
+        "headers": {
+          "content-length": "0",
+          "date": "Sun, 29 Nov 2026 21:37:23 GMT",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": "",
+        "responseTimeMs": 9.920079999999984,
+        "bodySizeBytes": 0,
+        "contentType": null,
+        "contentEncoding": null,
+        "isEmpty": true,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": true,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": true,
+          "expectedStatus": 403,
+          "actualStatus": 403,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      }
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "passed": true,
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          403
+        ]
+      },
+      "actual": {
+        "statusCode": 403,
+        "headers": {
+          "content-length": "0",
+          "date": "Sun, 29 Nov 2026 21:37:23 GMT",
+          "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "0"
+        },
+        "body": "",
+        "responseTimeMs": 11.591931000000045,
+        "bodySizeBytes": 0,
+        "contentType": null,
+        "contentEncoding": null,
+        "isEmpty": true,
+        "corsHeaders": {
+          "allowOrigin": null,
+          "allowMethods": null,
+          "allowHeaders": null
+        },
+        "rateLimitHeaders": {
+          "limit": null,
+          "remaining": null,
+          "reset": null
+        },
+        "cacheHeaders": {
+          "etag": null,
+          "cacheControl": null,
+          "lastModified": null
+        },
+        "errorDetails": {
+          "isTimeout": false,
+          "isConnectionError": false,
+          "isServerError": false,
+          "isAuthError": false,
+          "isAuthzError": true,
+          "isNotFound": false,
+          "isValidationError": false,
+          "errorMessage": null,
+          "errorCode": null
+        },
+        "validation": {
+          "statusMatch": false,
+          "expectedStatus": 401,
+          "actualStatus": 403,
+          "statusInRange": true,
+          "bodyContainsMatch": true,
+          "bodyNotContainsMatch": true
+        }
+      },
+      "tokenUsed": "eyJhbGciOiJIUzI1NiJ9..."
+    }
+  ],
+  "summary": {
+    "overallPassed": true,
+    "failureReasons": [],
+    "executionTimeMs": 360
+  }
+}

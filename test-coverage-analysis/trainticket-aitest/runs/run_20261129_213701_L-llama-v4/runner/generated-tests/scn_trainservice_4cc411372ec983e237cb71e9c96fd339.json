@@ -1,0 +1,159 @@
+{
+  "scenarioId": "scn_trainservice:4cc411372ec983e237cb71e9c96fd339",
+  "serviceName": "ts-train-service",
+  "endpoint": "/api/v1/trainservice/trains",
+  "method": "POST",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/trainservice/trains",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"averageSpeed\":1,\"name\":\"City Maps\",\"confortClass\":1,\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"economyClass\":1}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "averageSpeed": 1,
+          "name": "City Maps",
+          "confortClass": 1,
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "economyClass": 1
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/trainservice/trains",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"averageSpeed\":1,\"name\":\"City Maps\",\"confortClass\":1,\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"economyClass\":1}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "averageSpeed": 1,
+          "name": "City Maps",
+          "confortClass": 1,
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "economyClass": 1
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in denied_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/trainservice/trains",
+        "headersJson": "{}",
+        "bodyJson": "{\"averageSpeed\":1,\"name\":\"City Maps\",\"confortClass\":1,\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"economyClass\":1}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {},
+        "body": {
+          "averageSpeed": 1,
+          "name": "City Maps",
+          "confortClass": 1,
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "economyClass": 1
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so a call without a token is denied.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/trainservice/trains",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_INVALID}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"averageSpeed\":1,\"name\":\"City Maps\",\"confortClass\":1,\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"economyClass\":1}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_INVALID}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "averageSpeed": 1,
+          "name": "City Maps",
+          "confortClass": 1,
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "economyClass": 1
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          403
+        ]
+      },
+      "rationale": "INVALID_TOKEN is always denied.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-29T08:46:37.142Z",
+  "llmModel": "llama3.1:8b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "trains",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "SIMPLE"
+  }
+}
