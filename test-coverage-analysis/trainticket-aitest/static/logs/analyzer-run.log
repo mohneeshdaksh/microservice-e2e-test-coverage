@@ -104,6 +104,7 @@ com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignR
 com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.entity.Consign.getWeight
 com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.entity.Consign.isWithin
+com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.consign.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.security.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.security.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.util.Response.getData
 com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.entity.ConsignRecord.setPrice
@@ -544,6 +545,7 @@ com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignR
 com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.consign.entity.ConsignRecord.setWeight
 com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.consign.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.consign.entity.Consign.isWithin
+com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.consign.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.consign.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.security.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.security.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.consign.util.Response.getData
 com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.consign.entity.ConsignRecord.setPrice
@@ -940,6 +942,8 @@ com.cloudhubs.trainticket.user.entity.RebookInfo.equals:com.cloudhubs.trainticke
 com.cloudhubs.trainticket.user.entity.RebookInfo.equals:com.cloudhubs.trainticket.user.entity.RebookInfo.getTripId
 com.cloudhubs.trainticket.user.entity.RebookInfo.equals:com.cloudhubs.trainticket.user.entity.RebookInfo.getDate
 com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.user.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.config.controller.UserController.getAllUser:com.cloudhubs.trainticket.config.service.UserService.getAllUsers
+com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.route.controller.UserController.getAllUser:com.cloudhubs.trainticket.route.service.UserService.getAllUsers
 com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.user.controller.UserController.getAllUser:com.cloudhubs.trainticket.user.service.UserService.getAllUsers
 com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.user.util.Response.getStatus
 com.cloudhubs.trainticket.user.entity.RoutePlanResultUnit.equals:com.cloudhubs.trainticket.user.entity.RoutePlanResultUnit.canEqual
@@ -1398,6 +1402,10 @@ com.cloudhubs.trainticket.user.entity.TrainType.equals:com.cloudhubs.trainticket
 com.cloudhubs.trainticket.user.entity.TrainType.equals:com.cloudhubs.trainticket.user.entity.TrainType.getId
 com.cloudhubs.trainticket.user.entity.TrainType.equals:com.cloudhubs.trainticket.user.entity.TrainType.getName
 com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.user.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.config.controller.UserController.updateUser:com.cloudhubs.trainticket.config.dto.UserDto.getUserId
+com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.config.controller.UserController.updateUser:com.cloudhubs.trainticket.config.service.UserService.updateUser
+com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.route.controller.UserController.updateUser:com.cloudhubs.trainticket.route.dto.UserDto.getUserId
+com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.route.controller.UserController.updateUser:com.cloudhubs.trainticket.route.service.UserService.updateUser
 com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.user.controller.UserController.updateUser:com.cloudhubs.trainticket.user.dto.UserDto.getUserId
 com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.user.controller.UserController.updateUser:com.cloudhubs.trainticket.user.service.UserService.updateUser
 com.cloudhubs.trainticket.user.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.user.dto.UserDto.getUserName
@@ -1754,6 +1762,8 @@ com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.cancelOrder:com.cl
 com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.drawbackMoney:com.cloudhubs.trainticket.user.util.Response.getStatus
 com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.getAccount:com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.getAuthorizationHeadersFrom
 com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.getAccount:com.cloudhubs.trainticket.user.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.getAccount:com.cloudhubs.trainticket.config.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.config.service.UserService.findByUserId
+com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.getAccount:com.cloudhubs.trainticket.route.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.route.service.UserService.findByUserId
 com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.getAccount:com.cloudhubs.trainticket.user.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.user.service.UserService.findByUserId
 com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.user.entity.SeatClass.getNameByCode:com.cloudhubs.trainticket.user.entity.SeatClass.values
 com.cloudhubs.trainticket.user.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.user.entity.SeatClass.getNameByCode:com.cloudhubs.trainticket.user.entity.SeatClass.getCode
@@ -2328,6 +2338,8 @@ com.cloudhubs.trainticket.cancel.entity.Consign.equals:com.cloudhubs.trainticket
 com.cloudhubs.trainticket.cancel.entity.Consign.equals:com.cloudhubs.trainticket.cancel.entity.Consign.getConsignee
 com.cloudhubs.trainticket.cancel.entity.Consign.equals:com.cloudhubs.trainticket.cancel.entity.Consign.getPhone
 com.cloudhubs.trainticket.cancel.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.cancel.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.cancel.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.config.controller.UserController.getAllUser:com.cloudhubs.trainticket.config.service.UserService.getAllUsers
+com.cloudhubs.trainticket.cancel.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.route.controller.UserController.getAllUser:com.cloudhubs.trainticket.route.service.UserService.getAllUsers
 com.cloudhubs.trainticket.cancel.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.user.controller.UserController.getAllUser:com.cloudhubs.trainticket.user.service.UserService.getAllUsers
 com.cloudhubs.trainticket.cancel.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.cancel.util.Response.getStatus
 com.cloudhubs.trainticket.cancel.entity.ConsignRecord.hashCode:com.cloudhubs.trainticket.cancel.entity.ConsignRecord.getWeight
@@ -2566,6 +2578,7 @@ com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.cancelOrder:com.
 com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.cancel.entity.NotifyInfo.setStartTime
 com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.cancel.util.Response.getMsg
 com.cloudhubs.trainticket.cancel.service.impl.OrderOtherServiceImpl.queryForStationId:com.cloudhubs.trainticket.cancel.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.cancel.service.impl.OrderOtherServiceImpl.queryForStationId:com.cloudhubs.trainticket.contacts.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryByIdBatch
 com.cloudhubs.trainticket.cancel.service.impl.OrderOtherServiceImpl.queryForStationId:com.cloudhubs.trainticket.station.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.station.service.StationService.queryByIdBatch
 com.cloudhubs.trainticket.cancel.service.impl.OrderOtherServiceImpl.queryForStationId:com.cloudhubs.trainticket.cancel.util.Response.getData
 com.cloudhubs.trainticket.cancel.entity.TrainType.hashCode:com.cloudhubs.trainticket.cancel.entity.TrainType.getEconomyClass
@@ -2679,6 +2692,7 @@ com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRe
 com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.cancel.entity.Consign.getWeight
 com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.cancel.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.cancel.entity.Consign.isWithin
+com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.consign.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.security.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.security.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.cancel.util.Response.getData
 com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.cancel.entity.ConsignRecord.setPrice
@@ -2920,6 +2934,10 @@ com.cloudhubs.trainticket.cancel.entity.SoldTicket.hashCode:com.cloudhubs.traint
 com.cloudhubs.trainticket.cancel.entity.SoldTicket.hashCode:com.cloudhubs.trainticket.cancel.entity.SoldTicket.getTravelDate
 com.cloudhubs.trainticket.cancel.entity.SoldTicket.hashCode:com.cloudhubs.trainticket.cancel.entity.SoldTicket.getTrainNumber
 com.cloudhubs.trainticket.cancel.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.cancel.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.cancel.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.config.controller.UserController.updateUser:com.cloudhubs.trainticket.config.dto.UserDto.getUserId
+com.cloudhubs.trainticket.cancel.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.config.controller.UserController.updateUser:com.cloudhubs.trainticket.config.service.UserService.updateUser
+com.cloudhubs.trainticket.cancel.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.route.controller.UserController.updateUser:com.cloudhubs.trainticket.route.dto.UserDto.getUserId
+com.cloudhubs.trainticket.cancel.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.route.controller.UserController.updateUser:com.cloudhubs.trainticket.route.service.UserService.updateUser
 com.cloudhubs.trainticket.cancel.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.user.controller.UserController.updateUser:com.cloudhubs.trainticket.user.dto.UserDto.getUserId
 com.cloudhubs.trainticket.cancel.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.user.controller.UserController.updateUser:com.cloudhubs.trainticket.user.service.UserService.updateUser
 com.cloudhubs.trainticket.cancel.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.cancel.dto.UserDto.getUserName
@@ -3462,6 +3480,7 @@ com.cloudhubs.trainticket.cancel.service.impl.ConfigServiceImpl.update:com.cloud
 com.cloudhubs.trainticket.cancel.service.impl.ConfigServiceImpl.update:com.cloudhubs.trainticket.cancel.entity.Config.getDescription
 com.cloudhubs.trainticket.cancel.service.impl.ConfigServiceImpl.update:com.cloudhubs.trainticket.cancel.repository.ConfigRepository.save
 com.cloudhubs.trainticket.cancel.service.impl.OrderServiceImpl.queryForStationId:com.cloudhubs.trainticket.cancel.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.cancel.service.impl.OrderServiceImpl.queryForStationId:com.cloudhubs.trainticket.contacts.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryByIdBatch
 com.cloudhubs.trainticket.cancel.service.impl.OrderServiceImpl.queryForStationId:com.cloudhubs.trainticket.station.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.station.service.StationService.queryByIdBatch
 com.cloudhubs.trainticket.cancel.service.impl.OrderServiceImpl.queryForStationId:com.cloudhubs.trainticket.cancel.util.Response.getData
 com.cloudhubs.trainticket.cancel.service.impl.OrderOtherServiceImpl.deleteOrder:com.cloudhubs.trainticket.cancel.repository.OrderOtherRepository.findById
@@ -3700,6 +3719,8 @@ com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.cancelOrder:com.
 com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.drawbackMoney:com.cloudhubs.trainticket.cancel.util.Response.getStatus
 com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.getAccount:com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.getAuthorizationHeadersFrom
 com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.getAccount:com.cloudhubs.trainticket.cancel.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.getAccount:com.cloudhubs.trainticket.config.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.config.service.UserService.findByUserId
+com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.getAccount:com.cloudhubs.trainticket.route.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.route.service.UserService.findByUserId
 com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.getAccount:com.cloudhubs.trainticket.user.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.user.service.UserService.findByUserId
 com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.cancel.entity.SeatClass.getNameByCode:com.cloudhubs.trainticket.cancel.entity.SeatClass.values
 com.cloudhubs.trainticket.cancel.service.impl.CancelServiceImpl.cancelOrder:com.cloudhubs.trainticket.cancel.entity.SeatClass.getNameByCode:com.cloudhubs.trainticket.cancel.entity.SeatClass.getCode
@@ -3737,6 +3758,7 @@ com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRe
 com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.cancel.entity.ConsignRecord.setWeight
 com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.cancel.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.cancel.entity.Consign.isWithin
+com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.consign.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.consign.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.security.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.security.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.cancel.util.Response.getData
 com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.cancel.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.cancel.entity.ConsignRecord.setPrice
@@ -4031,6 +4053,7 @@ com.cloudhubs.trainticket.cancel.service.impl.SecurityServiceImpl.check:com.clou
 com.cloudhubs.trainticket.cancel.service.impl.AssuranceServiceImpl.create:com.cloudhubs.trainticket.cancel.entity.AssuranceType.getTypeByIndex:com.cloudhubs.trainticket.cancel.entity.AssuranceType.values
 com.cloudhubs.trainticket.cancel.service.impl.AssuranceServiceImpl.create:com.cloudhubs.trainticket.cancel.entity.AssuranceType.getTypeByIndex:com.cloudhubs.trainticket.cancel.entity.AssuranceType.getIndex
 com.cloudhubs.trainticket.cancel.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.cancel.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.cancel.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.cancel.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.cancel.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.contacts.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.cancel.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.cancel.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.station.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.station.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.cancel.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.cancel.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.cancel.util.Response.getStatus
 com.cloudhubs.trainticket.cancel.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.cancel.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.cancel.util.Response.getData
@@ -4921,6 +4944,7 @@ com.cloudhubs.trainticket.order.entity.TripAllDetailInfo.toString:com.cloudhubs.
 com.cloudhubs.trainticket.order.entity.TripAllDetailInfo.toString:com.cloudhubs.trainticket.order.entity.TripAllDetailInfo.getTo:com.cloudhubs.trainticket.order.util.StringUtils.String2Lower
 com.cloudhubs.trainticket.order.controller.AdminOrderController.addOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.addOrder:com.cloudhubs.trainticket.order.entity.Order.getTrainNumber
 com.cloudhubs.trainticket.order.controller.AdminOrderController.addOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.addOrder:com.cloudhubs.trainticket.order.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.order.controller.AdminOrderController.addOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.addOrder:com.cloudhubs.trainticket.preserve.controller.OrderController.addcreateNewOrder:com.cloudhubs.trainticket.preserve.service.OrderService.addNewOrder
 com.cloudhubs.trainticket.order.controller.AdminOrderController.addOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.addOrder:com.cloudhubs.trainticket.travel.controller.OrderController.addcreateNewOrder:com.cloudhubs.trainticket.travel.service.OrderService.addNewOrder
 com.cloudhubs.trainticket.order.controller.AdminOrderController.addOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.addOrder:com.cloudhubs.trainticket.order.entity.Order.toString:com.cloudhubs.trainticket.order.entity.Order.getId
 com.cloudhubs.trainticket.order.controller.AdminOrderController.addOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.addOrder:com.cloudhubs.trainticket.order.entity.Order.toString:com.cloudhubs.trainticket.order.entity.Order.getBoughtDate
@@ -5005,6 +5029,8 @@ com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.preserve:com.cl
 com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.preserve:com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.createConsign:com.cloudhubs.trainticket.order.util.HeadersUtils.prepareForSent
 com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.preserve:com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.createConsign:com.cloudhubs.trainticket.order.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.preserve:com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.getAccount:com.cloudhubs.trainticket.order.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.preserve:com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.getAccount:com.cloudhubs.trainticket.config.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.config.service.UserService.findByUserId
+com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.preserve:com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.getAccount:com.cloudhubs.trainticket.route.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.route.service.UserService.findByUserId
 com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.preserve:com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.getAccount:com.cloudhubs.trainticket.user.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.user.service.UserService.findByUserId
 com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.preserve:com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.getAccount:com.cloudhubs.trainticket.order.util.Response.getData
 com.cloudhubs.trainticket.order.service.impl.PreserveServiceImpl.preserve:com.cloudhubs.trainticket.order.entity.SeatClass.getNameByCode:com.cloudhubs.trainticket.order.entity.SeatClass.values
@@ -5042,6 +5068,8 @@ com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.preserve:c
 com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.createConsign:com.cloudhubs.trainticket.order.util.HeadersUtils.prepareForSent
 com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.createConsign:com.cloudhubs.trainticket.order.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.getAccount:com.cloudhubs.trainticket.order.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.getAccount:com.cloudhubs.trainticket.config.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.config.service.UserService.findByUserId
+com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.getAccount:com.cloudhubs.trainticket.route.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.route.service.UserService.findByUserId
 com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.getAccount:com.cloudhubs.trainticket.user.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.user.service.UserService.findByUserId
 com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.getAccount:com.cloudhubs.trainticket.order.util.Response.getData
 com.cloudhubs.trainticket.order.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.order.entity.SeatClass.getNameByCode:com.cloudhubs.trainticket.order.entity.SeatClass.values
@@ -5074,6 +5102,7 @@ com.cloudhubs.trainticket.order.service.impl.TravelPlanServiceImpl.getMinStation
 com.cloudhubs.trainticket.order.service.impl.TravelPlanServiceImpl.getMinStation:com.cloudhubs.trainticket.order.service.impl.TravelPlanServiceImpl.getRestTicketNumber:com.cloudhubs.trainticket.order.entity.Seat.toString:com.cloudhubs.trainticket.order.entity.Seat.getTotalNum
 com.cloudhubs.trainticket.order.service.impl.TravelPlanServiceImpl.getMinStation:com.cloudhubs.trainticket.order.service.impl.TravelPlanServiceImpl.getRestTicketNumber:com.cloudhubs.trainticket.order.entity.Seat.toString:com.cloudhubs.trainticket.order.entity.Seat.getStations
 com.cloudhubs.trainticket.order.controller.AdminOrderController.deleteOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.deleteOrder:com.cloudhubs.trainticket.order.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.order.controller.AdminOrderController.deleteOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.deleteOrder:com.cloudhubs.trainticket.preserve.controller.OrderController.deleteOrder:com.cloudhubs.trainticket.preserve.service.OrderService.deleteOrder
 com.cloudhubs.trainticket.order.controller.AdminOrderController.deleteOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.deleteOrder:com.cloudhubs.trainticket.travel.controller.OrderController.deleteOrder:com.cloudhubs.trainticket.travel.service.OrderService.deleteOrder
 com.cloudhubs.trainticket.order.entity.TripId.toString:com.cloudhubs.trainticket.order.entity.Type.getName:com.cloudhubs.trainticket.order.entity.Type.values
 com.cloudhubs.trainticket.order.entity.TripId.toString:com.cloudhubs.trainticket.order.entity.Type.getName:com.cloudhubs.trainticket.order.entity.Type.getIndex
@@ -5092,6 +5121,7 @@ com.cloudhubs.trainticket.order.util.JsonUtils.object2Map:com.cloudhubs.traintic
 com.cloudhubs.trainticket.order.entity.OrderTicketsInfo.hashCode:com.cloudhubs.trainticket.order.entity.OrderTicketsInfo.getFrom:com.cloudhubs.trainticket.order.util.StringUtils.String2Lower
 com.cloudhubs.trainticket.order.entity.OrderTicketsInfo.hashCode:com.cloudhubs.trainticket.order.entity.OrderTicketsInfo.getTo:com.cloudhubs.trainticket.order.util.StringUtils.String2Lower
 com.cloudhubs.trainticket.order.controller.AdminOrderController.getAllOrders:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.getAllOrders:com.cloudhubs.trainticket.order.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.order.controller.AdminOrderController.getAllOrders:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.getAllOrders:com.cloudhubs.trainticket.preserve.controller.OrderController.findAllOrder:com.cloudhubs.trainticket.preserve.service.OrderService.getAllOrders
 com.cloudhubs.trainticket.order.controller.AdminOrderController.getAllOrders:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.getAllOrders:com.cloudhubs.trainticket.travel.controller.OrderController.findAllOrder:com.cloudhubs.trainticket.travel.service.OrderService.getAllOrders
 com.cloudhubs.trainticket.order.controller.AdminOrderController.getAllOrders:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.getAllOrders:com.cloudhubs.trainticket.order.util.Response.getStatus
 com.cloudhubs.trainticket.order.controller.AdminOrderController.getAllOrders:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.getAllOrders:com.cloudhubs.trainticket.order.util.Response.getData
@@ -5100,6 +5130,8 @@ com.cloudhubs.trainticket.order.entity.TripInfo.equals:com.cloudhubs.trainticket
 com.cloudhubs.trainticket.order.controller.AdminOrderController.updateOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.order.entity.Order.getTrainNumber
 com.cloudhubs.trainticket.order.controller.AdminOrderController.updateOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.order.util.HeadersUtils.prepareForSent
 com.cloudhubs.trainticket.order.controller.AdminOrderController.updateOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.order.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.order.controller.AdminOrderController.updateOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.preserve.controller.OrderController.updateOrder:com.cloudhubs.trainticket.preserve.entity.Order.getId
+com.cloudhubs.trainticket.order.controller.AdminOrderController.updateOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.preserve.controller.OrderController.updateOrder:com.cloudhubs.trainticket.preserve.service.OrderService.updateOrder
 com.cloudhubs.trainticket.order.controller.AdminOrderController.updateOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.travel.controller.OrderController.updateOrder:com.cloudhubs.trainticket.travel.entity.Order.getId
 com.cloudhubs.trainticket.order.controller.AdminOrderController.updateOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.travel.controller.OrderController.updateOrder:com.cloudhubs.trainticket.travel.service.OrderService.updateOrder
 com.cloudhubs.trainticket.order.controller.AdminOrderController.updateOrder:com.cloudhubs.trainticket.order.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.order.entity.Order.toString:com.cloudhubs.trainticket.order.entity.Order.getId
@@ -5189,6 +5221,7 @@ com.cloudhubs.trainticket.adminservice.entity.TripAllDetailInfo.toString:com.clo
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.addOrder:com.cloudhubs.trainticket.adminservice.entity.Order.getTrainNumber
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.addOrder:com.cloudhubs.trainticket.adminservice.util.HeadersUtils.prepareForSent
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.addOrder:com.cloudhubs.trainticket.adminservice.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.addOrder:com.cloudhubs.trainticket.preserve.controller.OrderController.addcreateNewOrder:com.cloudhubs.trainticket.preserve.service.OrderService.addNewOrder
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.addOrder:com.cloudhubs.trainticket.travel.controller.OrderController.addcreateNewOrder:com.cloudhubs.trainticket.travel.service.OrderService.addNewOrder
 com.cloudhubs.trainticket.adminservice.dto.BasicAuthDto.equals:com.cloudhubs.trainticket.adminservice.dto.BasicAuthDto.canEqual
 com.cloudhubs.trainticket.adminservice.dto.BasicAuthDto.equals:com.cloudhubs.trainticket.adminservice.dto.BasicAuthDto.getUsername
@@ -5206,6 +5239,7 @@ com.cloudhubs.trainticket.adminservice.entity.Travel.toString:com.cloudhubs.trai
 com.cloudhubs.trainticket.adminservice.entity.Travel.toString:com.cloudhubs.trainticket.adminservice.entity.Travel.getDepartureTime
 com.cloudhubs.trainticket.adminservice.controller.AdminBasicInfoController.getAllContacts:com.cloudhubs.trainticket.adminservice.service.AdminBasicInfoService.getAllContacts
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.getAllOrders:com.cloudhubs.trainticket.adminservice.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.getAllOrders:com.cloudhubs.trainticket.preserve.controller.OrderController.findAllOrder:com.cloudhubs.trainticket.preserve.service.OrderService.getAllOrders
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.getAllOrders:com.cloudhubs.trainticket.travel.controller.OrderController.findAllOrder:com.cloudhubs.trainticket.travel.service.OrderService.getAllOrders
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.getAllOrders:com.cloudhubs.trainticket.adminservice.util.Response.getStatus
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.getAllOrders:com.cloudhubs.trainticket.adminservice.util.Response.getData
@@ -5237,6 +5271,7 @@ com.cloudhubs.trainticket.adminservice.entity.WaitListOrderVO.hashCode:com.cloud
 com.cloudhubs.trainticket.adminservice.entity.WaitListOrderVO.hashCode:com.cloudhubs.trainticket.adminservice.entity.WaitListOrderVO.getTo
 com.cloudhubs.trainticket.adminservice.entity.WaitListOrderVO.hashCode:com.cloudhubs.trainticket.adminservice.entity.WaitListOrderVO.getPrice
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.deleteOrder:com.cloudhubs.trainticket.adminservice.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.deleteOrder:com.cloudhubs.trainticket.preserve.controller.OrderController.deleteOrder:com.cloudhubs.trainticket.preserve.service.OrderService.deleteOrder
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.deleteOrder:com.cloudhubs.trainticket.travel.controller.OrderController.deleteOrder:com.cloudhubs.trainticket.travel.service.OrderService.deleteOrder
 com.cloudhubs.trainticket.adminservice.util.Response.toString:com.cloudhubs.trainticket.adminservice.util.Response.getStatus
 com.cloudhubs.trainticket.adminservice.util.Response.toString:com.cloudhubs.trainticket.adminservice.util.Response.getMsg
@@ -5264,6 +5299,8 @@ com.cloudhubs.trainticket.adminservice.entity.OrderTicketsInfo.toString:com.clou
 com.cloudhubs.trainticket.adminservice.entity.OrderTicketsInfo.toString:com.cloudhubs.trainticket.adminservice.entity.OrderTicketsInfo.isWithin
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.modifyStation:com.cloudhubs.trainticket.adminservice.util.HeadersUtils.prepareForSent
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.modifyStation:com.cloudhubs.trainticket.adminservice.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.modifyStation:com.cloudhubs.trainticket.contacts.controller.StationController.update:com.cloudhubs.trainticket.contacts.entity.Station.getId
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.modifyStation:com.cloudhubs.trainticket.contacts.controller.StationController.update:com.cloudhubs.trainticket.contacts.service.StationService.update
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.modifyStation:com.cloudhubs.trainticket.station.controller.StationController.update:com.cloudhubs.trainticket.station.entity.Station.getId
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.modifyStation:com.cloudhubs.trainticket.station.controller.StationController.update:com.cloudhubs.trainticket.station.service.StationService.update
 com.cloudhubs.trainticket.adminservice.entity.WaitListOrderVO.equals:com.cloudhubs.trainticket.adminservice.entity.WaitListOrderVO.canEqual
@@ -5331,6 +5368,11 @@ com.cloudhubs.trainticket.adminservice.controller.AdminBasicInfoController.modif
 com.cloudhubs.trainticket.adminservice.controller.AdminBasicInfoController.addStation:com.cloudhubs.trainticket.adminservice.entity.Station.getId
 com.cloudhubs.trainticket.adminservice.controller.AdminBasicInfoController.addStation:com.cloudhubs.trainticket.adminservice.service.AdminBasicInfoService.addStation
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.adminservice.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.contacts.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryByIdBatch
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.contacts.controller.StationController.queryForStationId:com.cloudhubs.trainticket.contacts.service.StationService.queryForId
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.contacts.controller.StationController.query:com.cloudhubs.trainticket.contacts.service.StationService.query
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.contacts.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryForIdBatch
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.contacts.controller.StationController.queryById:com.cloudhubs.trainticket.contacts.service.StationService.queryById
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.station.controller.StationController.queryById:com.cloudhubs.trainticket.station.service.StationService.queryById
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.station.controller.StationController.queryForStationId:com.cloudhubs.trainticket.station.service.StationService.queryForId
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.station.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.station.service.StationService.queryByIdBatch
@@ -5341,6 +5383,8 @@ com.cloudhubs.trainticket.adminservice.entity.WaitListOrderStatus.getNameByCode:
 com.cloudhubs.trainticket.adminservice.entity.WaitListOrderStatus.getNameByCode:com.cloudhubs.trainticket.adminservice.entity.OrderStatus.getName
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.addStation:com.cloudhubs.trainticket.adminservice.util.HeadersUtils.prepareForSent
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.addStation:com.cloudhubs.trainticket.adminservice.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.addStation:com.cloudhubs.trainticket.contacts.controller.StationController.create:com.cloudhubs.trainticket.contacts.entity.Station.getName
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.addStation:com.cloudhubs.trainticket.contacts.controller.StationController.create:com.cloudhubs.trainticket.contacts.service.StationService.create
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.addStation:com.cloudhubs.trainticket.station.controller.StationController.create:com.cloudhubs.trainticket.station.entity.Station.getName
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.addStation:com.cloudhubs.trainticket.station.controller.StationController.create:com.cloudhubs.trainticket.station.service.StationService.create
 com.cloudhubs.trainticket.adminservice.controller.AdminBasicInfoController.getAllStations:com.cloudhubs.trainticket.adminservice.service.AdminBasicInfoService.getAllStations
@@ -5369,6 +5413,8 @@ com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.ge
 com.cloudhubs.trainticket.adminservice.entity.TripId.hashCode:com.cloudhubs.trainticket.adminservice.entity.TripId.getType
 com.cloudhubs.trainticket.adminservice.entity.TripId.hashCode:com.cloudhubs.trainticket.adminservice.entity.TripId.getNumber
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.addContact:com.cloudhubs.trainticket.adminservice.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.addContact:com.cloudhubs.trainticket.contacts.controller.ContactsController.createNewContactsAdmin:com.cloudhubs.trainticket.contacts.entity.Contacts.setId
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.addContact:com.cloudhubs.trainticket.contacts.controller.ContactsController.createNewContactsAdmin:com.cloudhubs.trainticket.contacts.service.ContactsService.createContacts
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.addContact:com.cloudhubs.trainticket.station.controller.ContactsController.createNewContactsAdmin:com.cloudhubs.trainticket.station.entity.Contacts.setId
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.addContact:com.cloudhubs.trainticket.station.controller.ContactsController.createNewContactsAdmin:com.cloudhubs.trainticket.station.service.ContactsService.createContacts
 com.cloudhubs.trainticket.adminservice.entity.Travel.hashCode:com.cloudhubs.trainticket.adminservice.entity.Travel.getTrip
@@ -5416,6 +5462,8 @@ com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.ad
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.addConfig:com.cloudhubs.trainticket.security.controller.ConfigController.createConfig:com.cloudhubs.trainticket.security.entity.Config.getName
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.addConfig:com.cloudhubs.trainticket.security.controller.ConfigController.createConfig:com.cloudhubs.trainticket.security.service.ConfigService.create
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.modifyContact:com.cloudhubs.trainticket.adminservice.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.modifyContact:com.cloudhubs.trainticket.contacts.controller.ContactsController.modifyContacts:com.cloudhubs.trainticket.contacts.entity.Contacts.getId
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.modifyContact:com.cloudhubs.trainticket.contacts.controller.ContactsController.modifyContacts:com.cloudhubs.trainticket.contacts.service.ContactsService.modify
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.modifyContact:com.cloudhubs.trainticket.station.controller.ContactsController.modifyContacts:com.cloudhubs.trainticket.station.entity.Contacts.getId
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.modifyContact:com.cloudhubs.trainticket.station.controller.ContactsController.modifyContacts:com.cloudhubs.trainticket.station.service.ContactsService.modify
 com.cloudhubs.trainticket.adminservice.dto.TokenDto.hashCode:com.cloudhubs.trainticket.adminservice.dto.TokenDto.getUserId
@@ -5438,6 +5486,7 @@ com.cloudhubs.trainticket.adminservice.entity.SeatClass.getNameByCode:com.cloudh
 com.cloudhubs.trainticket.adminservice.entity.SeatClass.getNameByCode:com.cloudhubs.trainticket.adminservice.entity.SeatClass.getCode
 com.cloudhubs.trainticket.adminservice.entity.SeatClass.getNameByCode:com.cloudhubs.trainticket.adminservice.entity.SeatClass.getName
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.deleteStation:com.cloudhubs.trainticket.adminservice.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.deleteStation:com.cloudhubs.trainticket.contacts.controller.StationController.delete:com.cloudhubs.trainticket.contacts.service.StationService.delete
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.deleteStation:com.cloudhubs.trainticket.station.controller.StationController.delete:com.cloudhubs.trainticket.station.service.StationService.delete
 com.cloudhubs.trainticket.adminservice.entity.PriceInfo.toString:com.cloudhubs.trainticket.adminservice.entity.PriceInfo.getId
 com.cloudhubs.trainticket.adminservice.entity.PriceInfo.toString:com.cloudhubs.trainticket.adminservice.entity.PriceInfo.getTrainType
@@ -5455,6 +5504,8 @@ com.cloudhubs.trainticket.adminservice.entity.TrainType.hashCode:com.cloudhubs.t
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.adminservice.entity.Order.getTrainNumber
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.adminservice.util.HeadersUtils.prepareForSent
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.adminservice.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.preserve.controller.OrderController.updateOrder:com.cloudhubs.trainticket.preserve.entity.Order.getId
+com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.preserve.controller.OrderController.updateOrder:com.cloudhubs.trainticket.preserve.service.OrderService.updateOrder
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.travel.controller.OrderController.updateOrder:com.cloudhubs.trainticket.travel.entity.Order.getId
 com.cloudhubs.trainticket.adminservice.service.impl.AdminOrderServiceImpl.updateOrder:com.cloudhubs.trainticket.travel.controller.OrderController.updateOrder:com.cloudhubs.trainticket.travel.service.OrderService.updateOrder
 com.cloudhubs.trainticket.adminservice.entity.WaitListOrderVO.toString:com.cloudhubs.trainticket.adminservice.entity.WaitListOrderVO.getAccountId
@@ -5465,6 +5516,7 @@ com.cloudhubs.trainticket.adminservice.entity.WaitListOrderVO.toString:com.cloud
 com.cloudhubs.trainticket.adminservice.entity.WaitListOrderVO.toString:com.cloudhubs.trainticket.adminservice.entity.WaitListOrderVO.getTo
 com.cloudhubs.trainticket.adminservice.entity.WaitListOrderVO.toString:com.cloudhubs.trainticket.adminservice.entity.WaitListOrderVO.getPrice
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.getAllContacts:com.cloudhubs.trainticket.adminservice.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.getAllContacts:com.cloudhubs.trainticket.contacts.controller.ContactsController.getAllContacts:com.cloudhubs.trainticket.contacts.service.ContactsService.getAllContacts
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.getAllContacts:com.cloudhubs.trainticket.station.controller.ContactsController.getAllContacts:com.cloudhubs.trainticket.station.service.ContactsService.getAllContacts
 com.cloudhubs.trainticket.adminservice.dto.BasicAuthDto.toString:com.cloudhubs.trainticket.adminservice.dto.BasicAuthDto.getUsername
 com.cloudhubs.trainticket.adminservice.dto.BasicAuthDto.toString:com.cloudhubs.trainticket.adminservice.dto.BasicAuthDto.getPassword
@@ -5572,6 +5624,7 @@ com.cloudhubs.trainticket.adminservice.entity.TripAllDetailInfo.equals:com.cloud
 com.cloudhubs.trainticket.adminservice.entity.TripAllDetailInfo.equals:com.cloudhubs.trainticket.adminservice.entity.TripAllDetailInfo.getTripId
 com.cloudhubs.trainticket.adminservice.entity.TripAllDetailInfo.equals:com.cloudhubs.trainticket.adminservice.entity.TripAllDetailInfo.getTravelDate
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.deleteContact:com.cloudhubs.trainticket.adminservice.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.deleteContact:com.cloudhubs.trainticket.contacts.controller.ContactsController.deleteContacts:com.cloudhubs.trainticket.contacts.service.ContactsService.delete
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.deleteContact:com.cloudhubs.trainticket.station.controller.ContactsController.deleteContacts:com.cloudhubs.trainticket.station.service.ContactsService.delete
 com.cloudhubs.trainticket.adminservice.controller.AdminBasicInfoController.deletePrice:com.cloudhubs.trainticket.adminservice.service.AdminBasicInfoService.deletePrice
 com.cloudhubs.trainticket.adminservice.service.impl.AdminBasicInfoServiceImpl.modifyTrain:com.cloudhubs.trainticket.adminservice.util.HeadersUtils.prepareForSent
@@ -5730,6 +5783,8 @@ com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.payDiffere
 com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.price.entity.Payment.setPrice
 com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.price.util.HeadersUtils.prepareForSent
 com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.price.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.config.controller.PaymentController.pay:com.cloudhubs.trainticket.config.entity.Payment.getId
+com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.config.controller.PaymentController.pay:com.cloudhubs.trainticket.config.service.PaymentService.pay
 com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.orderrelated.controller.PaymentController.pay:com.cloudhubs.trainticket.orderrelated.entity.Payment.getId
 com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.orderrelated.controller.PaymentController.pay:com.cloudhubs.trainticket.orderrelated.service.PaymentService.pay
 com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.price.util.Response.getStatus
@@ -5888,6 +5943,7 @@ com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.pay:com.cl
 com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.price.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.price.entity.PaymentInfo.getTripId
 com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.price.entity.PaymentInfo.getOrderId
+com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.preserve.controller.OrderOtherController.getOrderById:com.cloudhubs.trainticket.preserve.service.OrderOtherService.getOrderById
 com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.travel.controller.OrderOtherController.getOrderById:com.cloudhubs.trainticket.travel.service.OrderOtherService.getOrderById
 com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.price.util.Response.getStatus
 com.cloudhubs.trainticket.price.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.price.util.Response.getData
@@ -6686,6 +6742,7 @@ com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRec
 com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.route.entity.Consign.getWeight
 com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.route.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.route.entity.Consign.isWithin
+com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.consign.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.security.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.security.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.route.util.Response.getData
 com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.route.entity.ConsignRecord.setPrice
@@ -7024,6 +7081,7 @@ com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRec
 com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.route.entity.ConsignRecord.setWeight
 com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.route.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.route.entity.Consign.isWithin
+com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.consign.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.consign.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.security.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.security.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.route.util.Response.getData
 com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.route.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.route.entity.ConsignRecord.setPrice
@@ -7062,6 +7120,7 @@ com.cloudhubs.trainticket.route.service.impl.AssuranceServiceImpl.modify:com.clo
 com.cloudhubs.trainticket.route.service.impl.AssuranceServiceImpl.modify:com.cloudhubs.trainticket.route.entity.AssuranceType.getTypeByIndex:com.cloudhubs.trainticket.route.entity.AssuranceType.values
 com.cloudhubs.trainticket.route.service.impl.AssuranceServiceImpl.modify:com.cloudhubs.trainticket.route.entity.AssuranceType.getTypeByIndex:com.cloudhubs.trainticket.route.entity.AssuranceType.getIndex
 com.cloudhubs.trainticket.route.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.route.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.route.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.route.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.route.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.contacts.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.route.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.route.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.station.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.station.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.route.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.route.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.route.util.Response.getStatus
 com.cloudhubs.trainticket.route.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.route.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.route.util.Response.getData
@@ -7163,6 +7222,10 @@ com.cloudhubs.trainticket.assurance.service.impl.UserServiceImpl.saveUser:com.cl
 com.cloudhubs.trainticket.assurance.entity.TripId.hashCode:com.cloudhubs.trainticket.assurance.entity.TripId.getType
 com.cloudhubs.trainticket.assurance.entity.TripId.hashCode:com.cloudhubs.trainticket.assurance.entity.TripId.getNumber
 com.cloudhubs.trainticket.assurance.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.assurance.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.assurance.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.config.controller.UserController.updateUser:com.cloudhubs.trainticket.config.dto.UserDto.getUserId
+com.cloudhubs.trainticket.assurance.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.config.controller.UserController.updateUser:com.cloudhubs.trainticket.config.service.UserService.updateUser
+com.cloudhubs.trainticket.assurance.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.route.controller.UserController.updateUser:com.cloudhubs.trainticket.route.dto.UserDto.getUserId
+com.cloudhubs.trainticket.assurance.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.route.controller.UserController.updateUser:com.cloudhubs.trainticket.route.service.UserService.updateUser
 com.cloudhubs.trainticket.assurance.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.user.controller.UserController.updateUser:com.cloudhubs.trainticket.user.dto.UserDto.getUserId
 com.cloudhubs.trainticket.assurance.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.user.controller.UserController.updateUser:com.cloudhubs.trainticket.user.service.UserService.updateUser
 com.cloudhubs.trainticket.assurance.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.assurance.dto.UserDto.getUserName
@@ -7182,6 +7245,8 @@ com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.payDif
 com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.assurance.entity.Payment.setPrice
 com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.assurance.util.HeadersUtils.prepareForSent
 com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.assurance.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.config.controller.PaymentController.pay:com.cloudhubs.trainticket.config.entity.Payment.getId
+com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.config.controller.PaymentController.pay:com.cloudhubs.trainticket.config.service.PaymentService.pay
 com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.orderrelated.controller.PaymentController.pay:com.cloudhubs.trainticket.orderrelated.entity.Payment.getId
 com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.orderrelated.controller.PaymentController.pay:com.cloudhubs.trainticket.orderrelated.service.PaymentService.pay
 com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.assurance.util.Response.getStatus
@@ -7358,6 +7423,7 @@ com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsig
 com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.assurance.entity.Consign.getWeight
 com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.assurance.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.assurance.entity.Consign.isWithin
+com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.consign.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.consign.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.security.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.security.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.assurance.util.Response.getData
 com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.assurance.entity.ConsignRecord.setPrice
@@ -7481,6 +7547,8 @@ com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTr
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.assurance.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.assurance.entity.TravelInfo.getTripId
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.assurance.util.HeadersUtils.prepareForSent
+com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.rebook.controller.Travel2Controller.updateTrip:com.cloudhubs.trainticket.rebook.entity.TravelInfo.getTripId
+com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.rebook.controller.Travel2Controller.updateTrip:com.cloudhubs.trainticket.rebook.service.TravelService2.update
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.travel.controller.Travel2Controller.updateTrip:com.cloudhubs.trainticket.travel.entity.TravelInfo.getTripId
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.travel.controller.Travel2Controller.updateTrip:com.cloudhubs.trainticket.travel.service.TravelService2.update
 com.cloudhubs.trainticket.assurance.entity.OrderSecurity.hashCode:com.cloudhubs.trainticket.assurance.entity.OrderSecurity.getOrderNumInLastOneHour
@@ -7815,12 +7883,14 @@ com.cloudhubs.trainticket.assurance.entity.Contacts.toString:com.cloudhubs.train
 com.cloudhubs.trainticket.assurance.entity.AccountInfo.hashCode:com.cloudhubs.trainticket.assurance.entity.AccountInfo.getUserId
 com.cloudhubs.trainticket.assurance.entity.AccountInfo.hashCode:com.cloudhubs.trainticket.assurance.entity.AccountInfo.getMoney
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.deleteTravel:com.cloudhubs.trainticket.assurance.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.deleteTravel:com.cloudhubs.trainticket.rebook.controller.Travel2Controller.deleteTrip:com.cloudhubs.trainticket.rebook.service.TravelService2.delete
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.deleteTravel:com.cloudhubs.trainticket.travel.controller.Travel2Controller.deleteTrip:com.cloudhubs.trainticket.travel.service.TravelService2.delete
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.deleteTravel:com.cloudhubs.trainticket.assurance.util.Response.getStatus
 com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.assurance.entity.PaymentInfo.getUserId
 com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.assurance.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.assurance.entity.PaymentInfo.getTripId
 com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.assurance.entity.PaymentInfo.getOrderId
+com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.preserve.controller.OrderOtherController.getOrderById:com.cloudhubs.trainticket.preserve.service.OrderOtherService.getOrderById
 com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.travel.controller.OrderOtherController.getOrderById:com.cloudhubs.trainticket.travel.service.OrderOtherService.getOrderById
 com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.assurance.util.Response.getStatus
 com.cloudhubs.trainticket.assurance.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.assurance.util.Response.getData
@@ -7931,6 +8001,8 @@ com.cloudhubs.trainticket.assurance.entity.InsidePayment.equals:com.cloudhubs.tr
 com.cloudhubs.trainticket.assurance.entity.InsidePayment.equals:com.cloudhubs.trainticket.assurance.entity.InsidePayment.getType
 com.cloudhubs.trainticket.assurance.service.impl.TravelServiceImpl.retrieve:com.cloudhubs.trainticket.assurance.repository.TripRepository.findByTripId
 com.cloudhubs.trainticket.assurance.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.assurance.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.assurance.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.config.controller.UserController.getAllUser:com.cloudhubs.trainticket.config.service.UserService.getAllUsers
+com.cloudhubs.trainticket.assurance.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.route.controller.UserController.getAllUser:com.cloudhubs.trainticket.route.service.UserService.getAllUsers
 com.cloudhubs.trainticket.assurance.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.user.controller.UserController.getAllUser:com.cloudhubs.trainticket.user.service.UserService.getAllUsers
 com.cloudhubs.trainticket.assurance.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.assurance.util.Response.getStatus
 com.cloudhubs.trainticket.assurance.entity.Payment.equals:com.cloudhubs.trainticket.assurance.entity.Payment.canEqual
@@ -8071,6 +8143,8 @@ com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTrave
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.assurance.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.assurance.entity.TravelInfo.getTripId
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.assurance.util.HeadersUtils.prepareForSent
+com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.rebook.controller.Travel2Controller.createTrip:com.cloudhubs.trainticket.rebook.entity.TravelInfo.getTripId
+com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.rebook.controller.Travel2Controller.createTrip:com.cloudhubs.trainticket.rebook.service.TravelService2.create
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.travel.controller.Travel2Controller.createTrip:com.cloudhubs.trainticket.travel.entity.TravelInfo.getTripId
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.travel.controller.Travel2Controller.createTrip:com.cloudhubs.trainticket.travel.service.TravelService2.create
 com.cloudhubs.trainticket.assurance.service.impl.ConfigServiceImpl.create:com.cloudhubs.trainticket.assurance.entity.Config.getName
@@ -8273,6 +8347,7 @@ com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsig
 com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.assurance.entity.ConsignRecord.setWeight
 com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.assurance.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.assurance.entity.Consign.isWithin
+com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.consign.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.consign.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.security.controller.ConsignPriceController.getPriceByWeightAndRegion:com.cloudhubs.trainticket.security.service.ConsignPriceService.getPriceByWeightAndRegion
 com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.assurance.util.Response.getData
 com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.updateConsignRecord:com.cloudhubs.trainticket.assurance.service.impl.ConsignServiceImpl.insertConsignRecord:com.cloudhubs.trainticket.assurance.entity.ConsignRecord.setPrice
@@ -8374,6 +8449,7 @@ com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTr
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.queryTrainTypeByName:com.cloudhubs.trainticket.assurance.util.JsonUtils.conveterObject:com.cloudhubs.trainticket.assurance.util.JsonUtils.object2Json
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.queryTrainTypeByName:com.cloudhubs.trainticket.assurance.util.JsonUtils.conveterObject:com.cloudhubs.trainticket.assurance.util.JsonUtils.json2Object
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.assurance.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.contacts.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.station.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.station.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.assurance.util.Response.getStatus
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.assurance.util.Response.getData
@@ -8529,6 +8605,7 @@ com.cloudhubs.trainticket.assurance.service.impl.AssuranceServiceImpl.modify:com
 com.cloudhubs.trainticket.assurance.service.impl.AssuranceServiceImpl.modify:com.cloudhubs.trainticket.assurance.entity.AssuranceType.getTypeByIndex:com.cloudhubs.trainticket.assurance.entity.AssuranceType.values
 com.cloudhubs.trainticket.assurance.service.impl.AssuranceServiceImpl.modify:com.cloudhubs.trainticket.assurance.entity.AssuranceType.getTypeByIndex:com.cloudhubs.trainticket.assurance.entity.AssuranceType.getIndex
 com.cloudhubs.trainticket.assurance.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.assurance.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.assurance.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.assurance.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.assurance.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.contacts.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.assurance.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.assurance.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.station.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.station.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.assurance.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.assurance.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.assurance.util.Response.getStatus
 com.cloudhubs.trainticket.assurance.service.impl.AdminRouteServiceImpl.createAndModifyRoute:com.cloudhubs.trainticket.assurance.service.impl.AdminRouteServiceImpl.checkStationsExists:com.cloudhubs.trainticket.assurance.util.Response.getData
@@ -8621,6 +8698,7 @@ com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTrave
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.queryTrainTypeByName:com.cloudhubs.trainticket.assurance.util.JsonUtils.conveterObject:com.cloudhubs.trainticket.assurance.util.JsonUtils.object2Json
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.queryTrainTypeByName:com.cloudhubs.trainticket.assurance.util.JsonUtils.conveterObject:com.cloudhubs.trainticket.assurance.util.JsonUtils.json2Object
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.assurance.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.contacts.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.station.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.station.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.assurance.util.Response.getStatus
 com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.assurance.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.assurance.util.Response.getData
@@ -9294,6 +9372,8 @@ com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTrave
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.rebook.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.rebook.entity.TravelInfo.getTripId
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.rebook.util.HeadersUtils.prepareForSent
+com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.rebook.controller.Travel2Controller.updateTrip:com.cloudhubs.trainticket.rebook.entity.TravelInfo.getTripId
+com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.rebook.controller.Travel2Controller.updateTrip:com.cloudhubs.trainticket.rebook.service.TravelService2.update
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.travel.controller.Travel2Controller.updateTrip:com.cloudhubs.trainticket.travel.entity.TravelInfo.getTripId
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.travel.controller.Travel2Controller.updateTrip:com.cloudhubs.trainticket.travel.service.TravelService2.update
 com.cloudhubs.trainticket.rebook.entity.Order.equals:com.cloudhubs.trainticket.rebook.entity.Order.getBoughtDate
@@ -9435,6 +9515,8 @@ com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:c
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.rebook.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.rebook.entity.TravelInfo.getTripId
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.rebook.util.HeadersUtils.prepareForSent
+com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.rebook.controller.Travel2Controller.createTrip:com.cloudhubs.trainticket.rebook.entity.TravelInfo.getTripId
+com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.rebook.controller.Travel2Controller.createTrip:com.cloudhubs.trainticket.rebook.service.TravelService2.create
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.travel.controller.Travel2Controller.createTrip:com.cloudhubs.trainticket.travel.entity.TravelInfo.getTripId
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.travel.controller.Travel2Controller.createTrip:com.cloudhubs.trainticket.travel.service.TravelService2.create
 com.cloudhubs.trainticket.rebook.service.impl.TravelServiceImpl.getTrainTypeByTripId:com.cloudhubs.trainticket.rebook.repository.TripRepository.findByTripId
@@ -9759,6 +9841,7 @@ com.cloudhubs.trainticket.rebook.entity.RoutePlanResultUnit.toString:com.cloudhu
 com.cloudhubs.trainticket.rebook.entity.RoutePlanResultUnit.toString:com.cloudhubs.trainticket.rebook.entity.RoutePlanResultUnit.getStartTime
 com.cloudhubs.trainticket.rebook.entity.RoutePlanResultUnit.toString:com.cloudhubs.trainticket.rebook.entity.RoutePlanResultUnit.getEndTime
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.deleteTravel:com.cloudhubs.trainticket.rebook.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.deleteTravel:com.cloudhubs.trainticket.rebook.controller.Travel2Controller.deleteTrip:com.cloudhubs.trainticket.rebook.service.TravelService2.delete
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.deleteTravel:com.cloudhubs.trainticket.travel.controller.Travel2Controller.deleteTrip:com.cloudhubs.trainticket.travel.service.TravelService2.delete
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.deleteTravel:com.cloudhubs.trainticket.rebook.util.Response.getStatus
 com.cloudhubs.trainticket.rebook.service.impl.TravelServiceImpl.retrieve:com.cloudhubs.trainticket.rebook.repository.TripRepository.findByTripId
@@ -10021,6 +10104,7 @@ com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTrave
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.queryTrainTypeByName:com.cloudhubs.trainticket.rebook.util.JsonUtils.conveterObject:com.cloudhubs.trainticket.rebook.util.JsonUtils.object2Json
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.queryTrainTypeByName:com.cloudhubs.trainticket.rebook.util.JsonUtils.conveterObject:com.cloudhubs.trainticket.rebook.util.JsonUtils.json2Object
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.rebook.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.contacts.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.station.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.station.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.rebook.util.Response.getStatus
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.updateTravel:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.rebook.util.Response.getData
@@ -10094,6 +10178,7 @@ com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:c
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.queryTrainTypeByName:com.cloudhubs.trainticket.rebook.util.JsonUtils.conveterObject:com.cloudhubs.trainticket.rebook.util.JsonUtils.object2Json
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.queryTrainTypeByName:com.cloudhubs.trainticket.rebook.util.JsonUtils.conveterObject:com.cloudhubs.trainticket.rebook.util.JsonUtils.json2Object
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.rebook.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.contacts.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.station.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.station.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.rebook.util.Response.getStatus
 com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.addTravel:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkTravelInfo:com.cloudhubs.trainticket.rebook.service.impl.AdminTravelServiceImpl.checkStationsExists:com.cloudhubs.trainticket.rebook.util.Response.getData
@@ -10687,6 +10772,8 @@ com.cloudhubs.trainticket.station.entity.Contacts.toString:com.cloudhubs.trainti
 com.cloudhubs.trainticket.station.entity.Contacts.toString:com.cloudhubs.trainticket.station.entity.Contacts.getPhoneNumber
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.addContact:com.cloudhubs.trainticket.station.util.HeadersUtils.prepareForSent
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.addContact:com.cloudhubs.trainticket.station.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.addContact:com.cloudhubs.trainticket.contacts.controller.ContactsController.createNewContactsAdmin:com.cloudhubs.trainticket.contacts.entity.Contacts.setId
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.addContact:com.cloudhubs.trainticket.contacts.controller.ContactsController.createNewContactsAdmin:com.cloudhubs.trainticket.contacts.service.ContactsService.createContacts
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.addContact:com.cloudhubs.trainticket.station.controller.ContactsController.createNewContactsAdmin:com.cloudhubs.trainticket.station.entity.Contacts.setId
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.addContact:com.cloudhubs.trainticket.station.controller.ContactsController.createNewContactsAdmin:com.cloudhubs.trainticket.station.service.ContactsService.createContacts
 com.cloudhubs.trainticket.station.controller.ContactsController.findContactsByAccountId:com.cloudhubs.trainticket.station.service.ContactsService.findContactsByAccountId
@@ -10769,6 +10856,8 @@ com.cloudhubs.trainticket.station.controller.StationController.queryForNameBatch
 com.cloudhubs.trainticket.station.service.impl.ConfigServiceImpl.queryAll:com.cloudhubs.trainticket.station.repository.ConfigRepository.findAll
 com.cloudhubs.trainticket.station.service.impl.SeatServiceImpl.distributeSeat:com.cloudhubs.trainticket.station.entity.Seat.getTrainNumber
 com.cloudhubs.trainticket.station.service.impl.SeatServiceImpl.distributeSeat:com.cloudhubs.trainticket.station.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.station.service.impl.SeatServiceImpl.distributeSeat:com.cloudhubs.trainticket.preserve.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.preserve.entity.Seat.getTravelDate
+com.cloudhubs.trainticket.station.service.impl.SeatServiceImpl.distributeSeat:com.cloudhubs.trainticket.preserve.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.preserve.service.OrderService.getSoldTickets
 com.cloudhubs.trainticket.station.service.impl.SeatServiceImpl.distributeSeat:com.cloudhubs.trainticket.travel.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.travel.entity.Seat.getTravelDate
 com.cloudhubs.trainticket.station.service.impl.SeatServiceImpl.distributeSeat:com.cloudhubs.trainticket.travel.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.travel.service.OrderService.getSoldTickets
 com.cloudhubs.trainticket.station.service.impl.SeatServiceImpl.distributeSeat:com.cloudhubs.trainticket.station.util.Response.getData
@@ -10830,6 +10919,8 @@ com.cloudhubs.trainticket.station.entity.LeftTicketInfo.equals:com.cloudhubs.tra
 com.cloudhubs.trainticket.station.service.impl.WaitListOrderServiceImpl.lambda$getAllWaitListOrders$0:com.cloudhubs.trainticket.station.entity.WaitListOrder.getStatus
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.modifyContact:com.cloudhubs.trainticket.station.util.HeadersUtils.prepareForSent
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.modifyContact:com.cloudhubs.trainticket.station.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.modifyContact:com.cloudhubs.trainticket.contacts.controller.ContactsController.modifyContacts:com.cloudhubs.trainticket.contacts.entity.Contacts.getId
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.modifyContact:com.cloudhubs.trainticket.contacts.controller.ContactsController.modifyContacts:com.cloudhubs.trainticket.contacts.service.ContactsService.modify
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.modifyContact:com.cloudhubs.trainticket.station.controller.ContactsController.modifyContacts:com.cloudhubs.trainticket.station.entity.Contacts.getId
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.modifyContact:com.cloudhubs.trainticket.station.controller.ContactsController.modifyContacts:com.cloudhubs.trainticket.station.service.ContactsService.modify
 com.cloudhubs.trainticket.station.entity.Route.hashCode:com.cloudhubs.trainticket.station.entity.Route.getId
@@ -10889,6 +10980,7 @@ com.cloudhubs.trainticket.station.entity.TrainType.equals:com.cloudhubs.traintic
 com.cloudhubs.trainticket.station.entity.TrainType.equals:com.cloudhubs.trainticket.station.entity.TrainType.getId
 com.cloudhubs.trainticket.station.entity.TrainType.equals:com.cloudhubs.trainticket.station.entity.TrainType.getName
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.deleteStation:com.cloudhubs.trainticket.station.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.deleteStation:com.cloudhubs.trainticket.contacts.controller.StationController.delete:com.cloudhubs.trainticket.contacts.service.StationService.delete
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.deleteStation:com.cloudhubs.trainticket.station.controller.StationController.delete:com.cloudhubs.trainticket.station.service.StationService.delete
 com.cloudhubs.trainticket.station.entity.Config.equals:com.cloudhubs.trainticket.station.entity.Config.canEqual
 com.cloudhubs.trainticket.station.entity.Config.equals:com.cloudhubs.trainticket.station.entity.Config.getName
@@ -10908,8 +11000,10 @@ com.cloudhubs.trainticket.station.service.impl.StationServiceImpl.create:com.clo
 com.cloudhubs.trainticket.station.service.impl.StationServiceImpl.create:com.cloudhubs.trainticket.station.repository.StationRepository.save
 com.cloudhubs.trainticket.station.service.impl.StationServiceImpl.create:com.cloudhubs.trainticket.station.entity.Station.getId
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.deleteContact:com.cloudhubs.trainticket.station.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.deleteContact:com.cloudhubs.trainticket.contacts.controller.ContactsController.deleteContacts:com.cloudhubs.trainticket.contacts.service.ContactsService.delete
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.deleteContact:com.cloudhubs.trainticket.station.controller.ContactsController.deleteContacts:com.cloudhubs.trainticket.station.service.ContactsService.delete
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.getAllContacts:com.cloudhubs.trainticket.station.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.getAllContacts:com.cloudhubs.trainticket.contacts.controller.ContactsController.getAllContacts:com.cloudhubs.trainticket.contacts.service.ContactsService.getAllContacts
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.getAllContacts:com.cloudhubs.trainticket.station.controller.ContactsController.getAllContacts:com.cloudhubs.trainticket.station.service.ContactsService.getAllContacts
 com.cloudhubs.trainticket.station.entity.TripId.equals:com.cloudhubs.trainticket.station.entity.TripId.canEqual
 com.cloudhubs.trainticket.station.entity.TripId.equals:com.cloudhubs.trainticket.station.entity.TripId.getType
@@ -10935,6 +11029,8 @@ com.cloudhubs.trainticket.station.entity.PriceInfo.hashCode:com.cloudhubs.traint
 com.cloudhubs.trainticket.station.controller.ContactsController.createNewContacts:com.cloudhubs.trainticket.station.service.ContactsService.create
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.addStation:com.cloudhubs.trainticket.station.util.HeadersUtils.prepareForSent
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.addStation:com.cloudhubs.trainticket.station.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.addStation:com.cloudhubs.trainticket.contacts.controller.StationController.create:com.cloudhubs.trainticket.contacts.entity.Station.getName
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.addStation:com.cloudhubs.trainticket.contacts.controller.StationController.create:com.cloudhubs.trainticket.contacts.service.StationService.create
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.addStation:com.cloudhubs.trainticket.station.controller.StationController.create:com.cloudhubs.trainticket.station.entity.Station.getName
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.addStation:com.cloudhubs.trainticket.station.controller.StationController.create:com.cloudhubs.trainticket.station.service.StationService.create
 com.cloudhubs.trainticket.station.entity.PriceInfo.equals:com.cloudhubs.trainticket.station.entity.PriceInfo.canEqual
@@ -10991,6 +11087,8 @@ com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.modifyC
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.modifyConfig:com.cloudhubs.trainticket.security.controller.ConfigController.updateConfig:com.cloudhubs.trainticket.security.service.ConfigService.update
 com.cloudhubs.trainticket.station.service.impl.SeatServiceImpl.getLeftTicketOfInterval:com.cloudhubs.trainticket.station.entity.Seat.getTrainNumber
 com.cloudhubs.trainticket.station.service.impl.SeatServiceImpl.getLeftTicketOfInterval:com.cloudhubs.trainticket.station.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.station.service.impl.SeatServiceImpl.getLeftTicketOfInterval:com.cloudhubs.trainticket.preserve.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.preserve.entity.Seat.getTravelDate
+com.cloudhubs.trainticket.station.service.impl.SeatServiceImpl.getLeftTicketOfInterval:com.cloudhubs.trainticket.preserve.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.preserve.service.OrderService.getSoldTickets
 com.cloudhubs.trainticket.station.service.impl.SeatServiceImpl.getLeftTicketOfInterval:com.cloudhubs.trainticket.travel.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.travel.entity.Seat.getTravelDate
 com.cloudhubs.trainticket.station.service.impl.SeatServiceImpl.getLeftTicketOfInterval:com.cloudhubs.trainticket.travel.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.travel.service.OrderService.getSoldTickets
 com.cloudhubs.trainticket.station.service.impl.SeatServiceImpl.getLeftTicketOfInterval:com.cloudhubs.trainticket.station.util.Response.getData
@@ -11013,6 +11111,8 @@ com.cloudhubs.trainticket.station.entity.TripId.hashCode:com.cloudhubs.traintick
 com.cloudhubs.trainticket.station.service.impl.StationServiceImpl.exist:com.cloudhubs.trainticket.station.repository.StationRepository.findByName
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.modifyStation:com.cloudhubs.trainticket.station.util.HeadersUtils.prepareForSent
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.modifyStation:com.cloudhubs.trainticket.station.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.modifyStation:com.cloudhubs.trainticket.contacts.controller.StationController.update:com.cloudhubs.trainticket.contacts.entity.Station.getId
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.modifyStation:com.cloudhubs.trainticket.contacts.controller.StationController.update:com.cloudhubs.trainticket.contacts.service.StationService.update
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.modifyStation:com.cloudhubs.trainticket.station.controller.StationController.update:com.cloudhubs.trainticket.station.entity.Station.getId
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.modifyStation:com.cloudhubs.trainticket.station.controller.StationController.update:com.cloudhubs.trainticket.station.service.StationService.update
 com.cloudhubs.trainticket.station.exception.GlobalExceptionHandler.handleTokenException:com.cloudhubs.trainticket.station.exception.TokenException.getMessage
@@ -11081,6 +11181,11 @@ com.cloudhubs.trainticket.station.service.impl.WaitListOrderServiceImpl.modifyWa
 com.cloudhubs.trainticket.station.service.impl.WaitListOrderServiceImpl.modifyWaitListOrderStatus:com.cloudhubs.trainticket.station.entity.WaitListOrder.setStatus
 com.cloudhubs.trainticket.station.service.impl.WaitListOrderServiceImpl.modifyWaitListOrderStatus:com.cloudhubs.trainticket.station.repository.WaitListOrderRepository.save
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.station.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.contacts.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryByIdBatch
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.contacts.controller.StationController.queryForStationId:com.cloudhubs.trainticket.contacts.service.StationService.queryForId
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.contacts.controller.StationController.query:com.cloudhubs.trainticket.contacts.service.StationService.query
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.contacts.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryForIdBatch
+com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.contacts.controller.StationController.queryById:com.cloudhubs.trainticket.contacts.service.StationService.queryById
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.station.controller.StationController.queryById:com.cloudhubs.trainticket.station.service.StationService.queryById
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.station.controller.StationController.queryForStationId:com.cloudhubs.trainticket.station.service.StationService.queryForId
 com.cloudhubs.trainticket.station.service.impl.AdminBasicInfoServiceImpl.getAllStations:com.cloudhubs.trainticket.station.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.station.service.StationService.queryByIdBatch
@@ -11714,6 +11819,7 @@ com.cloudhubs.trainticket.preserve.entity.TravelResult.hashCode:com.cloudhubs.tr
 com.cloudhubs.trainticket.preserve.entity.TravelResult.hashCode:com.cloudhubs.trainticket.preserve.entity.TravelResult.getRoute
 com.cloudhubs.trainticket.preserve.entity.TravelResult.hashCode:com.cloudhubs.trainticket.preserve.entity.TravelResult.getPrices
 com.cloudhubs.trainticket.preserve.service.impl.OrderServiceImpl.queryForStationId:com.cloudhubs.trainticket.preserve.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.preserve.service.impl.OrderServiceImpl.queryForStationId:com.cloudhubs.trainticket.contacts.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryByIdBatch
 com.cloudhubs.trainticket.preserve.service.impl.OrderServiceImpl.queryForStationId:com.cloudhubs.trainticket.station.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.station.service.StationService.queryByIdBatch
 com.cloudhubs.trainticket.preserve.service.impl.OrderServiceImpl.queryForStationId:com.cloudhubs.trainticket.preserve.util.Response.getData
 com.cloudhubs.trainticket.preserve.controller.OrderController.modifyOrder:com.cloudhubs.trainticket.preserve.service.OrderService.modifyOrder
@@ -12826,6 +12932,7 @@ com.cloudhubs.trainticket.preserve.controller.OrderOtherController.calculateSold
 com.cloudhubs.trainticket.preserve.controller.OrderOtherController.calculateSoldTicket:com.cloudhubs.trainticket.preserve.service.OrderOtherService.queryAlreadySoldOrders
 com.cloudhubs.trainticket.preserve.controller.OrderOtherController.home
 com.cloudhubs.trainticket.preserve.service.impl.OrderOtherServiceImpl.queryForStationId:com.cloudhubs.trainticket.preserve.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.preserve.service.impl.OrderOtherServiceImpl.queryForStationId:com.cloudhubs.trainticket.contacts.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryByIdBatch
 com.cloudhubs.trainticket.preserve.service.impl.OrderOtherServiceImpl.queryForStationId:com.cloudhubs.trainticket.station.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.station.service.StationService.queryByIdBatch
 com.cloudhubs.trainticket.preserve.service.impl.OrderOtherServiceImpl.queryForStationId:com.cloudhubs.trainticket.preserve.util.Response.getData
 com.cloudhubs.trainticket.preserve.controller.OrderOtherController.queryOrdersForRefresh:com.cloudhubs.trainticket.preserve.entity.QueryInfo.getLoginId
@@ -13723,6 +13830,8 @@ com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.preserv
 com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.createFoodOrder:com.cloudhubs.trainticket.preserve.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.createConsign:com.cloudhubs.trainticket.preserve.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.getAccount:com.cloudhubs.trainticket.preserve.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.getAccount:com.cloudhubs.trainticket.config.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.config.service.UserService.findByUserId
+com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.getAccount:com.cloudhubs.trainticket.route.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.route.service.UserService.findByUserId
 com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.getAccount:com.cloudhubs.trainticket.user.controller.UserController.getUserByUserId:com.cloudhubs.trainticket.user.service.UserService.findByUserId
 com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.getAccount:com.cloudhubs.trainticket.preserve.util.Response.getData
 com.cloudhubs.trainticket.preserve.service.impl.PreserveOtherServiceImpl.preserve:com.cloudhubs.trainticket.preserve.entity.SeatClass.getNameByCode:com.cloudhubs.trainticket.preserve.entity.SeatClass.values
@@ -14195,6 +14304,8 @@ com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.payDiff
 com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.delivery.entity.Payment.setPrice
 com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.delivery.util.HeadersUtils.prepareForSent
 com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.delivery.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.config.controller.PaymentController.pay:com.cloudhubs.trainticket.config.entity.Payment.getId
+com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.config.controller.PaymentController.pay:com.cloudhubs.trainticket.config.service.PaymentService.pay
 com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.orderrelated.controller.PaymentController.pay:com.cloudhubs.trainticket.orderrelated.entity.Payment.getId
 com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.orderrelated.controller.PaymentController.pay:com.cloudhubs.trainticket.orderrelated.service.PaymentService.pay
 com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.payDifference:com.cloudhubs.trainticket.delivery.util.Response.getStatus
@@ -14250,6 +14361,8 @@ com.cloudhubs.trainticket.delivery.entity.User.equals:com.cloudhubs.trainticket.
 com.cloudhubs.trainticket.delivery.entity.User.equals:com.cloudhubs.trainticket.delivery.entity.User.getEmail
 com.cloudhubs.trainticket.delivery.controller.AdminUserController.home
 com.cloudhubs.trainticket.delivery.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.delivery.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.delivery.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.config.controller.UserController.getAllUser:com.cloudhubs.trainticket.config.service.UserService.getAllUsers
+com.cloudhubs.trainticket.delivery.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.route.controller.UserController.getAllUser:com.cloudhubs.trainticket.route.service.UserService.getAllUsers
 com.cloudhubs.trainticket.delivery.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.user.controller.UserController.getAllUser:com.cloudhubs.trainticket.user.service.UserService.getAllUsers
 com.cloudhubs.trainticket.delivery.service.impl.AdminUserServiceImpl.getAllUsers:com.cloudhubs.trainticket.delivery.util.Response.getStatus
 com.cloudhubs.trainticket.delivery.entity.StationFoodStore.toString:com.cloudhubs.trainticket.delivery.entity.StationFoodStore.getId
@@ -14334,6 +14447,7 @@ com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.pay:com
 com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.delivery.service.ServiceResolver.getServiceUrl
 com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.delivery.entity.PaymentInfo.getTripId
 com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.delivery.entity.PaymentInfo.getOrderId
+com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.preserve.controller.OrderOtherController.getOrderById:com.cloudhubs.trainticket.preserve.service.OrderOtherService.getOrderById
 com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.travel.controller.OrderOtherController.getOrderById:com.cloudhubs.trainticket.travel.service.OrderOtherService.getOrderById
 com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.delivery.util.Response.getStatus
 com.cloudhubs.trainticket.delivery.service.impl.InsidePaymentServiceImpl.pay:com.cloudhubs.trainticket.delivery.util.Response.getData
@@ -14398,6 +14512,10 @@ com.cloudhubs.trainticket.delivery.entity.TripId.equals:com.cloudhubs.trainticke
 com.cloudhubs.trainticket.delivery.entity.TripId.equals:com.cloudhubs.trainticket.delivery.entity.TripId.getType
 com.cloudhubs.trainticket.delivery.entity.TripId.equals:com.cloudhubs.trainticket.delivery.entity.TripId.getNumber
 com.cloudhubs.trainticket.delivery.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.delivery.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.delivery.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.config.controller.UserController.updateUser:com.cloudhubs.trainticket.config.dto.UserDto.getUserId
+com.cloudhubs.trainticket.delivery.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.config.controller.UserController.updateUser:com.cloudhubs.trainticket.config.service.UserService.updateUser
+com.cloudhubs.trainticket.delivery.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.route.controller.UserController.updateUser:com.cloudhubs.trainticket.route.dto.UserDto.getUserId
+com.cloudhubs.trainticket.delivery.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.route.controller.UserController.updateUser:com.cloudhubs.trainticket.route.service.UserService.updateUser
 com.cloudhubs.trainticket.delivery.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.user.controller.UserController.updateUser:com.cloudhubs.trainticket.user.dto.UserDto.getUserId
 com.cloudhubs.trainticket.delivery.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.user.controller.UserController.updateUser:com.cloudhubs.trainticket.user.service.UserService.updateUser
 com.cloudhubs.trainticket.delivery.service.impl.AdminUserServiceImpl.updateUser:com.cloudhubs.trainticket.delivery.dto.UserDto.getUserName
@@ -14742,6 +14860,7 @@ com.cloudhubs.trainticket.notification.entity.Order.equals:com.cloudhubs.trainti
 com.cloudhubs.trainticket.notification.entity.Order.equals:com.cloudhubs.trainticket.notification.entity.Order.getTo
 com.cloudhubs.trainticket.notification.entity.Order.equals:com.cloudhubs.trainticket.notification.entity.Order.getStatus
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForStationId:com.cloudhubs.trainticket.notification.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForStationId:com.cloudhubs.trainticket.contacts.controller.StationController.queryForStationId:com.cloudhubs.trainticket.contacts.service.StationService.queryForId
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForStationId:com.cloudhubs.trainticket.station.controller.StationController.queryForStationId:com.cloudhubs.trainticket.station.service.StationService.queryForId
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForStationId:com.cloudhubs.trainticket.notification.util.Response.getStatus
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForStationId:com.cloudhubs.trainticket.notification.util.Response.getMsg
@@ -14873,6 +14992,7 @@ com.cloudhubs.trainticket.notification.controller.BasicController.queryForTravel
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravels:com.cloudhubs.trainticket.notification.entity.TripId.toString:com.cloudhubs.trainticket.notification.entity.Type.getName:com.cloudhubs.trainticket.notification.entity.Type.values
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravels:com.cloudhubs.trainticket.notification.entity.TripId.toString:com.cloudhubs.trainticket.notification.entity.Type.getName:com.cloudhubs.trainticket.notification.entity.Type.getIndex
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravels:com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.checkStationsExists:com.cloudhubs.trainticket.notification.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravels:com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.checkStationsExists:com.cloudhubs.trainticket.contacts.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravels:com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.checkStationsExists:com.cloudhubs.trainticket.station.controller.StationController.queryForIdBatch:com.cloudhubs.trainticket.station.service.StationService.queryForIdBatch
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravels:com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.checkStationsExists:com.cloudhubs.trainticket.notification.util.Response.getStatus
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravels:com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.checkStationsExists:com.cloudhubs.trainticket.notification.util.Response.getData
@@ -14895,6 +15015,7 @@ com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTra
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravels:com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryPriceConfigByRouteIdsAndTrainTypes:com.cloudhubs.trainticket.notification.util.Response.getData
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravels:com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryPriceConfigByRouteIdsAndTrainTypes:com.cloudhubs.trainticket.notification.util.JsonUtils.object2Json
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravel:com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.checkStationExists:com.cloudhubs.trainticket.notification.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravel:com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.checkStationExists:com.cloudhubs.trainticket.contacts.controller.StationController.queryForStationId:com.cloudhubs.trainticket.contacts.service.StationService.queryForId
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravel:com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.checkStationExists:com.cloudhubs.trainticket.station.controller.StationController.queryForStationId:com.cloudhubs.trainticket.station.service.StationService.queryForId
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravel:com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.checkStationExists:com.cloudhubs.trainticket.notification.util.Response.getStatus
 com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryForTravel:com.cloudhubs.trainticket.notification.service.impl.BasicServiceImpl.queryTrainTypeByName:com.cloudhubs.trainticket.notification.service.ServiceResolver.getServiceUrl
@@ -16370,6 +16491,8 @@ com.cloudhubs.trainticket.travel.entity.WaitListOrderVO.hashCode:com.cloudhubs.t
 com.cloudhubs.trainticket.travel.service.impl.WaitListOrderServiceImpl.findOrderById:com.cloudhubs.trainticket.travel.repository.WaitListOrderRepository.findById
 com.cloudhubs.trainticket.travel.service.impl.SeatServiceImpl.distributeSeat:com.cloudhubs.trainticket.travel.entity.Seat.getTrainNumber
 com.cloudhubs.trainticket.travel.service.impl.SeatServiceImpl.distributeSeat:com.cloudhubs.trainticket.travel.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.travel.service.impl.SeatServiceImpl.distributeSeat:com.cloudhubs.trainticket.preserve.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.preserve.entity.Seat.getTravelDate
+com.cloudhubs.trainticket.travel.service.impl.SeatServiceImpl.distributeSeat:com.cloudhubs.trainticket.preserve.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.preserve.service.OrderService.getSoldTickets
 com.cloudhubs.trainticket.travel.service.impl.SeatServiceImpl.distributeSeat:com.cloudhubs.trainticket.travel.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.travel.entity.Seat.getTravelDate
 com.cloudhubs.trainticket.travel.service.impl.SeatServiceImpl.distributeSeat:com.cloudhubs.trainticket.travel.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.travel.service.OrderService.getSoldTickets
 com.cloudhubs.trainticket.travel.service.impl.SeatServiceImpl.distributeSeat:com.cloudhubs.trainticket.travel.util.Response.getData
@@ -17203,6 +17326,8 @@ com.cloudhubs.trainticket.travel.controller.OrderController.createNewOrder:com.c
 com.cloudhubs.trainticket.travel.controller.OrderController.createNewOrder:com.cloudhubs.trainticket.travel.service.OrderService.create
 com.cloudhubs.trainticket.travel.service.impl.SeatServiceImpl.getLeftTicketOfInterval:com.cloudhubs.trainticket.travel.entity.Seat.getTrainNumber
 com.cloudhubs.trainticket.travel.service.impl.SeatServiceImpl.getLeftTicketOfInterval:com.cloudhubs.trainticket.travel.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.travel.service.impl.SeatServiceImpl.getLeftTicketOfInterval:com.cloudhubs.trainticket.preserve.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.preserve.entity.Seat.getTravelDate
+com.cloudhubs.trainticket.travel.service.impl.SeatServiceImpl.getLeftTicketOfInterval:com.cloudhubs.trainticket.preserve.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.preserve.service.OrderService.getSoldTickets
 com.cloudhubs.trainticket.travel.service.impl.SeatServiceImpl.getLeftTicketOfInterval:com.cloudhubs.trainticket.travel.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.travel.entity.Seat.getTravelDate
 com.cloudhubs.trainticket.travel.service.impl.SeatServiceImpl.getLeftTicketOfInterval:com.cloudhubs.trainticket.travel.controller.OrderController.getTicketListByDateAndTripId:com.cloudhubs.trainticket.travel.service.OrderService.getSoldTickets
 com.cloudhubs.trainticket.travel.service.impl.SeatServiceImpl.getLeftTicketOfInterval:com.cloudhubs.trainticket.travel.util.Response.getData
@@ -17247,6 +17372,7 @@ com.cloudhubs.trainticket.travel.entity.RebookInfo.equals:com.cloudhubs.traintic
 com.cloudhubs.trainticket.travel.entity.RebookInfo.equals:com.cloudhubs.trainticket.travel.entity.RebookInfo.getTripId
 com.cloudhubs.trainticket.travel.entity.RebookInfo.equals:com.cloudhubs.trainticket.travel.entity.RebookInfo.getDate
 com.cloudhubs.trainticket.travel.service.impl.OrderServiceImpl.queryForStationId:com.cloudhubs.trainticket.travel.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.travel.service.impl.OrderServiceImpl.queryForStationId:com.cloudhubs.trainticket.contacts.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryByIdBatch
 com.cloudhubs.trainticket.travel.service.impl.OrderServiceImpl.queryForStationId:com.cloudhubs.trainticket.station.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.station.service.StationService.queryByIdBatch
 com.cloudhubs.trainticket.travel.service.impl.OrderServiceImpl.queryForStationId:com.cloudhubs.trainticket.travel.util.Response.getData
 com.cloudhubs.trainticket.travel.controller.OrderOtherController.modifyOrder:com.cloudhubs.trainticket.travel.service.OrderOtherService.modifyOrder
@@ -17281,6 +17407,7 @@ com.cloudhubs.trainticket.travel.entity.RoutePlanResultUnit.toString:com.cloudhu
 com.cloudhubs.trainticket.travel.entity.RoutePlanResultUnit.toString:com.cloudhubs.trainticket.travel.entity.RoutePlanResultUnit.getEndTime
 com.cloudhubs.trainticket.travel.controller.OrderController.addcreateNewOrder:com.cloudhubs.trainticket.travel.service.OrderService.addNewOrder
 com.cloudhubs.trainticket.travel.service.impl.OrderOtherServiceImpl.queryForStationId:com.cloudhubs.trainticket.travel.service.ServiceResolver.getServiceUrl
+com.cloudhubs.trainticket.travel.service.impl.OrderOtherServiceImpl.queryForStationId:com.cloudhubs.trainticket.contacts.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.contacts.service.StationService.queryByIdBatch
 com.cloudhubs.trainticket.travel.service.impl.OrderOtherServiceImpl.queryForStationId:com.cloudhubs.trainticket.station.controller.StationController.queryForNameBatch:com.cloudhubs.trainticket.station.service.StationService.queryByIdBatch
 com.cloudhubs.trainticket.travel.service.impl.OrderOtherServiceImpl.queryForStationId:com.cloudhubs.trainticket.travel.util.Response.getData
 com.cloudhubs.trainticket.travel.entity.AdminTrip.equals:com.cloudhubs.trainticket.travel.entity.AdminTrip.canEqual
@@ -17720,6 +17847,6 @@ Strings have been written to /home/mohneeshdaksh/research-assistant-work/test-co
 [[1;34mINFO[m] [1m------------------------------------------------------------------------[m
 [[1;34mINFO[m] [1;32mBUILD SUCCESS[m
 [[1;34mINFO[m] [1m------------------------------------------------------------------------[m
-[[1;34mINFO[m] Total time:  4.667 s
-[[1;34mINFO[m] Finished at: 2026-11-16T03:48:05Z
+[[1;34mINFO[m] Total time:  8.870 s
+[[1;34mINFO[m] Finished at: 2026-11-29T20:03:26Z
 [[1;34mINFO[m] [1m------------------------------------------------------------------------[m

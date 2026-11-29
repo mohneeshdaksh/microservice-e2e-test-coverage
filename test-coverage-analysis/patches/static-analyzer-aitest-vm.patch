@@ -1,5 +1,5 @@
 diff --git a/Static Analyzer/src/main/java/edu/baylor/StaticAnalyzerApplication.java b/Static Analyzer/src/main/java/edu/baylor/StaticAnalyzerApplication.java
-index 3b3bbe9..0f007a7 100644
+index 3b3bbe9..37cc140 100644
 --- a/Static Analyzer/src/main/java/edu/baylor/StaticAnalyzerApplication.java	
 +++ b/Static Analyzer/src/main/java/edu/baylor/StaticAnalyzerApplication.java	
 @@ -52,18 +52,23 @@ public class StaticAnalyzerApplication implements CommandLineRunner {
@@ -41,6 +41,18 @@ index 3b3bbe9..0f007a7 100644
          }
  
          for(String s: allPossiblePathWithRestTemplate){
+@@ -113,9 +119,9 @@ public class StaticAnalyzerApplication implements CommandLineRunner {
+                 List<String> possibleCallToNextMs = radPaths.get(currentService) == null? new ArrayList<>():radPaths.get(currentService);
+                 List<String> matchingStrings = new ArrayList<>();
+                 for(String s1 : possibleCallToNextMs ){
+-                    matchingStrings = allPossiblePathWithRestTemplate.stream()
++                    matchingStrings.addAll(allPossiblePathWithRestTemplate.stream() // keep the paths of EVERY server
+                             .filter(s3 -> s3.contains(s1))
+-                            .collect(Collectors.toList());
++                            .collect(Collectors.toList()));
+                 }
+                 for(String s1 : matchingStrings){
+                     allPossiblePath.add(currentPath+":"+s1);
 @@ -129,7 +135,8 @@ public class StaticAnalyzerApplication implements CommandLineRunner {
              //System.out.println(s);
          }
