@@ -6,6 +6,8 @@ from collections import defaultdict
 
 run, static_file, env_file = sys.argv[1:4]
 PREFIX = "com.cloudhubs.trainticket."
+# runs with trace_ids.csv hold only labelled test traces, so no name-based filter is needed
+LABELLED = os.path.exists(os.path.join(run, "trace_ids.csv"))
 TEST_ROOT = re.compile(r"^(GET|POST|PUT|DELETE|PATCH) ts-")
 
 
@@ -38,7 +40,7 @@ for f in glob.glob(os.path.join(run, "traces", "*.json")):
         spans = {s["spanID"]: s for s in t["spans"]}
         roots = [s for s in t["spans"] if not s.get("references")]
         root = roots[0]["operationName"] if roots else ""
-        if not TEST_ROOT.match(root) or root == "POST ts-auth-service":
+        if not LABELLED and (not TEST_ROOT.match(root) or root == "POST ts-auth-service"):
             continue
         n_traces += 1
         method = {}
