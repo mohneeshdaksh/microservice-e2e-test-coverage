@@ -1,0 +1,129 @@
+{
+  "scenarioId": "scn_basicservice:f29a4412da8d99120de59403ac16a49a",
+  "serviceName": "ts-basic-service",
+  "endpoint": "/api/v1/basicservice/basic/travel",
+  "method": "POST",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/basicservice/basic/travel",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"startPlace\",\"trip\":{\"id\",\"stationsName\",\"startStationName\",\"startTime\",\"trainTypeName\",\"routeId\",\"terminalStationName\",\"endTime\",\"tripId\":{\"number\",\"type\":{}}},\"endPlace\",\"departureTime\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}",
+          "Content-Type": "application/json"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/basicservice/basic/travel",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"startPlace\",\"trip\":{\"id\",\"stationsName\",\"startStationName\",\"startTime\",\"trainTypeName\",\"routeId\",\"terminalStationName\",\"endTime\",\"tripId\":{\"number\",\"type\":{}}},\"endPlace\",\"departureTime\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}",
+          "Content-Type": "application/json"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in allowed_roles.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/basicservice/basic/travel",
+        "headersJson": "{}",
+        "bodyJson": "{\"startPlace\",\"trip\":{\"id\",\"stationsName\",\"startStationName\",\"startTime\",\"trainTypeName\",\"routeId\",\"terminalStationName\",\"endTime\",\"tripId\":{\"number\",\"type\":{}}},\"endPlace\",\"departureTime\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {}
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "is_public is true.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "POST",
+        "url": "/api/v1/basicservice/basic/travel",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_INVALID}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"startPlace\",\"trip\":{\"id\",\"stationsName\",\"startStationName\",\"startTime\",\"trainTypeName\",\"routeId\",\"terminalStationName\",\"endTime\",\"tripId\":{\"number\",\"type\":{}}},\"endPlace\",\"departureTime\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_INVALID}}",
+          "Content-Type": "application/json"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          403
+        ]
+      },
+      "rationale": "INVALID_TOKEN is always denied.",
+      "sensitivityLevel": "",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-29T10:55:47.285Z",
+  "llmModel": "llama3.1:8b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "travel",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "CHAIN_OF_THOUGHT"
+  }
+}

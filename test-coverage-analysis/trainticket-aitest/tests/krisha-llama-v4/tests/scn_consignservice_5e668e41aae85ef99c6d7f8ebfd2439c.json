@@ -1,0 +1,183 @@
+{
+  "scenarioId": "scn_consignservice:5e668e41aae85ef99c6d7f8ebfd2439c",
+  "serviceName": "ts-consign-service",
+  "endpoint": "/api/v1/consignservice/consigns",
+  "method": "PUT",
+  "testCases": [
+    {
+      "role": "ROLE_ADMIN",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/consignservice/consigns",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_ADMIN}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"phone\":\"13800000000\",\"weight\":1,\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"targetDate\":\"2026-12-01\",\"orderId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"accountId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"from\":\"shanghai\",\"to\":\"shanghai\",\"consignee\":\"Alice Zhang\",\"isWithin\":true,\"handleDate\":\"2026-12-01\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_ADMIN}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_ADMIN}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "phone": "13800000000",
+          "weight": 1,
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "targetDate": "2026-12-01",
+          "orderId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "accountId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "from": "shanghai",
+          "to": "shanghai",
+          "consignee": "Alice Zhang",
+          "isWithin": true,
+          "handleDate": "2026-12-01"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_ADMIN is in allowed_roles.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ROLE_USER",
+      "isAllowed": true,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/consignservice/consigns",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_ROLE_USER}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"phone\":\"13800000000\",\"weight\":1,\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"targetDate\":\"2026-12-01\",\"orderId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"accountId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"from\":\"shanghai\",\"to\":\"shanghai\",\"consignee\":\"Alice Zhang\",\"isWithin\":true,\"handleDate\":\"2026-12-01\"}",
+        "authPlaceholder": "{{TOKEN_ROLE_USER}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_ROLE_USER}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "phone": "13800000000",
+          "weight": 1,
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "targetDate": "2026-12-01",
+          "orderId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "accountId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "from": "shanghai",
+          "to": "shanghai",
+          "consignee": "Alice Zhang",
+          "isWithin": true,
+          "handleDate": "2026-12-01"
+        }
+      },
+      "expected": {
+        "statusCode": 200,
+        "statusRange": "2xx",
+        "bodyContains": [],
+        "alternateAcceptable": []
+      },
+      "rationale": "ROLE_USER is in allowed_roles.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "ANONYMOUS",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/consignservice/consigns",
+        "headersJson": "{}",
+        "bodyJson": "{\"phone\":\"13800000000\",\"weight\":1,\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"targetDate\":\"2026-12-01\",\"orderId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"accountId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"from\":\"shanghai\",\"to\":\"shanghai\",\"consignee\":\"Alice Zhang\",\"isWithin\":true,\"handleDate\":\"2026-12-01\"}",
+        "authPlaceholder": "NONE",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {},
+        "body": {
+          "phone": "13800000000",
+          "weight": 1,
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "targetDate": "2026-12-01",
+          "orderId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "accountId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "from": "shanghai",
+          "to": "shanghai",
+          "consignee": "Alice Zhang",
+          "isWithin": true,
+          "handleDate": "2026-12-01"
+        }
+      },
+      "expected": {
+        "statusCode": 403,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          401
+        ]
+      },
+      "rationale": "is_public is false, so a call without a token is denied.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    },
+    {
+      "role": "INVALID_TOKEN",
+      "isAllowed": false,
+      "isInconsistencyRole": false,
+      "inconsistencyType": "",
+      "request": {
+        "method": "PUT",
+        "url": "/api/v1/consignservice/consigns",
+        "headersJson": "{\"Authorization\":\"Bearer {{TOKEN_INVALID}}\",\"Content-Type\":\"application/json\"}",
+        "bodyJson": "{\"phone\":\"13800000000\",\"weight\":1,\"id\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"targetDate\":\"2026-12-01\",\"orderId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"accountId\":\"0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364\",\"from\":\"shanghai\",\"to\":\"shanghai\",\"consignee\":\"Alice Zhang\",\"isWithin\":true,\"handleDate\":\"2026-12-01\"}",
+        "authPlaceholder": "{{TOKEN_INVALID}}",
+        "pathParams": [],
+        "queryParams": [],
+        "headers": {
+          "Authorization": "Bearer {{TOKEN_INVALID}}",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "phone": "13800000000",
+          "weight": 1,
+          "id": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "targetDate": "2026-12-01",
+          "orderId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "accountId": "0b9f6c52-71d3-4a86-9e0f-5c2d8a17b364",
+          "from": "shanghai",
+          "to": "shanghai",
+          "consignee": "Alice Zhang",
+          "isWithin": true,
+          "handleDate": "2026-12-01"
+        }
+      },
+      "expected": {
+        "statusCode": 401,
+        "statusRange": "4xx",
+        "bodyContains": [],
+        "alternateAcceptable": [
+          403
+        ]
+      },
+      "rationale": "INVALID_TOKEN is always denied.",
+      "sensitivityLevel": "HIGH",
+      "testPriority": "HIGH"
+    }
+  ],
+  "generatedAt": "2026-11-29T09:47:53.823Z",
+  "llmModel": "llama3.1:8b",
+  "llmProvider": "ollama",
+  "metadata": {
+    "resourceType": "consigns",
+    "isIdempotent": false,
+    "sensitivityType": "PUBLIC",
+    "handlesPii": false,
+    "promptComplexity": "SIMPLE"
+  }
+}
