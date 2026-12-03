@@ -1,4 +1,0 @@
-cases in her file: 341 | found in this run: 341 | same status: 341 | different: 0 | not found: 0
-runner's own check in this run: 293 pass, 48 fail | her file: 48 not passed
-our cases that are not in her file: 0
-of her 48 not-passed cases, we got the same status in 48

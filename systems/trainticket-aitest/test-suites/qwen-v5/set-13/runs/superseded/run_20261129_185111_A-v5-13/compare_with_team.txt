@@ -1,0 +1,4 @@
+cases in the team's file: 52 | found in this run: 52 | same status: 52 | different: 0 | not found: 0
+runner's own check in this run: 48 pass, 4 fail | team file: 4 not passed
+our cases that are not in the team's file: 0
+of the team's 4 not-passed cases, we got the same status in 4
