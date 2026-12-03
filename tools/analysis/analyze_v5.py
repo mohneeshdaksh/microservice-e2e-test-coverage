@@ -2,10 +2,10 @@
 import collections, csv, glob, json, os, re, sys
 import xml.etree.ElementTree as ET
 
-S, T = sys.argv[1], sys.argv[2]
+S, T = sys.argv[1], sys.argv[2]          # scratch dir, system dir (systems/<system>)
 P = "com.cloudhubs.trainticket."
 A = os.path.join(S, "v5")
-RUNS = {"A": glob.glob(T + "/runs/run_*_A3-v5-13")[0], "B": glob.glob(T + "/runs/run_*_B3-v5-breadth")[0], "A+B": A + "/AB"}
+RUNS = {"A": glob.glob(T + "/test-suites/qwen-v5/set-13/runs/run_*_A3-v5-13")[0], "B": glob.glob(T + "/test-suites/qwen-v5/breadth-84/runs/run_*_B3-v5-breadth")[0], "A+B": A + "/AB"}
 LAYERS = ("controller", "service_impl", "repository")
 
 
@@ -25,9 +25,9 @@ def read_set(path):
 
 executed = {n: read_set(r + ("/executed_methods_tests_only.txt" if os.path.exists(r + "/executed_methods_tests_only.txt") else "/executed_methods.txt")) for n, r in RUNS.items()}
 den = {}   # service -> layer -> methods
-for f in glob.glob(T + "/static/methods/*.controller.txt"):
+for f in glob.glob(T + "/static-analysis/methods/*.controller.txt"):
     s = os.path.basename(f)[: -len(".controller.txt")]
-    den[s] = {L: read_set(T + "/static/methods/%s.%s.txt" % (s, L)) for L in LAYERS}
+    den[s] = {L: read_set(T + "/static-analysis/methods/%s.%s.txt" % (s, L)) for L in LAYERS}
 
 
 def totals(exe, services):
@@ -121,7 +121,7 @@ def dynamic(run, folder="traces"):
 dyn = {n: dynamic(r) for n, r in RUNS.items()}
 fixed = observable | dyn["A+B"][2]
 static_edges = set()
-for line in open(T + "/static/output/input.txt"):
+for line in open(T + "/static-analysis/output/input.txt"):
     el = [norm(x) for x in line.strip().split(":") if x and "RestTemplate" not in x and "restTemplate" not in x]
     el = [e for e in el if e in fixed]
     el = [e for i, e in enumerate(el) if i == 0 or el[i - 1] != e]

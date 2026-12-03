@@ -1,16 +1,19 @@
 #!/bin/bash
 # Run one set of test scenarios with labelled traces and branch coverage.
-# usage: run_set.sh <label> <specs dir> [run-order file]
+# usage: run_set.sh <label> <test set>/tests [run-order file]
+# The run is saved in <test set>/runs/.
 # Run it after tools/reset_stack.sh when the run must start from a fresh database.
-BASE=$HOME/research-assistant-work/test-coverage-analysis
-T=$BASE/trainticket-aitest
+BASE=$(cd "$(dirname "$0")/.." && pwd)                 # repository root, wherever it is cloned
+T=$BASE/systems/${SYSTEM:-trainticket-aitest}         # the system under test
 TOOLS=$BASE/tools
-RUNNER=$BASE/repositories/aitest-scripts/auth-test-generator
+RUNNER=$T/repositories/aitest-scripts/auth-test-generator
 LABEL=$1
 SPECS=$([ -n "$2" ] && realpath "$2")
 ORDER=$([ -n "$3" ] && realpath "$3")
-[ -n "$LABEL" ] && [ -d "$SPECS" ] || { echo "usage: run_set.sh <label> <specs dir> [run-order file]"; exit 2; }
+[ -n "$LABEL" ] && [ -d "$SPECS" ] || { echo "usage: run_set.sh <label> <test set>/tests [run-order file]"; exit 2; }
 stop() { echo "STOPPED: $1"; exit 1; }
+[ "$(basename "$SPECS")" = "tests" ] || stop "the specs folder must be a test set's tests/ folder"
+SET=$(dirname "$SPECS")
 
 # the order of the scenarios: the order file if given (comments skipped, ':' becomes '_'), else alphabetical
 if [ -n "$ORDER" ]; then
@@ -29,7 +32,7 @@ grep -q "traceparent" "$RUNNER/src/executor/test-executor.ts" || stop "the runne
 code=$(curl -s -o /dev/null -w "%{http_code}" -X POST http://localhost:8888/api/v1/users/login -H "Content-Type: application/json" -d '{"username":"admin","password":"222222"}')
 [ "$code" = "200" ] || stop "admin login returned $code (reset the stack first)"
 
-RUN=$T/runs/run_$(date -u +%Y%m%d_%H%M%S)_$LABEL
+RUN=$SET/runs/run_$(date -u +%Y%m%d_%H%M%S)_$LABEL
 mkdir -p "$RUN/runner/generated-tests" "$RUN/jacoco"
 cp "$SPECS"/scn_*.json "$RUN/runner/generated-tests/"
 echo "$IDS" > "$RUN/scenario_order.txt"
@@ -38,8 +41,8 @@ echo "$IDS" > "$RUN/scenario_order.txt"
   echo "specs: $SPECS"
   echo "order: ${ORDER:-alphabetical}"
   echo "started_utc: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-  echo "train-ticket-aitest commit: $(git -C $BASE/repositories/train-ticket-aitest rev-parse HEAD)"
-  echo "aitest-scripts commit: $(git -C $BASE/repositories/aitest-scripts rev-parse HEAD) (plus patches/runner-traceparent.patch)"
+  echo "train-ticket-aitest commit: $(git -C $T/repositories/train-ticket-aitest rev-parse HEAD)"
+  echo "aitest-scripts commit: $(git -C $T/repositories/aitest-scripts rev-parse HEAD) (plus patches/runner-traceparent.patch)"
   echo "database container created: $(docker inspect mysql_db --format '{{.Created}}')"
 } > "$RUN/meta.txt"
 echo "run folder: $RUN   ($n_ids scenarios)"
@@ -63,7 +66,7 @@ done
 
 sleep 15
 "$TOOLS/jacoco.sh" dump "$RUN/jacoco"
-"$TOOLS/jacoco.sh" report "$RUN/jacoco" "$T/static/jars"
+"$TOOLS/jacoco.sh" report "$RUN/jacoco" "$T/static-analysis/jars"
 python3 -I "$TOOLS/export_traces.py" "$RUN"
 echo "reconnecting calls across services:"
 python3 -I "$TOOLS/repair_links.py" repair "$RUN/traces_raw" "$RUN/traces"

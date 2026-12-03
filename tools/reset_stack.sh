@@ -1,10 +1,10 @@
 #!/bin/bash
 # Deletes this stack's containers and data volumes, then starts everything fresh in batches.
-BASE=$HOME/research-assistant-work/test-coverage-analysis
-T=$BASE/trainticket-aitest
+BASE=$(cd "$(dirname "$0")/.." && pwd)                 # repository root, wherever it is cloned
+T=$BASE/systems/${SYSTEM:-trainticket-aitest}         # the system under test
 source $T/stack/stack-env.sh
 source $T/stack/tracing-env.sh
-cd $BASE/repositories/train-ticket-aitest || exit 1
+cd "$T/repositories/train-ticket-aitest" || exit 1
 docker compose config -q || exit 1
 
 echo "This DELETES all containers of train-ticket-aitest and these volumes:"

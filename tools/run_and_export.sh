@@ -1,12 +1,15 @@
 #!/bin/bash
+# Older runner script, used for the first (qwen-v1) runs; run_set.sh replaces it.
 # usage: run_and_export.sh [label]
-BASE=$HOME/research-assistant-work/test-coverage-analysis
-T=$BASE/trainticket-aitest
-RUN=$T/runs/run_$(date -u +%Y%m%d_%H%M%S)${1:+_$1}
+BASE=$(cd "$(dirname "$0")/.." && pwd)                 # repository root, wherever it is cloned
+T=$BASE/systems/${SYSTEM:-trainticket-aitest}         # the system under test
+SET=$T/test-suites/qwen-v1/set-13
+export OUTPUT_DIR=$SET/runs/pilot-runner-output
+RUN=$SET/runs/run_$(date -u +%Y%m%d_%H%M%S)${1:+_$1}
 mkdir -p $RUN/traces
 echo "scenario,start_utc,end_utc" > $RUN/timeline.csv
-cd $BASE/repositories/aitest-scripts/auth-test-generator
-for f in $T/runs/runner-output/generated-tests/scn_*.json; do
+cd $T/repositories/aitest-scripts/auth-test-generator
+for f in $OUTPUT_DIR/generated-tests/scn_*.json; do
   ID=$(basename $f .json)
   S=$(date -u +%Y-%m-%dT%H:%M:%S.%3NZ)
   npm run execute --silent -- --scenario-id "$ID" --base-url http://localhost:8888 > $RUN/$ID.log 2>&1
@@ -14,7 +17,7 @@ for f in $T/runs/runner-output/generated-tests/scn_*.json; do
   echo "$ID,$S,$E" >> $RUN/timeline.csv
   sleep 5
 done
-cp -r $T/runs/runner-output/execution-results $RUN/
+cp -r $OUTPUT_DIR/execution-results $RUN/
 sleep 5
 tail -n +2 $RUN/timeline.csv | while IFS=, read ID S E; do
   s=$(( $(date -u -d "$S" +%s%6N) - 1000000 ))
@@ -25,4 +28,4 @@ cat $RUN/traces/*.json | jq -r '.data[].spans[] | (reduce .tags[] as $t ({}; .[$
 cat $RUN/traces/*.json | jq -r '.data[] | select(([.spans[] | select((.references|length)==0)] | .[0].operationName) as $r | ($r | test("^(GET|POST|PUT|DELETE|PATCH) ts-")) and ($r != "POST ts-auth-service")) | .spans[] | (reduce .tags[] as $t ({}; .[$t.key]=$t.value)) | select(."code.namespace" != null) | "\(."code.namespace").\(."code.function")"' | sort -u > $RUN/executed_methods_tests_only.txt
 echo "run folder: $RUN"
 grep -h Summary $RUN/*.log | sort | uniq -c
-$BASE/tools/coverage_by_layer.sh $RUN/executed_methods_tests_only.txt $T/static/methods
+$BASE/tools/coverage_by_layer.sh $RUN/executed_methods_tests_only.txt $T/static-analysis/methods
