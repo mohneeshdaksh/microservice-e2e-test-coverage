@@ -1,18 +1,20 @@
 """Llama v4 breadth analysis and comparison with the Qwen v5 breadth set (same 84 scenarios).
-Usage: python3 -I analyze_llama.py <scratch dir> <repo test-coverage-analysis dir>
+Usage: python3 -I analyze_llama.py <scratch dir> <repository root>
 """
 import collections, csv, glob, io, json, os, re, subprocess, sys
 import xml.etree.ElementTree as ET
 
 S, REPO = sys.argv[1], sys.argv[2]
-T = REPO + "/trainticket-aitest"
+T = REPO + "/systems/trainticket-aitest"
+Q5, LL = T + "/test-suites/qwen-v5", T + "/test-suites/llama-v4/breadth-84"
 OUT = S + "/llama/final"
 os.makedirs(OUT, exist_ok=True)
 P = "com.cloudhubs.trainticket."
 LAYERS = ("controller", "service_impl", "repository")
-one = lambda p: (lambda m: m[0] if len(m) == 1 else sys.exit("expected one folder for " + p))(glob.glob(T + "/runs/" + p))
-RUN = {"QA": one("run_*_A3-v5-13"), "QB": one("run_*_B3-v5-breadth"), "L": one("run_*_L3-llama-v4"), "L2": one("run_*_L-llama-v4")}
-SPEC = {"QB": T + "/tests/krisha-qwen-v5/v5-breadth", "L": T + "/tests/krisha-llama-v4"}
+one = lambda p: (lambda m: m[0] if len(m) == 1 else sys.exit("expected one folder for " + p))(glob.glob(p))
+RUN = {"QA": one(Q5 + "/set-13/runs/run_*_A3-v5-13"), "QB": one(Q5 + "/breadth-84/runs/run_*_B3-v5-breadth"),
+       "L": one(LL + "/runs/run_*_L3-llama-v4"), "L2": one(LL + "/runs/superseded/run_*_L-llama-v4")}
+SPEC = {"QB": Q5 + "/breadth-84", "L": LL}
 
 
 def norm(name):
@@ -112,9 +114,9 @@ print("   branch decision lines that differ: %d" % sum(1 for k in set(BR["L"]) |
 
 # ---------------- static side
 den = {}
-for f in glob.glob(T + "/static/methods/*.controller.txt"):
+for f in glob.glob(T + "/static-analysis/methods/*.controller.txt"):
     s = os.path.basename(f)[: -len(".controller.txt")]
-    den[s] = {L: {l.strip() for l in open(T + "/static/methods/%s.%s.txt" % (s, L)) if l.strip()} for L in LAYERS}
+    den[s] = {L: {l.strip() for l in open(T + "/static-analysis/methods/%s.%s.txt" % (s, L)) if l.strip()} for L in LAYERS}
 alld = {L: set().union(*[den[s][L] for s in den]) for L in LAYERS}
 total_den = sum(len(alld[L]) for L in LAYERS)
 observable = set()
@@ -125,7 +127,7 @@ for line in open(S + "/v5/effective.env"):
             if m:
                 observable |= {norm(m.group(1) + "." + x.strip()) for x in m.group(2).split(",") if x.strip()}
 raw_edges, lines_el = collections.defaultdict(set), []
-for line in open(T + "/static/output/input.txt"):
+for line in open(T + "/static-analysis/output/input.txt"):
     el = [norm(x) for x in line.strip().split(":") if x and "RestTemplate" not in x and "restTemplate" not in x]
     lines_el.append(el)
     for a, b in zip(el, el[1:]):
@@ -260,7 +262,7 @@ for i in sorted(qs):
 
 # ---------------- test findings per model
 def her_rows(kind):
-    path = SPEC[kind] + "/results.csv"
+    path = SPEC[kind] + "/team-results.csv"
     out = []
     for r in csv.DictReader(line.replace("\x00", "") for line in open(path, encoding="utf-8-sig")):
         p = r["caseId"].split("#")

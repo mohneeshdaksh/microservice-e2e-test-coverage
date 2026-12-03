@@ -3,7 +3,7 @@
 # usage: jacoco.sh reset                      clear the counters
 #        jacoco.sh dump <out dir>             save the counters to <out dir>/<service>.exec
 #        jacoco.sh report <out dir> <jars>    turn each .exec into <service>.xml using <jars>/<service>.jar
-BASE=$HOME/research-assistant-work/test-coverage-analysis
+BASE=$(cd "$(dirname "$0")/.." && pwd)                 # repository root, wherever it is cloned
 CLI=$BASE/jacoco/jacococli.jar
 MODE=$1; DIR=$2; JARS=$3
 ok=0; total=0

@@ -3,12 +3,13 @@ endpoint reach, real deletes, and the effect of the uncertain reconnections."""
 import collections, csv, glob, io, json, os, re, subprocess, sys, tempfile
 
 S, REPO = sys.argv[1], sys.argv[2]
-T = REPO + "/trainticket-aitest"
+T = REPO + "/systems/trainticket-aitest"
+V5 = T + "/test-suites/qwen-v5"
 OUT = os.path.join(S, "v5", "final")
 os.makedirs(OUT, exist_ok=True)
 P = "com.cloudhubs.trainticket."
-RUNS = {"A": glob.glob(T + "/runs/run_*_A3-v5-13")[0], "B": glob.glob(T + "/runs/run_*_B3-v5-breadth")[0]}
-HERS = {"A": T + "/tests/krisha-qwen-v5/v5-13/results-v5.csv", "B": T + "/tests/krisha-qwen-v5/v5-breadth/results.csv"}
+RUNS = {"A": glob.glob(V5 + "/set-13/runs/run_*_A3-v5-13")[0], "B": glob.glob(V5 + "/breadth-84/runs/run_*_B3-v5-breadth")[0]}
+HERS = {"A": V5 + "/set-13/team-results.csv", "B": V5 + "/breadth-84/team-results.csv"}
 SETNAME = {"A": "13 regenerated", "B": "84 breadth"}
 
 
@@ -95,7 +96,7 @@ open(OUT + "/per_scenario.csv", "w").write("\n".join(lines) + "\n")
 ps = {r["service"]: r for r in csv.DictReader(open(S + "/v5/per_service.csv"))}
 es = {r["service"]: r for r in csv.DictReader(open(S + "/v5/entity_per_service.csv"))}
 branch = {}
-text = open(T + "/runs/jacoco-merged-AB/branches.txt").read()
+text = open(V5 + "/jacoco-merged/branches.txt").read()
 block = text.split("per service (only services where a decision was reached):")[1].split("partly tested decisions")[0]
 for line in block.strip().splitlines()[1:]:
     f = line.split()

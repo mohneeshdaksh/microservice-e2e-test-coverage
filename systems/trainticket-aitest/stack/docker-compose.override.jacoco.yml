@@ -3,104 +3,104 @@ services:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-assurance-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-auth-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-cancel-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-config-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-consign-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-contacts-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-delivery-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-food-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-new-gateway:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-notification-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-order-related-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-order-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-preserve-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-price-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-rebook-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-route-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-security-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-station-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-travel-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
   ts-user-service:
     environment:
       - JAVA_TOOL_OPTIONS=-javaagent:/jacoco/jacocoagent.jar=output=tcpserver,address=*,port=6300,includes=com.cloudhubs.trainticket.* -javaagent:/opentelemetry-javaagent.jar
     volumes:
-      - /home/mohneeshdaksh/research-assistant-work/test-coverage-analysis/jacoco:/jacoco:ro
+      - ${JACOCO_DIR:?source stack-env.sh first}:/jacoco:ro
