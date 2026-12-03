@@ -1,6 +1,5 @@
-test-coverage-analysis/repositories/
-test-coverage-analysis/trainticket-aitest/runs/runner-output/curl-commands/
 .DS_Store
 *.pid
 curl-commands/
-test-coverage-analysis/jacoco/
+/jacoco/
+systems/*/repositories/
