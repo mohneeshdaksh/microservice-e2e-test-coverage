@@ -110,7 +110,7 @@ The earlier method and entity percentages are unaffected.
 ## Limits
 
 - The static graph still misses 32 of 321 runtime call links: 14 cannot be seen from code (framework calls, lambdas, a RabbitMQ message) and 18 are HTTP calls RAD does not detect. The static side keeps **every** duplicate target, including copies that never run, which enlarges path totals.
-- The paper's path termination rule is not specified; this report uses static call edges and call chains, ignores repeated calls, and reports branches separately.
+- No fixed path termination rule is assumed: this report uses static call edges and call chains, ignores repeated calls, and reports branches separately.
 - Branch coverage counts everything a service ran in the window, including runner logins (baseline: 1 outcome).
 - CRUD type of repository methods is classified by name; database writes come from SQL statements.
 - JaCoCo reports a method as not run if it throws before JaCoCo's first checkpoint (seen for `deleteOrder`-type methods given an invalid id); the traces do record these calls.

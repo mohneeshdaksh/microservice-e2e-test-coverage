@@ -8,7 +8,7 @@ export OUTPUT_DIR=$SET/runs/pilot-runner-output
 RUN=$SET/runs/run_$(date -u +%Y%m%d_%H%M%S)${1:+_$1}
 mkdir -p $RUN/traces
 echo "scenario,start_utc,end_utc" > $RUN/timeline.csv
-cd $T/repositories/aitest-scripts/auth-test-generator
+cd $BASE/repositories/aitest-scripts/auth-test-generator
 for f in $OUTPUT_DIR/generated-tests/scn_*.json; do
   ID=$(basename $f .json)
   S=$(date -u +%Y-%m-%dT%H:%M:%S.%3NZ)

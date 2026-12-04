@@ -261,7 +261,7 @@ for i in sorted(qs):
 
 
 # ---------------- test findings per model
-def her_rows(kind):
+def team_rows(kind):
     path = SPEC[kind] + "/team-results.csv"
     out = []
     for r in csv.DictReader(line.replace("\x00", "") for line in open(path, encoding="utf-8-sig")):
@@ -273,7 +273,7 @@ def her_rows(kind):
 
 print("\n================ 4. test findings")
 for kind, label in (("QB", "Qwen"), ("L", "Llama")):
-    rows = her_rows(kind)
+    rows = team_rows(kind)
     allowed = [x for x in rows if x[1]["shouldBeAllowed"] == "True"]
     denied = [x for x in rows if x[1]["shouldBeAllowed"] != "True"]
     fail = [x for x in rows if x[1]["passedTeamCheck"] != "True"]
@@ -301,10 +301,10 @@ for kind, label in (("QB", "Qwen"), ("L", "Llama")):
     print("     user update as anonymous:", [(r["ourActualStatus"], sorted(db)) for key, r, (m, db) in rows if r["caller"] == "ANONYMOUS" and r["method"] == "PUT" and r["url"] == "/api/v1/userservice/users"])
 
 # ---------------- files for the report (Llama)
-rows = her_rows("L")
+rows = team_rows("L")
 with open(OUT + "/failing_cases.csv", "w") as out:
     w = csv.writer(out)
-    w.writerow(["scenario", "caller", "method", "url", "expected_status", "actual_status", "her_cause", "reached_a_controller", "controllers_executed", "services_and_repositories_executed", "database_writes"])
+    w.writerow(["scenario", "caller", "method", "url", "expected_status", "actual_status", "team_cause", "reached_a_controller", "controllers_executed", "services_and_repositories_executed", "database_writes"])
     for key, r, (m, db) in rows:
         if r["passedTeamCheck"] != "True":
             sh = sorted(x.replace(P, "") for x in m)

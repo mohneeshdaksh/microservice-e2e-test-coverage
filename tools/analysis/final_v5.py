@@ -9,7 +9,7 @@ OUT = os.path.join(S, "v5", "final")
 os.makedirs(OUT, exist_ok=True)
 P = "com.cloudhubs.trainticket."
 RUNS = {"A": glob.glob(V5 + "/set-13/runs/run_*_A3-v5-13")[0], "B": glob.glob(V5 + "/breadth-84/runs/run_*_B3-v5-breadth")[0]}
-HERS = {"A": V5 + "/set-13/team-results.csv", "B": V5 + "/breadth-84/team-results.csv"}
+TEAM = {"A": V5 + "/set-13/team-results.csv", "B": V5 + "/breadth-84/team-results.csv"}
 SETNAME = {"A": "13 regenerated", "B": "84 breadth"}
 
 
@@ -17,7 +17,7 @@ def tags(s):
     return {x["key"]: x["value"] for x in s["tags"]}
 
 
-# what each single test case executed, matched to her rows by scenario, role and position
+# what each single test case executed, matched to the team's rows by scenario, role and position
 cases = {}
 for k, run in RUNS.items():
     for f in glob.glob(run + "/traces/*.json"):
@@ -36,7 +36,7 @@ for k, run in RUNS.items():
             cases[(k, sid, role, seen[role])] = (meth, db)
 
 rows = []
-for k, path in HERS.items():
+for k, path in TEAM.items():
     for r in csv.DictReader(open(path, encoding="utf-8-sig")):
         part = r["caseId"].split("#")
         key = (k, part[0].replace(":", "_"), part[1], int(part[2]) if len(part) > 2 else 1)
@@ -46,7 +46,7 @@ has_ctrl = lambda meth: any(".controller." in m for m in meth)
 
 with open(OUT + "/failing_cases.csv", "w") as out:
     w = csv.writer(out)
-    w.writerow(["set", "scenario", "caller", "method", "url", "expected_status", "actual_status", "her_cause_or_reading",
+    w.writerow(["set", "scenario", "caller", "method", "url", "expected_status", "actual_status", "team_cause_or_reading",
                 "reached_a_controller", "controllers_executed", "services_and_repositories_executed", "database_writes"])
     for key, r, (meth, db) in rows:
         if r["passedTeamCheck"] != "True":
@@ -62,7 +62,7 @@ by = collections.defaultdict(lambda: [0, 0])
 for _, r, c in fail:
     cause = r.get("failureCause") or r.get("ourReading")
     by[cause][0 if has_ctrl(c[0]) else 1] += 1
-print("   %-8s %-8s cause (her wording)" % ("reached", "not"))
+print("   %-8s %-8s cause (team wording)" % ("reached", "not"))
 for cause, (a, b) in sorted(by.items(), key=lambda x: -sum(x[1])):
     print("   %-8d %-8d %s" % (a, b, cause[:120]))
 
