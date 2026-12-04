@@ -79,7 +79,7 @@ The 13 services at 0% are assurance, auth, config, consign, food, gateway, notif
 - `per_service.csv`: method coverage per service and layer, with the system-level sum.
 - `per_scenario.csv`: per scenario, endpoint, per-role status, controllers/services/repositories/entity operations executed.
 - `executed_methods_tests_only.txt`, `timeline.csv`: the numerator and the run timeline.
-- `../../../../patches/`: RAD and Static Analyzer patches. `../../../../../../tools/`: all scripts.
+- `../../../../../../patches/`: RAD and Static Analyzer patches. `../../../../../../tools/`: all scripts.
 
 ## Reproduce (on the VM)
 

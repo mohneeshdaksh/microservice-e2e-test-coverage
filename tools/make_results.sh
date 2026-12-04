@@ -4,7 +4,7 @@ BASE=$(cd "$(dirname "$0")/.." && pwd)                 # repository root, wherev
 T=$BASE/systems/${SYSTEM:-trainticket-aitest}         # the system under test
 TOOLS=$BASE/tools
 RUN=$1; OUT=$2; mkdir -p $OUT
-IN=$T/static-analysis/output/input.txt; M=$T/static-analysis/methods; ENV=$T/repositories/train-ticket-aitest/.env
+IN=$T/static-analysis/output/input.txt; M=$T/static-analysis/methods; ENV=$BASE/repositories/train-ticket-aitest/.env
 grep '^com\.cloudhubs\.trainticket\.' $RUN/executed_methods_tests_only.txt > $OUT/executed_methods_tests_only.txt
 EXE=$OUT/executed_methods_tests_only.txt
 { echo "### method coverage, all services"; $TOOLS/coverage_by_layer.sh $EXE $M

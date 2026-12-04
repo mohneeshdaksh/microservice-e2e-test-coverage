@@ -6,7 +6,7 @@
 BASE=$(cd "$(dirname "$0")/.." && pwd)                 # repository root, wherever it is cloned
 T=$BASE/systems/${SYSTEM:-trainticket-aitest}         # the system under test
 TOOLS=$BASE/tools
-RUNNER=$T/repositories/aitest-scripts/auth-test-generator
+RUNNER=$BASE/repositories/aitest-scripts/auth-test-generator
 LABEL=$1
 SPECS=$([ -n "$2" ] && realpath "$2")
 ORDER=$([ -n "$3" ] && realpath "$3")
@@ -41,8 +41,8 @@ echo "$IDS" > "$RUN/scenario_order.txt"
   echo "specs: $SPECS"
   echo "order: ${ORDER:-alphabetical}"
   echo "started_utc: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-  echo "train-ticket-aitest commit: $(git -C $T/repositories/train-ticket-aitest rev-parse HEAD)"
-  echo "aitest-scripts commit: $(git -C $T/repositories/aitest-scripts rev-parse HEAD) (plus patches/runner-traceparent.patch)"
+  echo "train-ticket-aitest commit: $(git -C $BASE/repositories/train-ticket-aitest rev-parse HEAD)"
+  echo "aitest-scripts commit: $(git -C $BASE/repositories/aitest-scripts rev-parse HEAD) (plus patches/runner-traceparent.patch)"
   echo "database container created: $(docker inspect mysql_db --format '{{.Created}}')"
 } > "$RUN/meta.txt"
 echo "run folder: $RUN   ($n_ids scenarios)"

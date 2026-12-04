@@ -31,6 +31,8 @@ On the same 84 scenarios, the suites covered 14.5% (Qwen) and 15.5% (Llama) of m
 
 ```
 tools/                 scripts for running and analysing
+patches/               changes applied to supporting repositories
+repositories/          where those repositories are cloned (not stored in git)
 systems/<system>/      one folder per microservice system studied
 ```
 

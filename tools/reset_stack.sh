@@ -4,7 +4,7 @@ BASE=$(cd "$(dirname "$0")/.." && pwd)                 # repository root, wherev
 T=$BASE/systems/${SYSTEM:-trainticket-aitest}         # the system under test
 source $T/stack/stack-env.sh
 source $T/stack/tracing-env.sh
-cd "$T/repositories/train-ticket-aitest" || exit 1
+cd "$BASE/repositories/train-ticket-aitest" || exit 1
 docker compose config -q || exit 1
 
 echo "This DELETES all containers of train-ticket-aitest and these volumes:"

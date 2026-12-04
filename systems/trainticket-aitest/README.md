@@ -2,7 +2,7 @@
 
 ## Repositories used
 
-They are cloned into `repositories/` and are not stored here. Our changes are in [patches/](patches/).
+They are cloned into `repositories/` at the repository root and are not stored here. Our changes are in [patches/](../../patches/).
 
 | Repository | Commit | Role | Our patch |
 |---|---|---|---|
@@ -47,7 +47,7 @@ Definitions, exact denominators and limits are in the reports. The v1 runs used 
 
 Used on a Linux VM (4 CPUs, 31 GB RAM) with Docker 29 and Compose v5, Java 17, Maven 3.6, Node 22, Python 3 and JaCoCo 0.8.12.
 
-From this folder:
+From the repository root:
 
 ```bash
 mkdir -p repositories && cd repositories
@@ -63,6 +63,7 @@ git -C aitest-scripts apply ../../patches/runner-traceparent.patch
 git -C complete-test-coverage-cloud-native apply ../../patches/static-analyzer-aitest-vm.patch
 git -C rad apply ../../patches/rad-all-vm.patch
 (cd aitest-scripts/auth-test-generator && npm install)
+cd ..
 ```
 
 Then:
